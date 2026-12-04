@@ -136,7 +136,13 @@ const Header: React.FC = () => {
                 alt="Jupiter BD"
                 width={116}
                 height={64}
-                priority
+                /* No priority / preload: the header renders before the page
+                   content, so `priority` emitted a preload link AHEAD of the
+                   hero's and the 8KB logo was fetched before the LCP image.
+                   In-viewport lazy still loads with the first frame (measured:
+                   second request, right behind the hero preload), while the
+                   hero is now the page's only preloaded image and loads
+                   first. */
                 className="h-10 w-auto md:h-11"
               />
             </NavLink>
