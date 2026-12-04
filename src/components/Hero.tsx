@@ -97,7 +97,11 @@ const Hero: React.FC<HeroProps> = ({ post }) => {
                   fill
                   priority
                   fetchPriority="high"
-                  sizes="(max-width: 767px) 200px, 340px"
+                  /* Real box width = 2/5 of the 3fr:2fr grid, capped by
+                     max-w-[200px] (phones) / max-w-[340px] (md+): the
+                     column is only 137px at 390 and 275 at 768, so the old
+                     flat 200px/340px asked for a needlessly larger file. */
+                  sizes="(max-width: 547px) 40vw, (max-width: 767px) 200px, 340px"
                   className="object-cover object-center"
                 />
               </div>

@@ -53,7 +53,9 @@ const BuyingGuideHighlight: React.FC<{ altTracker?: AltOccurrenceTracker }> = ({
                     src={guide.heroImage}
                     alt={postCardAlt(guide, altTracker ? nextOccurrence(altTracker, guide.id) : 0)}
                     fill
-                    sizes="(max-width: 768px) 50vw, 25vw"
+                    /* Same 2→4 column recipe as ArticleCard: 171px @390,
+                       346 @768, 220 @1024, 284 @1280+. */
+                    sizes="(max-width: 767px) 44vw, (max-width: 1023px) 45vw, 22vw"
                     className="object-cover"
                   />
                 ) : (

@@ -46,7 +46,9 @@ const ArticleCard: React.FC<{
               src={post.heroImage}
               alt={postCardAlt(post, occurrence)}
               fill
-              sizes="(max-width: 768px) 50vw, 25vw"
+              /* Real column widths (2 cols mobile/md, 4 cols at lg): 171px
+                 @390, 346 @768, 220 @1024, 284 @1280+. */
+              sizes="(max-width: 767px) 44vw, (max-width: 1023px) 45vw, 22vw"
               className="card-zoom object-cover"
             />
           ) : (

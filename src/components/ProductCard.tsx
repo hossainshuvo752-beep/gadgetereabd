@@ -107,7 +107,11 @@ const ProductCard: React.FC<ProductCardProps> = ({
             src={product.heroImage}
             alt={productMainAlt(product)}
             fill
-            sizes="(max-width: 768px) 50vw, 33vw"
+            /* Real column widths from ProductGrid (2 → md:3 → xl:4 cols,
+               12/24px gaps, max-w-7xl px-4/6/8): 171px @390, 222 @768,
+               302 @1024, 284 @1280+. Keeps the browser on 384/640 instead
+               of 640/1080. */
+            sizes="(max-width: 767px) 44vw, (max-width: 1279px) 29vw, 22vw"
             className="card-zoom object-contain p-2"
           />
         ) : (

@@ -525,7 +525,10 @@ const QuickLookDetail: React.FC<{
                           src={img}
                           alt={productGalleryAlt(product, i, activeGallery.length, galleryVariantLabel(colorImages[safeActiveColor]?.color), img)}
                           fill
-                          sizes="80px"
+                          /* w-16 on phones, w-20 from md — declared 80px
+                             made DPR-2 phones fetch the 256px variant for a
+                             64px box. */
+                          sizes="(max-width: 767px) 64px, 80px"
                           className="object-contain p-0.5"
                         />
                       </button>
@@ -605,7 +608,11 @@ const QuickLookDetail: React.FC<{
                               : productQuickLookMainAlt(product)
                         }
                         fill
-                        sizes="(max-width: 1024px) 100vw, 380px"
+                        /* Full-width single column below lg; from 1024 the
+                           gallery sits beside the 80px thumb rail and the
+                           price box, so the box is only ~235px at 1024 and
+                           ~337px at 1280+ (was 100vw at exactly 1024). */
+                        sizes="(max-width: 1023px) 100vw, (max-width: 1279px) 240px, 340px"
                         onClick={showSeeAll ? () => setLightboxOpen(true) : undefined}
                         className={`object-contain p-2 ${showSeeAll ? 'cursor-zoom-in' : ''}`}
                         priority
