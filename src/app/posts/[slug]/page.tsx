@@ -16,6 +16,7 @@ import { CATEGORY_BADGE_COLORS } from '@/components/ArticleCard';
 import JsonLd from '@/components/JsonLd';
 import { articleSchema, faqSchema, mentionsSchema } from '@/lib/schema';
 import { SITE_URL } from '@/lib/siteUrl';
+import { localImageSize } from '@/lib/localImageSize';
 
 /**
  * Blog article detail page (/posts/[slug]). Imports the single shared posts
@@ -50,7 +51,7 @@ function findPost(slug: string): Post | undefined {
  */
 function postContentWithAlts(post: Post): string {
   if (!post.inlineAltOverrides || post.inlineAltOverrides.length === 0) {
-    return post.content;
+    return normalizeContentImages(post.content);
   }
   let out = post.content;
   for (const { src, alt } of post.inlineAltOverrides) {
@@ -68,7 +69,34 @@ function postContentWithAlts(post: Post): string {
       : tag.replace(/(\ssrc="[^"]*")/i, `$1 alt="${safeAlt}"`);
     out = out.replace(tag, newTag);
   }
-  return out;
+  return normalizeContentImages(out);
+}
+
+/**
+ * Inline <img> tags inside post content are authored HTML, so they never go
+ * through next/image. Make every one of them load on demand and decode off
+ * the main thread, and give it the file's real intrinsic size (read from
+ * /public at build time) so the paragraph below cannot jump when the bytes
+ * arrive. Existing attributes always win — the four-Toyota post already
+ * ships loading/decoding/width/height and must not change.
+ */
+function normalizeContentImages(html: string): string {
+  return html.replace(/<img\b[^>]*>/gi, (tag) => {
+    let out = tag;
+    if (!/\sloading\s*=/i.test(out)) out = out.replace(/^<img/i, '<img loading="lazy"');
+    if (!/\sdecoding\s*=/i.test(out)) out = out.replace(/^<img/i, '<img decoding="async"');
+    const hasWidth = /\swidth\s*=/i.test(out);
+    const hasHeight = /\sheight\s*=/i.test(out);
+    if (!hasWidth || !hasHeight) {
+      const src = out.match(/\ssrc="([^"]+)"/i)?.[1];
+      const size = src ? localImageSize(src) : null;
+      if (size) {
+        if (!hasWidth) out = out.replace(/^<img/i, `<img width="${size.width}"`);
+        if (!hasHeight) out = out.replace(/^<img/i, `<img height="${size.height}"`);
+      }
+    }
+    return out;
+  });
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
