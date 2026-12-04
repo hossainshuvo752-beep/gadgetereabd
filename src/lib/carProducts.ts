@@ -11,6 +11,9 @@ import type { Product } from './products';
  * clearly-labelled market estimate was found on 28 November 2026. When no
  * reliable figure exists the variant carries `price: null` and the page says
  * "Price unavailable" — no guessed number is ever printed.
+ *
+ * Price research for every variant, including the sources, model years and
+ * check dates, is recorded in docs/car-variant-price-research-2026-11-28.md.
  */
 
 /** The phone/PC sheet is intentionally empty on cars; the car block renders. */
@@ -370,13 +373,13 @@ export const carProducts: Product[] = [
     priceStatus: 'estimated',
     oldPrice: null,
     priceEstimated: true,
-    priceRange: { low: 59900000, high: 62900000 },
-    priceEstimateLine: '(Estimated price — new and zero-meter asking prices, not a quotation)',
+    priceRange: { low: 59000000, high: 69500000 },
+    priceEstimateLine: '(Estimated price — 2022–2024 asking prices by grade, not a quotation)',
     purchaseMode: 'notify',
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
-      'Bikroy listings checked on 28 November 2026: a new 2024 LX 600 at ৳6.00 crore (CAR BAZAR), a new 2023 LX 600 at ৳6.29 crore (BEG AUTOS) and a new 2023 LX 600 at ৳5.99 crore (BEG AUTOS). These are asking prices for brand-new cars, not transaction prices; used examples are rare and would need their own inspection and quote.',
+      'Bikroy listings checked on 28 November 2026: a new 2023 LX 600 F Sport at ৳6.35 crore, a new 2024 LX 600 at ৳6.00 crore (CAR BAZAR), a new 2022 Sports Luxury at ৳6.00 crore, a new 2023 Ultra Luxury Lounge at ৳6.20 crore, a foreign-used 2022 Executive at ৳5.90 crore and a 2022 Executive VIP four-seater at ৳6.95 crore. A new 2023 LX 600 at ৳6.29 crore (BEG AUTOS) and another at ৳5.99 crore were also listed. These are asking prices for new and used cars, not transactions; every used example needs its own inspection and quote.',
     carSpecs: {
       generation: 'J310, 2022–present (fourth-generation LX)',
       bodyType: 'SUV',
@@ -416,7 +419,7 @@ export const carProducts: Product[] = [
         'Fuel economy in Dhaka traffic will be far below the WLTP figure',
         'The F Sport’s 22-inch wheels and firm suspension suit smooth roads best',
         'No official Lexus showroom exists in Bangladesh; service is through importers',
-        'VIP/Executive grade has no verifiable Bangladesh price',
+        'VIP/Executive grade is rare here — only one four-seat example was listed, at ৳6.95 crore',
       ],
     },
     carVariants: [
@@ -424,7 +427,7 @@ export const carProducts: Product[] = [
         id: 'f-sport',
         label: 'F Sport',
         summary: '3.5-litre twin-turbo V6, 409 hp, 10-speed automatic, full-time 4WD; the trim in the photos',
-        price: 60000000,
+        price: 63500000,
         specs: {
           engine: '3.5-litre twin-turbo V6 petrol',
           power: '409 hp (415 PS)',
@@ -456,7 +459,7 @@ export const carProducts: Product[] = [
         id: 'vip',
         label: 'VIP / Executive',
         summary: 'Four-seat executive rear cabin with power reclining seats and a centre console',
-        price: null,
+        price: 69500000,
         specs: {
           seats: '4 (executive rear seating)',
         },
@@ -664,13 +667,13 @@ export const carProducts: Product[] = [
     priceStatus: 'estimated',
     oldPrice: null,
     priceEstimated: true,
-    priceRange: { low: 23000000, high: 28500000 },
-    priceEstimateLine: '(Estimated price — 2024 facelift, varies by year and specification)',
+    priceRange: { low: 18500000, high: 28500000 },
+    priceEstimateLine: '(Estimated price — used and new asking prices, varies by year and grade)',
     purchaseMode: 'notify',
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
-      'Bikroy listings checked on 28 November 2026: a brand-new 2024 GLE 400e at ৳2.85 crore and a 2022 GLE 450 AMG at ৳2.30 crore; 2020 GLE 450 cars were listed at ৳1.65–1.85 crore. No live 2024 GLE 450 was listed, so its ৳2.75 crore figure is a used-car estimate between those points, not a quotation.',
+      'Bikroy listings checked on 28 November 2026: a brand-new 2024 GLE 400e at ৳2.85 crore, 2024–2025 GLE 400e cars at ৳2.25–2.80 crore, a 2022 GLE 450 AMG at ৳2.30 crore and 2021 GLE 450 cars at ৳2.10–2.25 crore; 2020 GLE 450 cars were listed at ৳1.65–1.85 crore. A 2021 AMG GLE 53 with 12,000 km was listed at ৳1.85 crore (Garirbazar carried the matching 2021 car) — a single data point, so the AMG figure is low-confidence. No live 2024 GLE 450 was listed, so its ৳2.75 crore figure is a used-car estimate between those points, not a quotation.',
     carSpecs: {
       generation: 'Second generation V167, LCI facelift (2024–2026)',
       bodyType: 'SUV',
@@ -709,7 +712,7 @@ export const carProducts: Product[] = [
         'The 2024 LCI GLE 450 has no live Bangladesh listing; its price is an estimate',
         'Air suspension repairs are expensive, especially after the warranty period',
         'The third row is optional and tight for adults',
-        'The GLE 53 AMG has no verified Bangladesh price',
+        'The only AMG GLE 53 price found is a single 2021 car, so treat that figure as low-confidence',
         'Large 21-inch tyres are costly to replace',
       ],
     },
@@ -750,7 +753,7 @@ export const carProducts: Product[] = [
         id: 'gle53',
         label: 'AMG GLE 53',
         summary: '3.0-litre inline-six AMG, 429 hp, AMG Speedshift and 4MATIC+',
-        price: null,
+        price: 18500000,
         specs: {
           engine: '3.0-litre turbo inline-6 with 48V mild hybrid (AMG)',
           power: '429 hp',
@@ -916,10 +919,10 @@ export const carProducts: Product[] = [
   },
 
   /**
-   * Mercedes-Maybach GLS 600 — X167 (2020–2023 pre-facelift). BEG Autos
-   * lists a brand-new 2024 example as "contact for price": there is no
-   * published Bangladesh figure, so every price here is null. This is the
-   * honest fallback the brief asks for, not a guessed crore figure.
+   * Mercedes-Maybach GLS 600 — X167 (2020–2023 pre-facelift). A brand-new
+   * 2023 example was listed at ৳6.50 crore (CAR BAZAR, checked 28 November
+   * 2026); BEG Autos' 2024 car is still "contact for price", so the page
+   * carries the one published figure and no used-car invented number.
    */
   {
     id: 38,
@@ -954,19 +957,19 @@ export const carProducts: Product[] = [
       { src: '/images/products/mercedes-maybach-gls-600/8.webp', alt: 'Black Mercedes-Maybach GLS 600, front three-quarter view from a second angle' },
     ],
     galleryNote:
-      'The supplied photos show the pre-facelift X167 Maybach GLS with a four-seat rear cabin. No price is printed because the local dealer quotes this car on request only.',
+      'The supplied photos show the pre-facelift X167 Maybach GLS with a four-seat rear cabin. The price shown is the one published Bangladesh asking figure (a new 2023 car); the 2024 car in local stock is quoted on request.',
     views: 300,
     dateAdded: '2026-11-28',
-    price: null,
+    price: 65000000,
     priceStatus: 'estimated',
     oldPrice: null,
     priceEstimated: true,
-    priceDisplayNote: '(Price on request — no published Bangladesh figure)',
+    priceEstimateLine: '(Listed price — new 2023 GLS 600; the 2024 car is price on request)',
     purchaseMode: 'notify',
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
-      'BEG Autos lists a brand-new 2024 Mercedes-Maybach GLS 600 at "contact for price" (checked 28 November 2026). No public Bangladesh figure was found, so this page intentionally shows no taka amount rather than inventing one.',
+      'A brand-new 2023 Mercedes-Maybach GLS 600 was listed on Bikroy by CAR BAZAR (Banani) at ৳6.50 crore, fixed, checked 28 November 2026. BEG Autos lists a brand-new 2024 GLS 600 at "contact for price". No used 2021–2024 GLS 600 with a published asking price was found, and the cheaper "GLS 450 Maybach conversion" ads are modified GLS 450s, not GLS 600s, so they are not used here.',
     carSpecs: {
       generation: 'X167 Mercedes-Maybach GLS, pre-facelift (2020–2023)',
       bodyType: 'SUV',
@@ -1002,7 +1005,7 @@ export const carProducts: Product[] = [
         'Refrigerated rear console and champagne flutes holder',
       ],
       limitations: [
-        'No published Bangladesh price — the local dealer quotes on request',
+        'Only one published Bangladesh figure exists (a new 2023 car); the local dealer quotes other cars on request',
         'The car is a 2020–2023 pre-facelift example; the 2024 facelift differs outside and inside',
         'Running costs and tyre replacement are super-luxury level',
         'Four-seat layout gives up the five-seat practicality of a GLS 600',
@@ -1014,7 +1017,7 @@ export const carProducts: Product[] = [
         id: 'gls600',
         label: 'GLS 600 4MATIC',
         summary: '4.0-litre twin-turbo V8, 557 hp, 9-speed automatic, 4MATIC; the only Maybach GLS grade',
-        price: null,
+        price: 65000000,
       },
     ],
     specSheet: emptySpecSheet('Mercedes-Maybach', 'GLS 600 (X167)', '2020–2023'),
@@ -1022,8 +1025,10 @@ export const carProducts: Product[] = [
 
   /**
    * Porsche Cayenne — third generation E3 (2019–2023) in pre-facelift form.
-   * No Porsche dealer exists in Bangladesh and no public price was found;
-   * all three variants therefore show "Price unavailable". The black car
+   * No Porsche dealer exists in Bangladesh and no current marketplace listing
+   * was found. The only Bangladesh figure is Continental Motors' 2022 quote
+   * for a 2020 E-Hybrid (৳2.70 crore), which prices that variant only; the
+   * base Cayenne and Cayenne S stay "Price unavailable". The black car
    * carries a SANAM CARS showroom plate (files 1–2), which is left visible.
    */
   {
@@ -1057,7 +1062,7 @@ export const carProducts: Product[] = [
       { src: '/images/products/porsche-cayenne/7.webp', alt: 'Silver Porsche Cayenne, straight rear view with PORSCHE lettering' },
     ],
     galleryNote:
-      'The gallery shows two cars: a black example with red leather and a silver example. The black car carries a SANAM CARS showroom plate, left visible as supplied. No price is printed because no published Bangladesh figure was found.',
+      'The gallery shows two cars: a black example with red leather and a silver example. The black car carries a SANAM CARS showroom plate, left visible as supplied. Only the E-Hybrid has a published Bangladesh figure; the base car and the S are quoted on request.',
     views: 280,
     dateAdded: '2026-11-28',
     price: null,
@@ -1065,11 +1070,12 @@ export const carProducts: Product[] = [
     oldPrice: null,
     priceEstimated: true,
     priceDisplayNote: '(Price unavailable — no published Bangladesh figure)',
+    priceEstimateLine: '(Last published dealer quote — 2020 E-Hybrid, Continental Motors, 2022)',
     purchaseMode: 'notify',
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
-      'No Porsche Cayenne was listed on Bikroy or any other public Bangladesh marketplace checked on 28 November 2026, and Porsche has no official dealer here. The page therefore shows no taka figure rather than a guess; an importer quotation is required.',
+      'No Porsche Cayenne was listed on Bikroy or any other public Bangladesh marketplace checked on 28 November 2026, and Porsche has no official dealer here. The only Bangladesh figure found is Dhaka Tribune\'s October 2022 report that Continental Motors sold the 2020 Cayenne E-Hybrid at about ৳2.70 crore; that single, dated quote prices the E-Hybrid variant only. The base Cayenne and Cayenne S have no verified local price, so they show "Price unavailable" rather than a converted foreign MSRP.',
     carSpecs: {
       generation: 'Third generation E3, pre-facelift (2019–2023)',
       bodyType: 'SUV',
@@ -1149,7 +1155,7 @@ export const carProducts: Product[] = [
         id: 'cayenne-e-hybrid',
         label: 'Cayenne E-Hybrid',
         summary: '3.0-litre V6 plug-in hybrid, 462 hp combined, 8-speed Tiptronic S',
-        price: null,
+        price: 27000000,
         specs: {
           engine: '3.0-litre turbo V6 plug-in hybrid',
           power: '462 hp combined',
@@ -1350,12 +1356,12 @@ export const carProducts: Product[] = [
     oldPrice: null,
     priceEstimated: true,
     priceRange: { low: 9590000, high: 11200000 },
-    priceEstimateLine: '(Estimated price — 2021 Executive Lounge listings, not a quotation)',
+    priceEstimateLine: '(Estimated price — 2021–2022 asking prices by trim, not a quotation)',
     purchaseMode: 'notify',
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
-      'Bikroy listings checked on 28 November 2026: 2021 Alphard Executive Lounge 2.5 Hybrid AWD cars were listed at ৳95.9 lakh, ৳1.05 crore and ৳1.12 crore. These are used-import asking prices; the car in the photos is not confirmed as an Executive Lounge.',
+      'Bikroy listings checked on 28 November 2026: 2021 Alphard Executive Lounge 2.5 Hybrid AWD cars were listed at ৳95.9 lakh, ৳1.02 crore, ৳1.05 crore and ৳1.12 crore. The S and S-C Package trims were listed at ৳93.5 lakh and ৳1.03 crore for 2021 cars. These are used-import asking prices; the car in the photos is not confirmed as an Executive Lounge.',
     carSpecs: {
       generation: 'Third generation AH30 facelift (2018–2023)',
       bodyType: 'MPV',
@@ -1392,7 +1398,7 @@ export const carProducts: Product[] = [
       ],
       limitations: [
         'The front grille, wheels and red calipers are aftermarket, not factory',
-        'Only the Executive Lounge hybrid has a local price anchor; S and V6 are on request',
+        'The 3.5 V6 has no live Bangladesh listing; only the 2.5 hybrid trims have local price anchors',
         'The third row is best for children on long trips',
         'The boot is small with all seven seats in use',
         'Hybrid battery condition should be checked on a used import',
@@ -1419,7 +1425,7 @@ export const carProducts: Product[] = [
         id: 's-hybrid',
         label: 'S 2.5 Hybrid',
         summary: 'Same 2.5-litre hybrid drivetrain with a sportier trim and fewer rear-seat features',
-        price: null,
+        price: 9800000,
         specs: {
           engine: '2.5-litre petrol hybrid (2AR-FXE)',
           power: '197 hp system output',
