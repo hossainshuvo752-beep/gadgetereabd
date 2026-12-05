@@ -46,16 +46,19 @@ export const STATIC_ROUTES: { path: string; lastChanged: string }[] = [
 
 /**
  * Every route prefix that must NOT appear in sitemap.xml — private/utility
- * or deliberately noindex pages. KEEP IN SYNC with the disallow list in
- * src/app/robots.ts AND the noindex metadata on those routes (search,
- * admin, order-confirmation already carry `robots: { index: false }`).
+ * or deliberately noindex pages. The noindex metadata on those routes
+ * (each route's own layout) is what keeps them out of the index.
  *
- * ADDING A NON-INDEXABLE PAGE: create the page as usual, then add its
- * route prefix here AND to robots.ts's disallow list (plus a noindex
- * metadata entry for good measure). If you create a new static page and
- * add it to neither list, the build-time check warns about it — deciding
- * "indexable → STATIC_ROUTES" vs "private → EXCLUDED_ROUTES" is the only
- * manual step the sitemap will ever need for a new page.
+ * DELIBERATELY NOT THE SAME LIST AS robots.txt: robots.txt now blocks
+ * only /admin and /api. Every other route listed here stays CRAWLABLE on
+ * purpose, because Google must be able to fetch the page to read its
+ * `robots: { index: false, follow: false }` tag — a Disallow rule would
+ * stop that fetch and the page could still be indexed by its URL.
+ *
+ * ADDING A NON-INDEXABLE PAGE: create the page as usual, add its route
+ * prefix here and a noindex metadata entry to its layout (not to
+ * robots.txt). If you create a new static page and add it to neither
+ * list, the build-time check warns about it.
  */
 export const EXCLUDED_ROUTES: string[] = [
   '/api', // JSON endpoints — never for crawlers

@@ -1,5 +1,15 @@
 import React from 'react';
 import Link from 'next/link';
+import type { Metadata } from 'next';
+
+/**
+ * 404 screen. Not a page anyone should find in search: noindex,nofollow in
+ * the server-rendered HTML, and no canonical pointing at another page.
+ */
+export const metadata: Metadata = {
+  title: 'Page not found',
+  robots: { index: false, follow: false },
+};
 
 export default function NotFound() {
   return (
