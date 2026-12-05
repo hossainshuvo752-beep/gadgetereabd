@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Contact Us',
   description:
-    'Get in touch with the Jupiter BD team — questions, corrections, feedback, and partnership inquiries.',
+    'Get in touch with the Jupiter BD team — questions, corrections, feedback and review requests.',
   alternates: { canonical: '/contact' },
 };
 
