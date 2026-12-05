@@ -19,6 +19,12 @@ import {
  * NOTE: URLs are slugs, not numeric ids. Old numeric links (/shop/3) now
  * 404 gracefully via notFound() — they were never indexed broadly and the
  * sitemap has been updated to the slug URLs.
+ *
+ * DUPLICATE CONTENT: this page renders ~90% the same content as its
+ * /quick-look/<slug> twin (same template, gallery and CTA row), so it is NOT
+ * the URL search engines should index. The canonical therefore points at the
+ * Quick Look twin, and the sitemap lists only the twin (src/lib/sitemapData.ts).
+ * Both URLs stay live for visitors; no route is deleted or redirected.
  */
 export function generateStaticParams() {
   // Information-only entries have no Shop page at all (their Quick Look page
@@ -37,9 +43,11 @@ export async function generateMetadata({
   const product = products.find((p) => slugify(p.title) === slug);
   if (!product) return { title: 'Product not found | Jupiter BD' };
 
-  // Buying-intent metadata, generated from real product data only
-  // (shared builder in lib/productSeo.ts — same copy basis as the Quick
-  // Look route; hand-tuned per-product description phrases included).
+  // Price-first metadata, generated from real product data only (shared
+  // builder in lib/productSeo.ts — same copy basis as the Quick Look
+  // route; hand-tuned per-product description phrases included). The
+  // canonical deliberately points at the Quick Look twin: this page is the
+  // near-duplicate of that one, so that URL owns the indexing signals.
   const title = shopSeoTitle(product);
   const description = shopSeoDescription(product);
   // Social card: a product with its own 1200x630 card (ogImage) uses it
@@ -50,7 +58,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: { canonical: `/shop/${slugify(product.title)}` },
+    alternates: { canonical: `/quick-look/${slugify(product.title)}` },
     openGraph: {
       title,
       description,

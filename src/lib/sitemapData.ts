@@ -120,18 +120,13 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly' as const,
       priority: 0.8,
     };
-    // Information-only products (quickLookOnly) have no Shop URL — that route
-    // 404s — so only their Quick Look page belongs in the sitemap.
-    if (product.quickLookOnly) return [quickLook];
-    return [
-      {
-        url: `${SITE_URL}/shop/${slugify(product.title)}`,
-        lastModified,
-        changeFrequency: 'weekly' as const,
-        priority: 0.8,
-      },
-      quickLook,
-    ];
+    // Shop product pages (/shop/<slug>) are near-duplicates of their
+    // /quick-look/<slug> twin (~90% identical content) and rel=canonical
+    // points at that twin (src/app/shop/[slug]/page.tsx), so only the Quick
+    // Look URL belongs in the sitemap. The /shop listing page stays listed
+    // through STATIC_ROUTES above; the product routes themselves stay live
+    // for visitors and are not redirected or deleted.
+    return [quickLook];
   });
 
   // Blog category pages (/category/<name>) — derived from the posts data so
