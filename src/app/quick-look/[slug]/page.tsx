@@ -11,6 +11,7 @@ import {
 } from '@/lib/productSeo';
 import { getQuickLookContent } from '@/lib/quickLookContent';
 import QuickLookGuideSection from '@/components/QuickLookGuide';
+import AdSenseScript from '@/components/AdSenseScript';
 
 /**
  * Individual Quick Look detail page: /quick-look/honor-robot-phone,
@@ -97,6 +98,10 @@ export default async function QuickLookProductPage({
   // Long-form guide exists for this slug only when written; products
   // without an entry render nothing extra (no thin duplicate content).
   const guide = getQuickLookContent(slugify(product.title));
+  // The AdSense loader is rendered HERE rather than by a layout so this
+  // noindex thin car page (Product.quickLookNoindex) never loads it; every
+  // indexable Quick Look page loads it exactly once, in <head>.
+  const thin = product.quickLookNoindex === true;
 
   return (
     <>
@@ -115,6 +120,7 @@ export default async function QuickLookProductPage({
         <JsonLd data={productSchema(product, 'quick-look')} />
       )}
       {guide && <JsonLd data={faqSchema(guide.faqs)} />}
+      {!thin && <AdSenseScript />}
       <QuickLookDetail product={product} />
       {guide && (
         <QuickLookGuideSection guide={guide} productTitle={product.title} />

@@ -51,7 +51,7 @@ const SURFACES = [
   'src/app/shop/[slug]/page.tsx',
   'src/app/new-arrivals/page.tsx',
   'src/app/deals/page.tsx',
-  'src/app/quick-look/page.tsx',
+  'src/app/quick-look/(listing)/page.tsx',
   'src/app/quick-look/[slug]/page.tsx',
 ];
 
