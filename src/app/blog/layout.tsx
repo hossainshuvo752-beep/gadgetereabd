@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/siteUrl';
 import { DEFAULT_OG_IMAGE } from '@/lib/siteOgImage';
+import AdSenseScript from '@/components/AdSenseScript';
 
 /**
  * Blog index metadata. The title carries "Bangladesh" like every other
@@ -31,5 +32,11 @@ export const metadata: Metadata = {
 };
 
 export default function BlogLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      {/* Content route (blog index) — carries the AdSense loader. */}
+      <AdSenseScript />
+      {children}
+    </>
+  );
 }

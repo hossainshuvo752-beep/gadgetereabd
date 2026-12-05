@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { SITE_URL } from '@/lib/siteUrl';
 import { DEFAULT_OG_IMAGE } from '@/lib/siteOgImage';
+import AdSenseScript from '@/components/AdSenseScript';
 
 /**
  * Listing-page metadata for /quick-look. Worded to cover the WHOLE catalog
@@ -35,5 +36,12 @@ export const metadata: Metadata = {
 };
 
 export default function QuickLookLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      {/* Content route (Quick Look index + every product page) — carries the
+          AdSense loader. */}
+      <AdSenseScript />
+      {children}
+    </>
+  );
 }

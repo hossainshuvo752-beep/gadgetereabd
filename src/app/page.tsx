@@ -15,6 +15,7 @@ import WhyTrustUs from '@/components/WhyTrustUs';
 import NewsletterBanner from '@/components/NewsletterBanner';
 import HomeFAQ from '@/components/HomeFAQ';
 import JsonLd from '@/components/JsonLd';
+import AdSenseScript from '@/components/AdSenseScript';
 import { organizationSchema, websiteSchema } from '@/lib/schema';
 
 /**
@@ -77,6 +78,8 @@ export default function Home() {
       {/* Site-wide identity + searchbox schema (AEO Standards item 8). */}
       <JsonLd data={organizationSchema()} />
       <JsonLd data={websiteSchema()} />
+      {/* Content route — the only pages that carry the AdSense loader. */}
+      <AdSenseScript />
       <Hero post={featuredPost} />
       {/* Latest Posts section — now owns the page's H1 directly above the
           post grid (the old slim intro strip and separate "Latest Posts"

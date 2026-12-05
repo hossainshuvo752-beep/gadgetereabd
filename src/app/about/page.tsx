@@ -1,6 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import WhyTrustUs from '@/components/WhyTrustUs';
+import AdSenseScript from '@/components/AdSenseScript';
 
 // Honest stats only — no fabricated review/reader counts.
 const STATS = [
@@ -22,6 +23,8 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <section className="min-h-[calc(100vh-64px)] bg-bg-light">
+      {/* Content route — carries the AdSense loader. */}
+      <AdSenseScript />
       {/* Heading + tagline — own wrapper; container classes are byte-identical
           to the content wrapper below, so left edges align exactly */}
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-12">

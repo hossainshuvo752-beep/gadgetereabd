@@ -3,6 +3,7 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { posts } from '@/lib/posts';
 import ArticleCard from '@/components/ArticleCard';
+import AdSenseScript from '@/components/AdSenseScript';
 
 export async function generateMetadata({
   params,
@@ -26,6 +27,8 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
 
   return (
     <section className="min-h-[calc(100vh-64px)] bg-bg-light">
+      {/* Content route — carries the AdSense loader. */}
+      <AdSenseScript />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <h1 className="text-3xl font-bold text-text-heading mb-6">
           {category.charAt(0).toUpperCase() + category.slice(1)} Posts

@@ -14,6 +14,7 @@ import ProductsMentioned from '@/components/ProductsMentioned';
 import PostMeta from '@/components/PostMeta';
 import { CATEGORY_BADGE_COLORS } from '@/components/ArticleCard';
 import JsonLd from '@/components/JsonLd';
+import AdSenseScript from '@/components/AdSenseScript';
 import { articleSchema, faqSchema, mentionsSchema } from '@/lib/schema';
 import { SITE_URL } from '@/lib/siteUrl';
 import { localImageSize } from '@/lib/localImageSize';
@@ -171,6 +172,8 @@ export default async function PostsPage({ params }: Props) {
 
   return (
     <article className="min-h-screen bg-text-on-dark">
+      {/* Content route — carries the AdSense loader. */}
+      <AdSenseScript />
       {/* BlogPosting schema — headline/author/date mirror the visible header.
           Products MENTIONED in the article emit minimal name+brand Product
           schema only — never offers/ratings (nothing visible confirms them). */}

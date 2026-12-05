@@ -44,16 +44,11 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${inter.variable} h-full antialiased`}>
-      {/* Google AdSense site script — exact loader snippet, present in the
-          server-rendered <head> of every route (root layout). No ad units
-          are declared here; this only loads the AdSense library. */}
-      <head>
-        <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8171069652108687"
-          crossOrigin="anonymous"
-        />
-      </head>
+      {/* The AdSense loader deliberately does NOT live here any more: a root-
+          layout mount put it on /cart, /checkout, /login, /register, /account,
+          /free-order, /order-confirmation and /search, which render as
+          placeholders — screens AdSense forbids for ads. It is now rendered
+          by the content routes only, through <AdSenseScript />. */}
       <body className="min-h-full flex flex-col">
         {/* Cart store wraps the whole app (Header badge, cards, /cart, checkout) */}
         <AuthProvider>
