@@ -171,7 +171,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     descriptionOverride:
       'Redmi Note 15 Pro+ 5G price in Bangladesh (BD): ৳46,999 official, 8GB/256GB. 200MP OIS, 6500mAh, 100W. China import ৳40,000 unofficial.',
     shopDescriptionOverride:
-      'Buy the Redmi Note 15 Pro+ 5G in Bangladesh: ৳46,999 official (8GB/256GB) with a one-year Xiaomi Care warranty. 200MP OIS, 6500mAh, 100W.',
+      'Redmi Note 15 Pro+ 5G price in Bangladesh: ৳46,999 official (8GB/256GB) with a one-year Xiaomi Care warranty. 200MP OIS, 6500mAh, 100W.',
   },
   /** Realme C85 Pro — an official Bangladesh launch sold in three memory
    *  configurations, so the description lists all three from the data (a
@@ -191,7 +191,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     descriptionFromVersionPrices: true,
     descriptionTail: 'Colors, specs and warranty.',
     shopDescriptionOverride:
-      'Buy the Xiaomi Redmi Note 17 Pro in Bangladesh: ৳54,999 official (8GB+256GB), or the China version from about ৳32,000 unofficially. 6.83-inch 1.5K 120Hz AMOLED, 8,340mAh.',
+      'Xiaomi Redmi Note 17 Pro price in Bangladesh: ৳54,999 official, China import from ৳32,000. 6.83-inch 1.5K 120Hz AMOLED, 8,340mAh.',
   },
   'realme-c85-pro': {
     shopSpecs: '6.8-inch 120Hz AMOLED, 7000mAh battery, 45W charging',
@@ -200,7 +200,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     descriptionFromVariantPrices: true,
     descriptionTail: 'Colors, full specs and warranty.',
     shopDescriptionOverride:
-      'Buy the Realme C85 Pro in Bangladesh: ৳20,999 for 6GB/128GB, ৳22,999 for 8GB/128GB and ৳24,999 for 8GB/256GB at official launch prices. 6.8-inch 120Hz AMOLED, 7000mAh.',
+      'Realme C85 Pro price in Bangladesh: ৳20,999 for 6GB/128GB, ৳22,999 for 8GB/128GB and ৳24,999 for 8GB/256GB. 6.8-inch 120Hz AMOLED, 7000mAh.',
   },
   /** Realme Neo 8 — a China-market phone with no official Bangladesh launch,
    *  documented on Quick Look only (quickLookOnly + purchaseMode 'info'). The
@@ -230,7 +230,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     descriptionFromVariantPrices: true,
     descriptionTail: 'Colors, specs, 50MP ZEISS telephoto camera and 7,200mAh battery.',
     shopDescriptionOverride:
-      'Buy the Vivo V80 in Bangladesh: ৳79,999 for 8GB/128GB and ৳89,999 for 8GB/256GB at official launch prices. 6.59-inch 144Hz AMOLED, ZEISS cameras, 7,200mAh.',
+      'Vivo V80 price in Bangladesh: ৳79,999 for 8GB/128GB and ৳89,999 for 8GB/256GB at official launch prices. 6.59-inch 144Hz AMOLED, ZEISS cameras, 7,200mAh.',
   },
   /** Audi Q7 — first car page. Used-market prices are estimates (৳85 lakh–
    *  ৳99 lakh, base price ৳92 lakh); the description is generated from
@@ -489,16 +489,15 @@ function priceWithStatus(product: Product): string {
   }
 }
 
-/** Shop title template: "{Product} — Buy Online in Bangladesh | Jupiter BD".
- *  A product nobody can buy in Bangladesh (the Apple HomeView) must not use
- *  that claim, so a per-product exact title can replace it. */
+/** Shop title template: "{Product} — Price in Bangladesh | Jupiter BD".
+ *  This site does not sell, take payment or deliver, so no shop title may
+ *  claim a sale (the previous template read "Buy Online in Bangladesh").
+ *  A product with no Bangladesh price at all (the Apple HomeView) must not
+ *  claim one either, so a per-product exact title can replace this. */
 export function shopSeoTitle(product: Product): string {
   const copy = seoCopy[slugOf(product)];
   if (copy?.shopTitleOverride) return copy.shopTitleOverride;
-  // Cars are information-only (Notify Me, no cart, never sold here), so the
-  // car title claims a price, not a sale.
-  if (isCar(product)) return `${product.title} — Price in Bangladesh | ${BRAND_NAME}`;
-  return `${product.title} — Buy Online in Bangladesh | ${BRAND_NAME}`;
+  return `${product.title} — Price in Bangladesh | ${BRAND_NAME}`;
 }
 
 /** Cars (category 'Cars') exist for information only: the shared Shop copy —
@@ -510,11 +509,16 @@ function isCar(product: Product): boolean {
 }
 
 /**
- * Shop description. Matches the SEO brief per product state:
- * - regular: "Buy {Product} in Bangladesh. {Specs}. Price: ৳X. In stock, fast delivery."
- * - deal: "Buy {Product} in Bangladesh. Now ৳X (was ৳Y), {spec clause}. In stock."
- * - estimated+available: "Coming soon: {Product} in Bangladesh. Estimated price ৳X. Reserve your spot for launch updates."
- * - upcoming (pre-order): "Pre-order {Product} in Bangladesh. {Specs}, estimated price ৳X. Reserve yours before stock runs out."
+ * Shop description. Every branch is price-first and states only what the
+ * product data supports: this site is an information site, so no description
+ * may say buy, order, in stock, delivery or cash on delivery.
+ * - regular: "{Product} price in Bangladesh: ৳X. {Specs}."
+ * - deal: "{Product} price in Bangladesh: ৳X, down from ৳Y. {Specs}."
+ * - estimated: "{Product} price in Bangladesh: about ৳X (estimated). {Specs}."
+ * - upcoming: "{Product} price in Bangladesh: about ৳X (expected at launch). {Specs}."
+ * - no price: "{Product} price in Bangladesh: not announced yet. {Specs}."
+ * Every figure is read from the product record (price, oldPrice,
+ * priceRange), never typed into the copy.
  */
 export function shopSeoDescription(product: Product): string {
   const copy = seoCopy[slugOf(product)];
@@ -535,28 +539,26 @@ export function shopSeoDescription(product: Product): string {
   const specs = copy?.shopSpecs ?? 'solid specs';
 
   if (product.status === 'upcoming') {
-    const price =
-      product.price !== null
-        ? `estimated price ${taka(product.price)}`
-        : 'price to be announced';
-    return `Pre-order ${product.title} in Bangladesh. ${specs}, ${price}. Reserve yours before stock runs out.`;
+    return product.price !== null
+      ? `${product.title} price in Bangladesh: about ${taka(product.price)} (expected at launch). ${specs}.`
+      : `${product.title} price in Bangladesh: not announced yet. ${specs}.`;
   }
 
   if (product.priceEstimated) {
-    const price =
-      product.price !== null ? `Estimated price ${taka(product.price)}.` : '';
-    return `Coming soon: ${product.title} in Bangladesh. ${price} Reserve your spot for launch updates.`;
+    return product.price !== null
+      ? `${product.title} price in Bangladesh: about ${taka(product.price)} (estimated, not yet official). ${specs}.`
+      : `${product.title} price in Bangladesh: not announced yet. ${specs}.`;
   }
 
   if (product.price === null) {
-    return `Buy ${product.title} in Bangladesh. ${specs}. Price coming soon.`;
+    return `${product.title} price in Bangladesh: not announced yet. ${specs}.`;
   }
 
   if (product.oldPrice !== null) {
-    return `Buy ${product.title} in Bangladesh. Now ${taka(product.price)} (was ${taka(product.oldPrice)}), ${specs}. In stock, fast delivery.`;
+    return `${product.title} price in Bangladesh: ${taka(product.price)}, down from ${taka(product.oldPrice)}. ${specs}.`;
   }
 
-  return `Buy ${product.title} in Bangladesh. ${specs}. Price: ${taka(product.price)}. In stock, fast delivery.`;
+  return `${product.title} price in Bangladesh: ${taka(product.price)}. ${specs}.`;
 }
 
 function slugOf(product: Product): string {
