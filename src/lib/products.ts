@@ -288,6 +288,13 @@ export interface Product {
    *  the Quick Look listing (that page is a spec sheet, not a shop).
    *  Pair it with `purchaseMode: 'info'` so the page carries no buttons. */
   quickLookOnly?: boolean;
+  /** Quick Look indexability, for a car page that is still THIN (about
+   *  450–550 words, no full guide). When true the /quick-look/<slug> page
+   *  renders `robots: { index: false }` — it stays live and listed under
+   *  Cars, but stays out of sitemap.xml until a full guide exists.
+   *  Optional, defaults to false (indexable). Used: 12 cars without a full
+   *  guide; the Audi Q7 has one and stays indexable. */
+  quickLookNoindex?: boolean;
   /** 'available' = officially released/available in Bangladesh; 'upcoming' =
    *  announced but not yet officially available (pre-order stage). */
   status: 'available' | 'upcoming';

@@ -126,6 +126,10 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
     // Look URL belongs in the sitemap. The /shop listing page stays listed
     // through STATIC_ROUTES above; the product routes themselves stay live
     // for visitors and are not redirected or deleted.
+    //
+    // A thin car Quick Look page (quickLookNoindex) is also left out: it is
+    // noindex until a full guide exists (see memory.md rule).
+    if (product.quickLookNoindex) return [];
     return [quickLook];
   });
 

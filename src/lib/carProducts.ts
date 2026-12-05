@@ -91,6 +91,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 18000000, high: 22000000 },
     priceEstimateLine: '(Estimated price — limited LCI availability, varies by year and grade)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -243,6 +246,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 25000000, high: 28000000 },
     priceEstimateLine: '(Estimated price — 2023 listing used as a guide for the rarer LCI)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -376,6 +382,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 59000000, high: 69500000 },
     priceEstimateLine: '(Estimated price — 2022–2024 asking prices by grade, not a quotation)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -519,6 +528,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 7500000, high: 13000000 },
     priceEstimateLine: '(Estimated used price — varies by year, mileage and grade)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -670,6 +682,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 18500000, high: 28500000 },
     priceEstimateLine: '(Estimated price — used and new asking prices, varies by year and grade)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -819,6 +834,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 29900000, high: 35000000 },
     priceEstimateLine: '(Estimated price — used W223 asking prices, not a quotation)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -966,6 +984,9 @@ export const carProducts: Product[] = [
     priceEstimated: true,
     priceEstimateLine: '(Listed price — new 2023 GLS 600; the 2024 car is price on request)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -1072,6 +1093,9 @@ export const carProducts: Product[] = [
     priceDisplayNote: '(Price unavailable — no published Bangladesh figure)',
     priceEstimateLine: '(Last published dealer quote — 2020 E-Hybrid, Continental Motors, 2022)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -1217,6 +1241,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 57000000, high: 69000000 },
     priceEstimateLine: '(Listed price — 2023 Autobiography P460e LWB; other engines price on request)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -1358,6 +1385,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 9590000, high: 11200000 },
     priceEstimateLine: '(Estimated price — 2021–2022 asking prices by trim, not a quotation)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -1501,6 +1531,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 45000000, high: 50000000 },
     priceEstimateLine: '(Estimated range — 2023–2025 ZX listings, ৳4.50–5.00 crore)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:
@@ -1648,6 +1681,9 @@ export const carProducts: Product[] = [
     priceRange: { low: 23000000, high: 23500000 },
     priceEstimateLine: '(Listed price — 2024 VX First Edition 2.7 petrol, 3,000–5,000 km)',
     purchaseMode: 'notify',
+    /** Thin page (~450–550 words, no full guide yet): noindex + out of the
+     *  sitemap until the guide section is written (see memory.md rule). */
+    quickLookNoindex: true,
     status: 'available',
     priceCheckedAt: '2026-11-28',
     priceNote:

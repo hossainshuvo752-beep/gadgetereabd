@@ -47,10 +47,17 @@ export async function generateMetadata({
   const shareImage = product.ogImage ?? product.heroImage;
   const social = shareImage ? [{ url: shareImage }] : undefined;
 
+  // Thin car pages (about 450–550 words, no full guide yet) carry
+  // `quickLookNoindex` in the product data: they stay live and listed under
+  // Cars, but render noindex so they are not offered for indexing until a
+  // full guide exists (see memory.md rule). Every other product is indexed.
+  const thin = product.quickLookNoindex === true;
+
   return {
     title: { absolute: title },
     description,
     alternates: { canonical: `/quick-look/${slugify(product.title)}` },
+    ...(thin ? { robots: { index: false, follow: true } } : {}),
     openGraph: {
       title,
       description,
