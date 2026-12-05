@@ -77,13 +77,13 @@ const SECTIONS: LegalSection[] = [
     bullets: [
       'Essential storage — remembers your cart, your anonymous analytics IDs, and whether you have already seen the newsletter popup. These are set by us, not by advertisers.',
       'Analytics — the anonymous IDs described in section 3 let us count sessions and page views without identifying you.',
-      'Advertising — Google AdSense is loaded on pages with editorial content. Google and its partners may set advertising cookies and web beacons when you visit those pages.',
+      'Advertising — Google AdSense is loaded to display advertising on this site. Google and its partners may set advertising cookies and web beacons when you visit.',
     ],
   },
   {
     heading: '5. Google Advertising and Third-Party Vendors',
     paragraphs: [
-      'We use Google AdSense (publisher ID ca-pub-8171069652108687) to display advertising on pages that carry our editorial content.',
+      'We use Google AdSense (publisher ID ca-pub-8171069652108687) to display advertising on this site.',
       'Google, as a third-party vendor, uses cookies to serve ads on this site. Google’s use of advertising cookies enables it and its partners to serve ads to you based on your visit to this site and/or other sites on the internet.',
       'Third-party vendors and ad networks may also place and read their own cookies, web beacons or similar technologies on this site, and may collect your IP address and information about your browser as part of serving an ad. We do not control those technologies; their use is governed by their own privacy policies.',
       'You can opt out of personalised advertising from Google at https://adssettings.google.com, and opt out of participating third-party vendors’ use of cookies for personalised advertising at https://www.aboutads.info/choices. You can also block or delete cookies in your browser settings; the site remains readable, though your cart and preferences may not persist.',
