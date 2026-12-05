@@ -261,6 +261,16 @@ export default function ContactPage() {
       fallback={
         <section className="min-h-[calc(100vh-64px)] bg-bg-light">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            {/* The page's ONE H1 is repeated in this Suspense fallback so
+                it also exists in the server-rendered HTML (the form itself
+                needs useSearchParams, which suspends). Once the form is
+                hydrated this fallback is replaced, so the page never shows
+                two headings. */}
+            <h1 className="text-3xl font-bold text-text-heading mb-2">Contact Us</h1>
+            <p className="text-text-body mb-10">
+              Have a question, feedback, or a product you want us to review next? Tell us below —
+              we read every message.
+            </p>
             <p className="text-text-body">Loading contact form…</p>
           </div>
         </section>
