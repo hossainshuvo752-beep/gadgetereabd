@@ -2,7 +2,8 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Checkout',
-  description: 'Complete your Jupiter BD order — cash on delivery, bKash, and Nagad supported.',
+  description:
+    'Send Jupiter BD a product request: no payment is taken on this site and nothing is shipped.',
 };
 
 export default function CheckoutLayout({ children }: { children: React.ReactNode }) {

@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: `%s | ${BRAND_NAME}`,
   },
   description:
-    "Honest gadget reviews, buying guides, and tech news for Bangladesh. No sponsorships, no bias — just real reviews you can trust.",
+    "Gadget prices, specs and buying guides for Bangladesh. We do not sell products, and no brand pays for a verdict.",
   openGraph: {
     type: "website",
     siteName: BRAND_NAME,

@@ -6,8 +6,8 @@ import WhyTrustUs from '@/components/WhyTrustUs';
 const STATS = [
   { value: 'Est. 2026', label: 'Founded for Bangladeshi readers' },
   { value: '🇧🇩', label: 'Focused on the Bangladesh market' },
-  { value: 'বাংলা + EN', label: 'Every piece in both languages' },
-  { value: 'Hands-on', label: 'We test before we recommend' },
+  { value: 'বাংলা + EN', label: 'Selected guides carry a Bangla summary' },
+  { value: 'Sourced', label: 'Specs checked against manufacturer data' },
 ];
 
 import type { Metadata } from 'next';
@@ -15,7 +15,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'About Us — Who We Are & Why You Can Trust Us',
   description:
-    'Jupiter BD is Bangladesh\u2019s honest source for gadget reviews, guides, and buying advice \u2014 hands-on testing, no paid bias, in Bangla and English.',
+    'Jupiter BD is an independent source for gadget prices, specs, guides and buying advice in Bangladesh \u2014 no paid placements, with selected guides in Bangla.',
   alternates: { canonical: '/about' },
 };
 
@@ -51,14 +51,15 @@ export default function AboutPage() {
           <p className="text-text-body leading-relaxed mb-4">
             In our first phase we&apos;re focused on what most of our readers actually buy and use
             every day: PCs, laptops, and everything Windows — from budget student laptops to
-            programming and gaming builds. And because half the country thinks in Bangla, our
-            content comes in both Bangla and English, side by side.
+            programming and gaming builds. Our main guides are in English, and selected guides add a
+            short Bangla summary for readers who prefer it.
           </p>
           <p className="text-text-body leading-relaxed">
-            Everything we recommend is tested hands-on before it goes live — real usage, real
-            benchmarks, real battery runs. We don&apos;t run paid placements or sponsored
-            &ldquo;reviews,&rdquo; and brands can&apos;t buy a verdict here. If a product has a
-            flaw, we say so. If it isn&apos;t worth your taka, we say that too.
+            Where we test a product ourselves, we say so. Otherwise our guides are based on
+            manufacturer specifications and market research, with prices checked against
+            Bangladeshi retailers and the date of the check recorded on the page. We don&apos;t
+            run paid placements or sponsored &ldquo;reviews,&rdquo; and brands can&apos;t buy a
+            verdict here. If the specs or the price don&apos;t hold up, we say so.
           </p>
         </div>
 
@@ -92,7 +93,7 @@ export default function AboutPage() {
             Ready for your next gadget decision?
           </h2>
           <p className="text-text-on-dark/70 mb-6">
-            Read our latest reviews and guides, or browse the shop — no sponsored nonsense, ever.
+            Read our latest guides, or check current prices — no sponsored nonsense, ever.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link
@@ -105,7 +106,7 @@ export default function AboutPage() {
               href="/shop"
               className="px-6 py-2.5 border border-text-on-dark/30 text-text-on-dark font-medium rounded-md hover:bg-text-on-dark/10 transition-colors"
             >
-              Browse the Shop
+              Browse Current Prices
             </Link>
           </div>
         </div>

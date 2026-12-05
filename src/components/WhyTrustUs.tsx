@@ -5,20 +5,21 @@ const WhyTrustUs: React.FC = () => {
   const trustPoints = [
     {
       id: 1,
-      title: 'Genuine Testing',
-      description: 'Every product is tested hands-on before we review it',
+      title: 'Sourced, Not Guessed',
+      description:
+        'Where we test a product ourselves, we say so. Otherwise our guides are based on manufacturer specifications and market research.',
       icon: '✅', // checkmark emoji
     },
     {
       id: 2,
-      title: 'No Paid Bias',
-      description: 'Our reviews are honest, never influenced by sponsorships',
+      title: 'No Paid Placements',
+      description: 'Brands cannot pay for coverage or a verdict — we take no sponsorships',
       icon: '🛡️', // shield emoji
     },
     {
       id: 3,
-      title: 'Bangla + English',
-      description: 'Content available in both languages for everyone',
+      title: 'Bangla Summaries',
+      description: 'Selected guides include a short Bangla summary alongside the English article',
       icon: '🌐', // globe emoji (for language)
     },
     {
@@ -40,7 +41,7 @@ const WhyTrustUs: React.FC = () => {
             component (text unchanged). */}
         <HomeSectionHeading
           title="Why Trust Jupiter BD"
-          support="Genuine testing, honest reviews — no sponsorships, no bias"
+          support="Independent guides — no sponsorships, no paid placements"
         />
         {/* Mobile: 2x2 card grid (reference-style); sm+ keeps the previous
             2-col / lg 4-col desktop layout unchanged. */}

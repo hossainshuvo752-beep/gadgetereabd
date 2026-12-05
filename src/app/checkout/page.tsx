@@ -8,6 +8,7 @@ import { useCart } from '@/context/CartContext';
 import { supabase } from '@/lib/supabase';
 import { track } from '@/lib/tracking';
 import { makeOrderNumber } from '@/lib/orderNumber';
+import LegalLinks from '@/components/LegalLinks';
 
 /**
  * Checkout page — demo only (no payment backend). Two modes:
@@ -238,7 +239,11 @@ function CheckoutInner() {
   return (
     <section className="py-12 bg-bg-light min-h-[calc(100vh-64px)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-3xl font-bold text-text-heading mb-8">Checkout</h1>
+        <h1 className="text-3xl font-bold text-text-heading mb-2">Checkout</h1>
+        <p className="text-text-body mb-8">
+          This form records a request only — no payment is taken on this site and nothing is
+          shipped. We do not sell or deliver products.
+        </p>
 
         <div className="grid gap-8 lg:grid-cols-5">
           {/* Billing / shipping form */}
@@ -380,6 +385,7 @@ function CheckoutInner() {
             >
               {placing ? 'Placing Order…' : 'Place Order'}
             </button>
+            <LegalLinks />
           </form>
 
           {/* Order summary */}

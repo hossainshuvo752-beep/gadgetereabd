@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import { useNewsletterSignup } from '@/hooks/useNewsletterSignup';
 import HomeSectionHeading from './HomeSectionHeading';
+import LegalLinks from './LegalLinks';
 
 const NewsletterBanner: React.FC = () => {
   const [email, setEmail] = useState('');
@@ -82,6 +83,7 @@ const NewsletterBanner: React.FC = () => {
           <p className="mt-2 text-text-on-dark/50 text-sm">
             We respect your privacy. Unsubscribe anytime.
           </p>
+          <LegalLinks className="mt-1 text-text-on-dark/50 text-center" />
         </div>
       </div>
     </section>

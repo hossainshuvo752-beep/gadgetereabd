@@ -6,6 +6,7 @@ import { products, slugify } from '@/lib/products';
 import { isPurchaseSurface } from '@/components/ProductActions';
 import { supabase } from '@/lib/supabase';
 import { track } from '@/lib/tracking';
+import LegalLinks from '@/components/LegalLinks';
 
 type FormState = {
   name: string;
@@ -222,6 +223,7 @@ function ContactInner() {
                 >
                   {sending ? 'Sending…' : 'Send Message'}
                 </button>
+                <LegalLinks />
               </form>
             )}
           </div>
@@ -238,7 +240,7 @@ function ContactInner() {
                 hossainshuvo752@gmail.com
               </a>
               <p className="text-xs text-text-body mt-2">
-                Temporary address — we&apos;ll swap in our real inbox once it&apos;s live.
+                We read every message and reply as soon as we can.
               </p>
             </div>
 

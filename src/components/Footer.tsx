@@ -21,7 +21,7 @@ const Footer: React.FC = () => {
               Your honest guide to gadgets in Bangladesh.
             </p>
             <p className="text-text-on-dark/70">
-              Real reviews, real trust — no sponsorships, no bias.
+              Independent buyer’s guides — no sponsorships, no paid placements.
             </p>
             {/* Social icons were removed on 2026-10-22: every one of them was
                 an href="#" dead link and no real profile URL exists yet.

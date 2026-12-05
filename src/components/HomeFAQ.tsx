@@ -20,17 +20,17 @@ const HomeFAQ: React.FC = () => {
     {
       id: 3,
       question: 'Can I buy products directly from Jupiter BD?',
-      answer: 'Jupiter BD is a review and information platform. We do not sell products directly, but we provide links to trusted retailers where you can purchase reviewed items.',
+      answer: 'Jupiter BD is an information site. We do not sell products — we publish verified prices, specs and buying notes so you can buy from the retailer of your choice.',
     },
     {
       id: 4,
       question: 'Do you cover both Bangla and English content?',
-      answer: 'Yes, we provide content in both Bangla and English to serve all Bangladeshi tech enthusiasts. Language toggles are available on applicable articles.',
+      answer: 'Selected guides include a short Bangla summary alongside the English article; the rest of the site is in English.',
     },
     {
       id: 5,
       question: 'How often do you publish new reviews?',
-      answer: 'We publish new reviews and tech articles multiple times per week, with a focus on timely coverage of new product launches and market trends.',
+      answer: 'We publish when there is a launch or a price change worth covering, usually several times a month.',
     },
   ];
 

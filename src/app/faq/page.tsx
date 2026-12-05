@@ -19,12 +19,12 @@ const FAQS: FaqItem[] = [
   {
     question: 'What is Jupiter BD?',
     answer:
-      'Jupiter BD is Bangladesh\u2019s honest source for gadget reviews, guides, and buying advice — written for Bangladeshi readers, in both Bangla and English.',
+      'Jupiter BD is an independent source for gadget prices, specs, guides and buying advice, written for readers in Bangladesh.',
   },
   {
     question: 'Are your reviews sponsored or paid for?',
     answer:
-      'No. Our reviews are never sponsored. We test products hands-on and publish our own verdicts. If a product was loaned or provided for testing, that is disclosed in the review.',
+      'No. We take no sponsorships or paid placements, and brands cannot buy a verdict. Where we test a product ourselves, we say so in the article; otherwise our guides are based on manufacturer specifications and market research. If a product was loaned or provided for testing, that is disclosed.',
   },
   {
     question: 'Why do some products show no price?',
@@ -34,12 +34,12 @@ const FAQS: FaqItem[] = [
   {
     question: 'Can I buy products directly from Jupiter BD?',
     answer:
-      'Not yet. Jupiter BD is primarily a review and information platform. The shop, cart, and checkout on this site are early demos — no real orders are fulfilled and no payments are processed.',
+      'No. Jupiter BD is an information site: we publish prices, specs and buying guides, and we do not sell or deliver products. The cart and checkout record a request only — no payment is taken and nothing is shipped.',
   },
   {
     question: 'Do you cover content in Bangla as well as English?',
     answer:
-      'Yes. Serving readers in both Bangla and English is one of our core principles, and new content is planned in both languages.',
+      'Selected guides include a short Bangla summary alongside the English article. The rest of the site is in English.',
   },
   {
     question: 'What kind of products do you review?',
@@ -54,7 +54,7 @@ const FAQS: FaqItem[] = [
   {
     question: 'How can I contact the Jupiter BD team?',
     answer:
-      'Use the contact page form or email hossainshuvo752@gmail.com (temporary address). We read every message.',
+      'Use the contact page form or email hossainshuvo752@gmail.com. We read every message.',
   },
 ];
 

@@ -6,6 +6,7 @@ import Link from 'next/link';
 import { supabase } from '@/lib/supabase';
 import { track } from '@/lib/tracking';
 import { friendlyAuthError } from '@/context/AuthContext';
+import LegalLinks from '@/components/LegalLinks';
 
 /**
  * Login - real Supabase Auth password login. On success the AuthProvider
@@ -112,6 +113,7 @@ export default function LoginPage() {
           >
             {submitting ? 'Logging in...' : 'Login'}
           </button>
+          <LegalLinks />
         </form>
 
         <p className="text-sm text-text-body mt-6 text-center">

@@ -4,6 +4,7 @@ import React, { useEffect, useState } from 'react';
 import { X } from 'lucide-react';
 import { useNewsletterSignup } from '@/hooks/useNewsletterSignup';
 import { track } from '@/lib/tracking';
+import LegalLinks from './LegalLinks';
 
 // Display gate ONLY — set after a confirmed Supabase success/already-subscribed
 // result so this browser stops auto-showing the popup. The actual subscription
@@ -133,6 +134,7 @@ const NewsletterPopup: React.FC = () => {
             <p className="mt-2 text-center text-text-body text-sm">
               We respect your privacy. Unsubscribe anytime.
             </p>
+            <LegalLinks className="mt-1 text-center text-text-body" />
           </>
         )}
       </div>

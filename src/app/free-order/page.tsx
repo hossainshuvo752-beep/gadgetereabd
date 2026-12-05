@@ -18,6 +18,7 @@ import {
 import { supabase } from '@/lib/supabase';
 import { track } from '@/lib/tracking';
 import { makeOrderNumber } from '@/lib/orderNumber';
+import LegalLinks from '@/components/LegalLinks';
 import { productMainAlt } from '@/lib/imageAlt';
 import PriceTag from '@/components/PriceTag';
 
@@ -357,6 +358,7 @@ function FreeOrderInner() {
           >
             {submitting ? 'Sending Request…' : 'Send Free Order Request'}
           </button>
+          <LegalLinks />
         </form>
 
         <aside className="lg:col-span-2">

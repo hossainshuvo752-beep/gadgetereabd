@@ -18,8 +18,8 @@ const AuthorBio: React.FC<{ author?: string }> = ({ author = 'Jupiter BD Team' }
     <div>
       <p className="text-sm font-semibold text-text-heading">Written by {author}</p>
       <p className="mt-0.5 text-sm text-text-body">
-        Contributor at Jupiter BD — honest gadget reviews, buying guides, and tech news for
-        Bangladesh. No sponsorships, no bias.
+        Contributor at Jupiter BD — gadget prices, specs and buying guides for Bangladesh. We do
+        not sell products and take no sponsorships.
       </p>
       <Link
         href="/about"

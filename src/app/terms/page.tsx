@@ -8,11 +8,13 @@ export const metadata: Metadata = {
 };
 
 /**
- * Terms & Conditions — generic placeholder text for now. Replace with real
- * legal review before launch.
+ * Terms & Conditions — describes how the site actually operates (5 December
+ * 2026): an information publisher that does not sell or deliver products and
+ * does not take payment. Keep this file in step with the checkout, Free Order
+ * and contact copy whenever those flows change.
  */
 
-const LAST_UPDATED = 'September 19, 2026';
+const LAST_UPDATED = 'December 5, 2026';
 
 type LegalSection = {
   heading: string;
@@ -25,26 +27,28 @@ const SECTIONS: LegalSection[] = [
     heading: '1. Acceptance of Terms',
     paragraphs: [
       'By accessing or using Jupiter BD, you agree to these Terms & Conditions. If you do not agree, please do not use the site.',
-      'This is placeholder terms text intended as a starting template. It is not legal advice and will be replaced with a reviewed version before commercial features go live.',
+      'These terms apply to every page on https://jupiter.bd and to the forms on it. They do not affect any statutory rights you have under Bangladeshi law.',
     ],
   },
   {
     heading: '2. About Jupiter BD',
     paragraphs: [
-      'Jupiter BD is an independent technology publication for readers in Bangladesh. We publish reviews, guides, news, and buying advice, focused first on PCs, laptops, and the Windows ecosystem.',
+      'Jupiter BD is an independent technology publication for readers in Bangladesh. We publish prices, specifications, guides, news and buying advice, focused first on phones, PCs, laptops and cars available in the Bangladeshi market.',
+      'We are an information site. We do not sell, stock, ship or deliver products, and we do not take payment on this site.',
     ],
   },
   {
     heading: '3. Editorial Independence',
     paragraphs: [
-      'Our reviews are written independently. We do not accept payment in exchange for positive coverage, and manufacturers do not approve or preview our content before publication. Where a product was provided free of charge for testing, that will be disclosed in the review itself.',
+      'Our content is written independently. We take no sponsorships or paid placements, and we do not accept payment in exchange for coverage. Manufacturers do not approve or preview our content before publication. Where we have tested a product ourselves, the article says so; where we have not, the guide is based on manufacturer specifications and market research. Where a product was loaned or provided free of charge for testing, that is disclosed in the article.',
     ],
   },
   {
-    heading: '4. Shop and Product Pages',
+    heading: '4. Product Pages, Prices and Requests',
     paragraphs: [
-      'Product listings, prices, and availability shown on this site are illustrative while the site is in development. Prices marked "Coming Soon / Price Unavailable" mean we have not confirmed official Bangladesh pricing yet.',
-      'Ordering, cart, and checkout features on this site are demonstrations only. No real order is fulfilled and no payment is processed.',
+      'Product pages, prices and availability are information, not an offer for sale. Prices are checked against Bangladeshi retailers and brand listings on the date recorded on the page; they change often, and you should confirm the current price, warranty and stock with the retailer before buying.',
+      'A price marked "Estimated" or "Price unavailable" means we have not confirmed a current Bangladesh figure. It is not a quotation.',
+      'The cart, checkout and Free Order forms record a request only. Submitting one does not create a contract, reserve stock, oblige us or anyone else to supply the product, or transfer any payment. No payment is collected on this site.',
     ],
   },
   {
@@ -97,9 +101,15 @@ const SECTIONS: LegalSection[] = [
     ],
   },
   {
-    heading: '13. Contact',
+    heading: '13. Privacy',
     paragraphs: [
-      'Questions about these terms can be sent to hossainshuvo752@gmail.com (temporary address) or through the contact page.',
+      'Our Privacy Policy explains what information we collect through the forms and analytics on this site, who processes it, and how to have it deleted. It forms part of these terms and is available at /privacy-policy.',
+    ],
+  },
+  {
+    heading: '14. Contact',
+    paragraphs: [
+      'Questions about these terms can be sent to hossainshuvo752@gmail.com or through the contact page.',
     ],
   },
 ];

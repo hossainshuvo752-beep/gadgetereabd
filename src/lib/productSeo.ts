@@ -495,7 +495,18 @@ function priceWithStatus(product: Product): string {
 export function shopSeoTitle(product: Product): string {
   const copy = seoCopy[slugOf(product)];
   if (copy?.shopTitleOverride) return copy.shopTitleOverride;
+  // Cars are information-only (Notify Me, no cart, never sold here), so the
+  // car title claims a price, not a sale.
+  if (isCar(product)) return `${product.title} — Price in Bangladesh | ${BRAND_NAME}`;
   return `${product.title} — Buy Online in Bangladesh | ${BRAND_NAME}`;
+}
+
+/** Cars (category 'Cars') exist for information only: the shared Shop copy —
+ *  "Buy … in Bangladesh … In stock, fast delivery" or "Reserve your spot" —
+ *  would claim a sale and stock we do not have. Per-product overrides (Audi
+ *  Q7) still take precedence in the callers below. */
+function isCar(product: Product): boolean {
+  return product.category === 'Cars';
 }
 
 /**
@@ -509,6 +520,18 @@ export function shopSeoDescription(product: Product): string {
   const copy = seoCopy[slugOf(product)];
   if (copy?.shopDescriptionOverride) return copy.shopDescriptionOverride;
   if (copy?.descriptionOverride) return copy.descriptionOverride;
+  if (isCar(product)) {
+    const figure = product.priceRange
+      ? `${taka(product.priceRange.low)}–${taka(product.priceRange.high)}`
+      : product.price !== null
+        ? taka(product.price)
+        : null;
+    return `${product.title} price in Bangladesh${
+      figure
+        ? `: ${figure}${product.priceEstimated ? ' (estimated)' : ''}`
+        : ' \u2014 not announced yet'
+    }. Specs, variants and buying notes.`;
+  }
   const specs = copy?.shopSpecs ?? 'solid specs';
 
   if (product.status === 'upcoming') {

@@ -14,7 +14,6 @@ import BuyingGuideHighlight from '@/components/BuyingGuideHighlight';
 import WhyTrustUs from '@/components/WhyTrustUs';
 import NewsletterBanner from '@/components/NewsletterBanner';
 import HomeFAQ from '@/components/HomeFAQ';
-import Testimonials from '@/components/Testimonials';
 import JsonLd from '@/components/JsonLd';
 import { organizationSchema, websiteSchema } from '@/lib/schema';
 
@@ -119,7 +118,6 @@ export default function Home() {
       <BrowseCategories />
       <BuyingGuideHighlight altTracker={altTracker} />
       <WhyTrustUs />
-      <Testimonials />
       <HomeFAQ />
     </>
   );

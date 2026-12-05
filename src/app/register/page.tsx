@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { supabase } from '@/lib/supabase';
 import { track } from '@/lib/tracking';
 import { friendlyAuthError } from '@/context/AuthContext';
+import LegalLinks from '@/components/LegalLinks';
 
 /**
  * Register — real Supabase Auth signup (email/password). Supabase manages
@@ -213,6 +214,7 @@ export default function RegisterPage() {
             >
               {status.kind === 'submitting' ? 'Creating account…' : 'Create Account'}
             </button>
+            <LegalLinks />
 
             <p className="text-sm text-text-body text-center">
               Already have an account?{' '}
