@@ -2,9 +2,13 @@ import React from 'react';
 
 /**
  * Shared homepage section heading — the ONE component for every homepage
- * section's title + supporting-description pair (homepage multi-H1
- * pattern: each section owns one <h1> title and one <h2> supporting line,
- * hero exempt; the page keeps several h1s by design, all visible text).
+ * section's title + supporting-description pair.
+ *
+ * HEADING LEVEL: a page must have exactly one <h1>, so this component
+ * renders an <h2> title + <h3> support line by default and only ONE
+ * homepage section passes `as="h1"` (the Latest Posts block, the page's
+ * main content). The element LEVEL changes; the look does not — every
+ * section keeps the same sizes, weights, colours and spacing.
  *
  * CENTERED by default (homepage-wide alignment rule) at every breakpoint;
  * sizes/weights/spacing are identical everywhere this component renders:
@@ -24,7 +28,13 @@ const HomeSectionHeading: React.FC<{
   compact?: boolean;
   /** Extra bottom margin when the section's following content has none. */
   supportClassName?: string;
-}> = ({ title, support, compact = false, supportClassName = 'mb-6' }) => {
+  /** Title level: 'h1' only for the page's single main section. */
+  as?: 'h1' | 'h2';
+}> = ({ title, support, compact = false, supportClassName = 'mb-6', as = 'h2' }) => {
+  // Intrinsic tag names as values (React.ElementType keeps <Title> valid).
+  const Title: React.ElementType = as;
+  const Support: React.ElementType = as === 'h1' ? 'h2' : 'h3';
+
   if (compact) {
     return (
       <div className="text-center">
@@ -39,12 +49,12 @@ const HomeSectionHeading: React.FC<{
   }
   return (
     <div className="text-center">
-      <h1 className="text-2xl md:text-3xl font-bold text-text-heading leading-tight">
+      <Title className="text-2xl md:text-3xl font-bold text-text-heading leading-tight">
         {title}
-      </h1>
-      <h2 className={`mt-2 text-sm md:text-base font-normal text-text-body leading-relaxed ${supportClassName}`}>
+      </Title>
+      <Support className={`mt-2 text-sm md:text-base font-normal text-text-body leading-relaxed ${supportClassName}`}>
         {support}
-      </h2>
+      </Support>
     </div>
   );
 };

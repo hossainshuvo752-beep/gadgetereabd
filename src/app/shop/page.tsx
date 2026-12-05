@@ -48,6 +48,16 @@ export default function ShopPage() {
   return (
     <section className="py-12 bg-bg-light min-h-screen">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Page header — the page's ONE H1 (the product grid has none),
+            same sizes/spacing as the Quick Look listing header. */}
+        <div className="mb-4 max-w-3xl">
+          <h1 className="text-xl sm:text-2xl font-bold text-text-heading leading-tight">
+            Shop: Gadget Prices in Bangladesh
+          </h1>
+          <h2 className="mt-1 text-sm font-normal text-text-body">
+            Phones, laptops, cameras and cars, with prices in BDT
+          </h2>
+        </div>
         {/* Top horizontal category nav (shared with Quick Look) */}
         <CategoryNav
           selectedTop={selectedTop}

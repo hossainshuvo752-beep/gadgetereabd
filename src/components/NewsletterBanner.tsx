@@ -25,14 +25,16 @@ const NewsletterBanner: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         {/* Centered section heading pair — this dark section needs its OWN
             token colors (text-on-dark), so it keeps the same STRUCTURE as
-            the shared heading (h1 + mt-2/text-sm h2 description) but stays
-            inline rather than importing the light-surface component. */}
-        <h1 className="text-2xl md:text-3xl font-bold text-center text-text-on-dark mb-0">
+            the shared heading (h2 + mt-2/text-sm h3 description) and stays
+            inline rather than importing the light-surface component. It is
+            NOT the page's H1: the homepage's one H1 sits on the Latest
+            Posts block above. */}
+        <h2 className="text-2xl md:text-3xl font-bold text-center text-text-on-dark mb-0">
           Get Weekly Tech Deals &amp; Updates 🔥
-        </h1>
-        <h2 className="mt-2 text-sm md:text-base font-normal text-center text-text-on-dark/70 mb-6">
-          Subscribe for exclusive reviews, new arrivals and tech tips
         </h2>
+        <h3 className="mt-2 text-sm md:text-base font-normal text-center text-text-on-dark/70 mb-6">
+          Subscribe for exclusive reviews, new arrivals and tech tips
+        </h3>
         <div className="flex flex-col items-center">
           {succeeded ? (
             <p className="text-accent font-medium" role="status">

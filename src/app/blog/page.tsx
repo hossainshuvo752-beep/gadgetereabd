@@ -31,6 +31,16 @@ const Blog: React.FC = () => {
     <>
       <main className="min-h-[calc(100vh-64px)] bg-bg-light">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+          {/* Page header — the page's ONE H1 (the grid below has none),
+              same sizes/spacing as the Quick Look listing header. */}
+          <div className="mb-4 max-w-3xl">
+            <h1 className="text-xl sm:text-2xl font-bold text-text-heading leading-tight">
+              Blog: Tech Reviews &amp; Buying Guides for Bangladesh
+            </h1>
+            <h2 className="mt-1 text-sm font-normal text-text-body">
+              Reviews, guides, explainers and roundups for Bangladeshi buyers
+            </h2>
+          </div>
           {/* Filter Chips — MOBILE: one swipeable line with the fade +
               chevron scroll indicator (hides at the row's end). DESKTOP:
               unchanged wrap behavior. */}

@@ -81,16 +81,18 @@ export default function Home() {
       {/* Content route — the only pages that carry the AdSense loader. */}
       <AdSenseScript />
       <Hero post={featuredPost} />
-      {/* Latest Posts section — now owns the page's H1 directly above the
-          post grid (the old slim intro strip and separate "Latest Posts"
+      {/* Latest Posts section — owns the page's ONLY H1 directly above the
+          post grid (as="h1"; every other homepage section heading renders
+          h2/h3). The old slim intro strip and separate "Latest Posts"
           heading were merged into this one centered heading block; no
-          orphan strip or divider remains between hero and grid). The hero
+          orphan strip or divider remains between hero and grid. The hero
           headline stays h2. */}
       <section className="pt-8 mb-12">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Centered heading pair via the SHARED homepage component — same
               sizes/weights/spacing as every other section title. */}
           <HomeSectionHeading
+            as="h1"
             title="Gadget Prices, Specs & Reviews in Bangladesh"
             support="Official & unofficial prices, full specs and honest guides"
           />
