@@ -139,9 +139,22 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
   // Blog category pages (/category/<name>) — derived from the posts data so
   // a new post category is listed automatically (only categories with at
   // least one post are listed — an empty category page is a dead end).
+  //
+  // /category/cars is left out until at least 3 car Quick Look pages are
+  // indexable (they gain indexability with a full guide): one car post and
+  // no indexed car page is a thin dead end. The page itself is noindex
+  // until then (src/app/category/[category]/page.tsx) and stays live.
+  const indexableCarPages = products.filter(
+    (product) =>
+      product.topCategory === 'Cars' && product.quickLookNoindex !== true
+  ).length;
   const categoryRoutes: MetadataRoute.Sitemap = Array.from(
     new Set(posts.map((post) => post.category.toLowerCase()))
-  ).map((category) => {
+  )
+    .filter(
+      (category) => category !== 'cars' || indexableCarPages >= 3
+    )
+    .map((category) => {
     // A category's lastmod is its newest post's date (the page's content
     // changes when a new post lands in it) — not the build time.
     const newest = posts
