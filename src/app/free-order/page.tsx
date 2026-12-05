@@ -23,11 +23,11 @@ import { productMainAlt } from '@/lib/imageAlt';
 import PriceTag from '@/components/PriceTag';
 
 /**
- * Free Order — the checkout-style request form for products sold in
- * 'free-order' mode (estimated prices; nobody is charged an unconfirmed
- * number). Opened by the single Free Order button on listing cards and on
- * product detail pages, always carrying the product id, the chosen variant
- * and the surface the click came from.
+ * Request Details — the form for products sold in 'free-order' mode
+ * (estimated prices; nobody is charged an unconfirmed number). Opened by the
+ * single Request Details button on listing cards and on product detail pages,
+ * always carrying the product id, the chosen variant and the surface the
+ * click came from. Nothing is bought, charged or shipped: this is a request.
  *
  * Persistence: `free_orders` (INSERT-only RLS, same pattern as `orders`).
  * Run supabase/free-orders-schema.sql once to create the table.
@@ -98,7 +98,7 @@ function FreeOrderInner() {
     if (!product || !eligible || submitting) return;
 
     if (!/^[0-9+\-\s()]{7,20}$/.test(form.phone.trim())) {
-      setError('Please enter a valid phone number so we can confirm your order.');
+      setError('Please enter a valid phone number so we can reply to your request.');
       return;
     }
     setError(null);
@@ -130,7 +130,7 @@ function FreeOrderInner() {
 
       if (insertError) {
         setError(
-          'Could not send your free order request — please try again in a moment. If it keeps failing, email us at hossainshuvo752@gmail.com.'
+          'Could not send your request — please try again in a moment. If it keeps failing, email us at hossainshuvo752@gmail.com.'
         );
         setSubmitting(false);
         return;
@@ -166,7 +166,7 @@ function FreeOrderInner() {
           Product not found
         </h1>
         <p className="text-text-body mb-6">
-          This free order link points to a product that is no longer in the
+          This request link points to a product that is no longer in the
           catalog.
         </p>
         <Link
@@ -183,11 +183,11 @@ function FreeOrderInner() {
     return shell(
       <div className="max-w-xl bg-text-on-dark border border-text-heading/10 rounded-lg p-8 text-center">
         <h1 className="text-2xl font-bold text-text-heading mb-2">
-          {product.title} is available to buy
+          {product.title} has a confirmed price
         </h1>
         <p className="text-text-body mb-6">
-          This product has a confirmed price, so it uses the normal cart and
-          checkout instead of a free order request.
+          This product has a confirmed price, so it uses the standard request
+          form instead of this page.
         </p>
         <Link
           href={`/shop/${slugify(product.title)}`}
@@ -204,14 +204,15 @@ function FreeOrderInner() {
       <div className="max-w-xl bg-text-on-dark border border-text-heading/10 rounded-lg p-8 text-center">
         <div className="text-3xl mb-3">✅</div>
         <h1 className="text-2xl font-bold text-text-heading mb-2">
-          Free order request received
+          Request received
         </h1>
         <p className="text-text-body mb-2">
           Reference <span className="font-semibold text-text-heading">{reference}</span>
         </p>
         <p className="text-sm text-text-body mb-6">
-          No payment is needed now. Our team will call you to confirm stock,
-          delivery and the final price for {product.title}.
+          No payment is needed or taken. Our team will reply using the contact
+          details you gave to discuss availability and the final price for{' '}
+          {product.title}.
         </p>
         <div className="flex flex-wrap justify-center gap-3">
           <Link
@@ -224,7 +225,7 @@ function FreeOrderInner() {
             href="/shop"
             className="px-6 py-2.5 bg-accent text-text-on-dark font-medium rounded-md hover:bg-accent-hover transition-colors"
           >
-            Continue shopping
+            Back to shop
           </Link>
         </div>
       </div>
@@ -233,17 +234,17 @@ function FreeOrderInner() {
 
   return shell(
     <>
-      <h1 className="text-3xl font-bold text-text-heading mb-2">Free Order</h1>
+      <h1 className="text-3xl font-bold text-text-heading mb-2">Request Details</h1>
       <p className="text-text-body mb-8 max-w-2xl">
-        Request this product without paying online. We&apos;ll confirm stock,
-        delivery and the final Bangladesh price with you by phone.
+        Send us a request about this product — there is nothing to pay online.
+        We&apos;ll reply with availability and the final Bangladesh price.
       </p>
 
       <div className="grid gap-8 lg:grid-cols-5">
         <form onSubmit={handleSubmit} className="lg:col-span-3 space-y-8">
           <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-6">
             <h2 className="text-lg font-bold text-text-heading mb-4">
-              Contact &amp; Delivery
+              Your Details
             </h2>
             <div className="space-y-4">
               <div>
@@ -340,9 +341,8 @@ function FreeOrderInner() {
           <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-6">
             <h2 className="text-lg font-bold text-text-heading mb-2">No payment now</h2>
             <p className="text-sm text-text-body">
-              A free order is a request, not a purchase. Nothing is charged and
-              no cart is used — we agree the final price with you before
-              anything is shipped.
+              This is a request, not a purchase. Nothing is charged and nothing
+              is shipped — we agree the final price with you first.
             </p>
           </div>
 
@@ -356,7 +356,7 @@ function FreeOrderInner() {
             disabled={submitting}
             className="w-full sm:w-auto px-8 py-3 bg-bg-dark text-text-on-dark font-medium rounded-lg hover:bg-bg-dark-secondary transition-colors disabled:bg-bg-dark/50 disabled:cursor-not-allowed"
           >
-            {submitting ? 'Sending Request…' : 'Send Free Order Request'}
+            {submitting ? 'Sending Request…' : 'Send Request'}
           </button>
           <LegalLinks />
         </form>
@@ -394,7 +394,8 @@ function FreeOrderInner() {
             </div>
             <p className="text-xs text-text-body mt-4">
               The price shown is a reference only — this product has no
-              confirmed Bangladesh price yet, which is why it is a free order.
+              confirmed Bangladesh price yet, which is why this page takes a
+              request instead of a checkout.
             </p>
           </div>
         </aside>
@@ -409,7 +410,7 @@ export default function FreeOrderPage() {
       fallback={
         <section className="py-12 bg-bg-light min-h-[calc(100vh-64px)]">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <p className="text-text-body">Loading free order form…</p>
+            <p className="text-text-body">Loading request form…</p>
           </div>
         </section>
       }

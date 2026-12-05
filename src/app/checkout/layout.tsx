@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Checkout',
+  title: 'Send a Request',
   description:
     'Send Jupiter BD a product request: no payment is taken on this site and nothing is shipped.',
 };

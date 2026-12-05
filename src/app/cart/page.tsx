@@ -7,12 +7,11 @@ import { slugify, priceForCartVariant } from '@/lib/products';
 
 /**
  * Cart page — items come from the shared CartContext (populated by
- * "Add to Cart" buttons on product cards, persisted to localStorage).
- * Only confirmed-price products can be in the cart; qty +/−, remove,
- * and the order summary operate on the context directly.
+ * "Add to List" buttons on product cards, persisted to localStorage).
+ * Only confirmed-price products can be in the list; qty +/−, remove,
+ * and the summary operate on the context directly. The list is a request
+ * list: no payment is taken and nothing is shipped.
  */
-
-const DELIVERY_FEE = 150;
 
 export default function CartPage() {
   const { items, changeQty, removeItem, findProduct, hydrated } = useCart();
@@ -29,13 +28,13 @@ export default function CartPage() {
     (sum, { item, product }) => sum + (priceForCartVariant(product, item.variant).price as number) * item.qty,
     0
   );
-  const total = subtotal + (lines.length > 0 ? DELIVERY_FEE : 0);
+  const total = subtotal;
   const totalUnits = lines.reduce((n, { item }) => n + item.qty, 0);
 
   return (
     <section className="py-12 bg-bg-light min-h-[calc(100vh-64px)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-3xl font-bold text-text-heading mb-8">Your Cart</h1>
+        <h1 className="text-3xl font-bold text-text-heading mb-8">Your List</h1>
 
         {!hydrated ? (
           // Avoid flashing the empty state before localStorage is read.
@@ -44,10 +43,10 @@ export default function CartPage() {
           <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-12 text-center">
             <div className="text-4xl mb-4">🛒</div>
             <h2 className="text-xl font-bold text-text-heading mb-2">
-              Your cart is empty
+              Your list is empty
             </h2>
             <p className="text-text-body mb-6">
-              Browse the shop and use “Add to Cart” on any product you like.
+              Browse the shop and use “Add to List” on any product you like.
             </p>
             <Link
               href="/shop"
@@ -145,7 +144,7 @@ export default function CartPage() {
             <div className="lg:col-span-1">
               <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-6 lg:sticky lg:top-24">
                 <h2 className="text-lg font-bold text-text-heading mb-4">
-                  Order Summary
+                  Request Summary
                 </h2>
                 <div className="space-y-2 text-sm">
                   <div className="flex justify-between text-text-body">
@@ -154,14 +153,8 @@ export default function CartPage() {
                       ৳{subtotal.toLocaleString()}
                     </span>
                   </div>
-                  <div className="flex justify-between text-text-body">
-                    <span>Delivery (inside Bangladesh)</span>
-                    <span className="text-text-heading">
-                      ৳{DELIVERY_FEE.toLocaleString()}
-                    </span>
-                  </div>
                   <div className="border-t border-text-heading/10 pt-3 mt-3 flex justify-between">
-                    <span className="font-semibold text-text-heading">Total</span>
+                    <span className="font-semibold text-text-heading">Estimated value</span>
                     <span className="font-bold text-accent text-lg">
                       ৳{total.toLocaleString()}
                     </span>
@@ -172,10 +165,11 @@ export default function CartPage() {
                   href="/checkout"
                   className="mt-6 block text-center px-5 py-3 bg-accent text-text-on-dark font-medium rounded-lg hover:bg-accent-hover transition-colors"
                 >
-                  Proceed to Checkout →
+                  Continue to Request Form →
                 </Link>
                 <p className="text-xs text-text-body mt-3 text-center">
-                  Demo cart — checkout does not process real payments yet.
+                  This list only records a request — no payment is taken and nothing is
+                  shipped.
                 </p>
               </div>
             </div>

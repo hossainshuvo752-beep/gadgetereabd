@@ -13,31 +13,32 @@ import { useCart } from '@/context/CartContext';
 import { track } from '@/lib/tracking';
 
 /**
- * THE shared purchase-action component. Every Buy Now / Add to Cart /
- * Pre-Order / Coming Soon / Free Order button on the site renders from this
- * one file — listing cards (Shop, New Arrivals, Deals, homepage Trending
- * Picks through ProductCard) AND product detail pages (Shop detail + Quick
- * Look through QuickLookDetail).
+ * THE shared request-action component. Every Send Request / Add to List /
+ * Register Interest / Coming Soon / Request Details button on the site
+ * renders from this one file — listing cards (Shop, New Arrivals, Deals,
+ * homepage Trending Picks through ProductCard) AND product detail pages
+ * (Shop detail + Quick Look through QuickLookDetail).
+ *
+ * Nothing here buys, charges or ships: the labels say request and the
+ * destinations are a request list and a request form.
  *
  * Rules encoded here (owner-specified):
- * - mode 'buy'        → cards: Add to Cart + Buy Now (Pre-Order while
- *                       upcoming, Coming Soon when not purchasable);
- *                       detail: Add to Cart + Buy Now + Notify Me.
- * - mode 'free-order' → cards: ONLY the Free Order button (no cart, no
- *                       Pre-Order, no Coming Soon, no Notify Me), so card
- *                       height/layout never change;
- *                       detail: Free Order + Notify Me.
+ * - mode 'buy'        → cards: Add to List + Send Request (Register Interest
+ *                       while upcoming, Coming Soon when not requestable);
+ *                       detail: Add to List + Send Request + Notify Me.
+ * - mode 'free-order' → cards: ONLY the Request Details button (no list, no
+ *                       Register Interest, no Coming Soon, no Notify Me), so
+ *                       card height/layout never change;
+ *                       detail: Request Details + Notify Me.
  * - mode 'notify'     → ONE Notify Me button on both card and detail (no
- *                       cart, no Buy Now, no Free Order): for products sold
- *                       only through unofficial channels, where taking an
- *                       order would promise stock and warranty we cannot
- *                       confirm.
+ *                       list, no request form, no Request Details): for
+ *                       products sold only through unofficial channels.
  * - mode 'info'       → NOTHING: an information-only page (the Realme Neo 8)
  *                       renders no button at all, not even Notify Me, because
  *                       we do not sell the product and cannot promise stock.
- * - Buy Now and Free Order can NEVER render together: the two blocks are
- *   selected by one ternary on purchaseModeOf() below (the build guard
- *   scripts/check-product-actions.js verifies the marked blocks).
+ * - Send Request and Request Details can NEVER render together: the two
+ *   blocks are selected by one ternary on purchaseModeOf() below (the build
+ *   guard scripts/check-product-actions.js verifies the marked blocks).
  * - Every action reports the surface it was clicked from (shop-card,
  *   new-arrivals-card, deals-card, shop-detail, quick-look) so the admin
  *   dashboard can attribute Free Orders, Notify clicks and cart adds.
@@ -92,7 +93,8 @@ const ProductActions: React.FC<ProductActionsProps> = ({
   const slug = slugify(product.title);
 
   // Information-only products (quickLookOnly) render no action row at all —
-  // no Add to Cart, Buy Now, Pre-Order, Free Order or Notify Me.
+  // no Add to List, Send Request, Register Interest, Request Details or
+  // Notify Me.
   if (mode === 'info') return null;
   const freeOrderHref = `/free-order?id=${product.id}&surface=${surface}&variant=${encodeURIComponent(variant)}`;
   const notifyHref = `/contact?topic=notify&product=${encodeURIComponent(slug)}&surface=${surface}`;
@@ -103,10 +105,10 @@ const ProductActions: React.FC<ProductActionsProps> = ({
 
   const handlePreOrder = () => {
     setPreOrdered(true);
-    notify(`Pre-order request received: ${product.title}`);
+    notify(`Interest registered: ${product.title}`);
   };
 
-  // Shared look for the primary buy button on both layouts.
+  // Shared look for the primary request button on both layouts.
   const buyClass =
     layout === 'card'
       ? 'tactile flex-1 px-3 py-2 bg-bg-dark text-text-on-dark font-medium rounded-md hover:bg-bg-dark-secondary transition-colors text-sm text-center'
@@ -163,14 +165,14 @@ const ProductActions: React.FC<ProductActionsProps> = ({
                 : 'tactile flex items-center justify-center px-5 py-3 bg-bg-dark text-text-on-dark font-medium rounded-lg hover:bg-bg-dark-secondary transition-colors'
             }
           >
-            Free Order
+            Request Details
           </Link>
         </div>
       ) : (
-        /* data-purchase-block: buy — Add to Cart + primary buy action. */
+        /* data-purchase-block: buy — Add to List + primary request action. */
         <div data-purchase-block="buy" className="contents">
           <button type="button" onClick={handleAddToCart} className={addClass}>
-            Add to Cart
+            Add to List
           </button>
           {isUpcoming(product) ? (
             preOrdered && layout === 'detail' ? (
@@ -181,11 +183,11 @@ const ProductActions: React.FC<ProductActionsProps> = ({
                 disabled
                 className="flex items-center justify-center px-5 py-3 bg-bg-dark/70 text-text-on-dark/80 font-medium rounded-lg cursor-not-allowed"
               >
-                ✓ Pre-order Requested
+                ✓ Interest Registered
               </button>
             ) : (
               <button type="button" onClick={handlePreOrder} className={buyClass}>
-                Pre-Order
+                Register Interest
               </button>
             )
           ) : isPurchasable(product) ? (
@@ -196,7 +198,7 @@ const ProductActions: React.FC<ProductActionsProps> = ({
               }
               className={buyClass}
             >
-              Buy Now
+              Send Request
             </Link>
           ) : (
             <button
@@ -204,8 +206,8 @@ const ProductActions: React.FC<ProductActionsProps> = ({
               disabled
               title={
                 product.priceEstimated
-                  ? 'Estimated price only — an official Bangladesh price is required before this can be bought'
-                  : "Price coming soon — this product can't be ordered yet"
+                  ? 'Estimated price only — an official Bangladesh price is required before this can be requested'
+                  : "Price coming soon — this product can't be requested yet"
               }
               className={
                 layout === 'card'

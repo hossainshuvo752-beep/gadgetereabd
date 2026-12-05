@@ -12,9 +12,10 @@ import { track } from '@/lib/tracking';
 import { products, isPurchasable, type Product } from '@/lib/products';
 
 /**
- * THE cart store — simple React Context held in local state, persisted to
- * localStorage so the cart survives reloads. Used by "Add to Cart" buttons
- * (ProductCard, ShopTeaser), the /cart page, /checkout and /order-confirmation.
+ * THE request-list store — simple React Context held in local state,
+ * persisted to localStorage so the list survives reloads. Used by "Add to
+ * List" buttons (ProductCard, ShopTeaser), the /cart page, /checkout and
+ * /order-confirmation.
  *
  * Rules:
  * - Items reference the shared products array by id — never duplicate product
@@ -123,7 +124,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
         }
         return [...prev, { productId, qty, variant }];
       });
-      showToast(`Added to cart: ${product.title}`);
+      showToast(`Added to list: ${product.title}`);
       track('add_to_cart', { product_id: product.id, ...(surface ? { surface } : {}) });
     },
     [showToast]

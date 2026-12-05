@@ -7,17 +7,15 @@ import { products, isPurchasable, type Product } from '@/lib/products';
 import { makeOrderNumber } from '@/lib/orderNumber';
 
 /**
- * Order confirmation page — shows the REAL order number passed from
+ * Request confirmation page — shows the REAL reference passed from
  * /checkout (persisted in Supabase), falling back to a locally generated
  * display ID only for legacy/snapshot URLs, and an order summary. Two modes:
  * - BUY NOW (?src=buy-now&id=&qty=&variant=): the single product passed from
- *   /checkout when the order came from a Buy Now button.
+ *   /checkout when the request came from a Send Request button.
  * - CART (?src=cart&data=<json>): the order snapshot /checkout passed in the
  *   URL — the cart itself was cleared on order, so the snapshot keeps the
  *   summary intact (also survives refreshing the confirmation page).
  */
-
-const DELIVERY_FEE = 150;
 
 const makeOrderId = makeOrderNumber;
 
@@ -102,7 +100,8 @@ function OrderConfirmationInner() {
     (sum, { item, product }) => sum + (product.price as number) * item.qty,
     0
   );
-  const total = subtotal + (priced.length > 0 ? DELIVERY_FEE : 0);
+  // No delivery fee: nothing is shipped.
+  const total = subtotal;
 
   return (
     <section className="py-12 bg-bg-light min-h-[calc(100vh-64px)]">
@@ -110,15 +109,16 @@ function OrderConfirmationInner() {
         <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-8 sm:p-10 text-center">
           <div className="text-5xl mb-4">🎉</div>
           <h1 className="text-3xl font-bold text-text-heading mb-2">
-            Order Confirmed!
+            Request Received
           </h1>
           <p className="text-text-body mb-6">
-            Thank you for your order! We&apos;ll confirm it by phone shortly and
-            email your receipt.
+            Thank you — your request has been recorded. We&apos;ll get back to you
+            using the contact method you chose. No payment has been taken and
+            nothing will be shipped.
           </p>
 
           <div className="inline-block bg-bg-light border border-text-heading/10 rounded-lg px-6 py-3 mb-8">
-            <div className="text-xs uppercase tracking-wide text-text-body">Order ID</div>
+            <div className="text-xs uppercase tracking-wide text-text-body">Reference</div>
             <div className="text-lg font-bold text-accent">
               {orderId ?? 'Generating…'}
             </div>
@@ -127,7 +127,7 @@ function OrderConfirmationInner() {
           {/* Order summary */}
           <div className="text-left bg-bg-light border border-text-heading/10 rounded-lg p-5 mb-6">
             <h2 className="text-base font-semibold text-text-heading mb-3">
-              Order Summary
+              What you asked about
             </h2>
             <div className="space-y-2 mb-3">
               {priced.map(({ item, product }) => (
@@ -149,27 +149,23 @@ function OrderConfirmationInner() {
                 <span>Subtotal</span>
                 <span className="text-text-heading">৳{subtotal.toLocaleString()}</span>
               </div>
-              <div className="flex justify-between text-text-body">
-                <span>Delivery</span>
-                <span className="text-text-heading">৳{DELIVERY_FEE.toLocaleString()}</span>
-              </div>
               <div className="flex justify-between pt-1">
-                <span className="font-semibold text-text-heading">Total</span>
+                <span className="font-semibold text-text-heading">Estimated value</span>
                 <span className="font-bold text-accent">৳{total.toLocaleString()}</span>
               </div>
             </div>
+            <p className="text-xs text-text-body pt-3">
+              Listed Bangladesh prices, for reference only. No delivery fee and no
+              payment — nothing is shipped and nothing is charged.
+            </p>
           </div>
-
-          <p className="text-sm text-text-body mb-8">
-            Estimated delivery: 2–4 business days inside Dhaka, 3–7 days outside.
-          </p>
 
           <div className="flex flex-wrap items-center justify-center gap-3">
             <Link
               href="/shop"
               className="px-6 py-2.5 bg-accent text-text-on-dark font-medium rounded-md hover:bg-accent-hover transition-colors"
             >
-              Continue Shopping →
+              Back to Shop →
             </Link>
             <Link
               href="/"

@@ -11,15 +11,15 @@ import { makeOrderNumber } from '@/lib/orderNumber';
 import LegalLinks from '@/components/LegalLinks';
 
 /**
- * Checkout page — demo only (no payment backend). Two modes:
- * - BUY NOW (?id=<productId>&qty=&variant=): shows a single product from the
- *   query params (set by Buy Now buttons on cards/detail pages).
- * - CART (no ?id): shows the shared cart contents from CartContext (items
- *   added via "Add to Cart" buttons, persisted in localStorage).
- * "Place Order" PERSISTS the order to Supabase (orders + order_items,
- * INSERT-only RLS — guests and logged-in users can both order) and then
- * navigates to /order-confirmation with the real order number. Buy Now
- * params pass through; cart orders pass an order snapshot in the URL so
+ * Request form — no payment backend, and no payment is ever collected. Two modes:
+ * - SINGLE ITEM (?id=<productId>&qty=&variant=): shows one product from the
+ *   query params (set by Send Request buttons on cards/detail pages).
+ * - LIST (no ?id): shows the shared list from CartContext (items added via
+ *   "Add to List" buttons, persisted in localStorage).
+ * "Send Request" PERSISTS the request to Supabase (orders + order_items,
+ * INSERT-only RLS — guests and logged-in users can both send one) and then
+ * navigates to /order-confirmation with the real reference. Single-item
+ * params pass through; list requests pass a snapshot in the URL so
  * the confirmation summary still displays after the cart is cleared.
  *
  * useSearchParams requires a Suspense boundary for static prerendering —
@@ -34,7 +34,9 @@ type CheckoutForm = {
   city: string;
 };
 
-type PaymentMethod = 'cod' | 'bkash' | 'nagad';
+/** How the reader wants to be contacted about the request. There is no
+ *  payment option anywhere on this site — nothing is bought or charged. */
+type ContactMethod = 'phone' | 'whatsapp' | 'email';
 
 const EMPTY_FORM: CheckoutForm = {
   name: '',
@@ -44,12 +46,10 @@ const EMPTY_FORM: CheckoutForm = {
   city: '',
 };
 
-const DELIVERY_FEE = 150;
-
-const PAYMENT_OPTIONS: { id: PaymentMethod; label: string; note: string }[] = [
-  { id: 'bkash', label: 'bKash', note: 'Pay via your bKash mobile wallet' },
-  { id: 'nagad', label: 'Nagad', note: 'Pay via your Nagad mobile wallet' },
-  { id: 'cod', label: 'Cash on Delivery', note: 'Pay in cash when your order arrives' },
+const CONTACT_OPTIONS: { id: ContactMethod; label: string; note: string }[] = [
+  { id: 'phone', label: 'Phone', note: 'Call me about this request' },
+  { id: 'whatsapp', label: 'WhatsApp', note: 'Message me on WhatsApp' },
+  { id: 'email', label: 'Email', note: 'Email me the details' },
 ];
 
 type SummaryLine = {
@@ -65,7 +65,8 @@ function CheckoutInner() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const [form, setForm] = useState<CheckoutForm>(EMPTY_FORM);
-  const [payment, setPayment] = useState<PaymentMethod>('bkash');
+  // No default: the reader chooses how they want to be contacted.
+  const [contactMethod, setContactMethod] = useState<ContactMethod | null>(null);
   // Marketing opt-in (checked by default) — on order, also subscribes the
   // buyer to the newsletter (best-effort; never blocks the order).
   const [subscribeUpdates, setSubscribeUpdates] = useState(true);
@@ -112,7 +113,9 @@ function CheckoutInner() {
       });
 
   const subtotal = lines.reduce((sum, line) => sum + line.price * line.qty, 0);
-  const total = subtotal + (lines.length > 0 ? DELIVERY_FEE : 0);
+  // No delivery fee: nothing is shipped, so a request carries the listed
+  // Bangladesh prices only.
+  const total = subtotal;
   const isEmpty = lines.length === 0;
 
   // Funnel signal (fire-and-forget): a visitor reached checkout with items.
@@ -152,9 +155,12 @@ function CheckoutInner() {
           contact_email: form.email.trim() || null,
           address: form.address.trim(),
           city: form.city.trim(),
-          payment_method: payment,
+          // Neutral value: this site collects no payment and the column is
+          // NOT NULL. The contact preference itself is not persisted — that
+          // would need a new column (flagged in the batch report).
+          payment_method: 'none',
           subtotal,
-          delivery_fee: DELIVERY_FEE,
+          delivery_fee: 0,
           total,
           status: 'pending',
           newsletter_opt_in: subscribeUpdates,
@@ -164,7 +170,7 @@ function CheckoutInner() {
 
       if (orderInsertError) {
         setOrderError(
-          'Could not place your order — please try again in a moment. If it keeps failing, contact us at hossainshuvo752@gmail.com.'
+          'Could not send your request — please try again in a moment. If it keeps failing, contact us at hossainshuvo752@gmail.com.'
         );
         setPlacing(false);
         return;
@@ -202,7 +208,7 @@ function CheckoutInner() {
         total,
         items: lines.length,
         buy_now: Boolean(buyNow),
-        payment,
+        contact_method: contactMethod ?? 'none',
       });
 
       if (buyNow) {
@@ -239,7 +245,7 @@ function CheckoutInner() {
   return (
     <section className="py-12 bg-bg-light min-h-[calc(100vh-64px)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="text-3xl font-bold text-text-heading mb-2">Checkout</h1>
+        <h1 className="text-3xl font-bold text-text-heading mb-2">Send a Request</h1>
         <p className="text-text-body mb-8">
           This form records a request only — no payment is taken on this site and nothing is
           shipped. We do not sell or deliver products.
@@ -250,7 +256,7 @@ function CheckoutInner() {
           <form onSubmit={handlePlaceOrder} className="lg:col-span-3 space-y-8">
             <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-6">
               <h2 className="text-lg font-bold text-text-heading mb-4">
-                Billing &amp; Shipping
+                Your Details
               </h2>
               <div className="space-y-4">
                 <div>
@@ -331,25 +337,28 @@ function CheckoutInner() {
               </div>
             </div>
 
-            {/* Payment method */}
+            {/* Preferred contact method — the only "how do we reach you"
+                choice on this form. No payment option exists: nothing is
+                bought, nothing is charged and nothing is shipped. */}
             <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-6">
-              <h2 className="text-lg font-bold text-text-heading mb-4">Payment Method</h2>
+              <h2 className="text-lg font-bold text-text-heading mb-4">Preferred contact method</h2>
               <div className="space-y-3">
-                {PAYMENT_OPTIONS.map((option) => (
+                {CONTACT_OPTIONS.map((option) => (
                   <label
                     key={option.id}
                     className={`flex items-start gap-3 border rounded-lg p-4 cursor-pointer transition-colors ${
-                      payment === option.id
+                      contactMethod === option.id
                         ? 'border-accent bg-accent/5'
                         : 'border-text-heading/20 hover:border-accent/50'
                     }`}
                   >
                     <input
                       type="radio"
-                      name="payment"
+                      required
+                      name="contact"
                       value={option.id}
-                      checked={payment === option.id}
-                      onChange={() => setPayment(option.id)}
+                      checked={contactMethod === option.id}
+                      onChange={() => setContactMethod(option.id)}
                       className="mt-1 accent-accent"
                     />
                     <span>
@@ -383,7 +392,7 @@ function CheckoutInner() {
               disabled={isEmpty || placing}
               className="w-full sm:w-auto px-8 py-3 bg-accent text-text-on-dark font-medium rounded-lg hover:bg-accent-hover transition-colors disabled:bg-accent/50 disabled:cursor-not-allowed"
             >
-              {placing ? 'Placing Order…' : 'Place Order'}
+              {placing ? 'Sending Request…' : 'Send Request'}
             </button>
             <LegalLinks />
           </form>
@@ -391,14 +400,14 @@ function CheckoutInner() {
           {/* Order summary */}
           <div className="lg:col-span-2">
             <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-6 lg:sticky lg:top-24">
-              <h2 className="text-lg font-bold text-text-heading mb-4">Order Summary</h2>
+              <h2 className="text-lg font-bold text-text-heading mb-4">Request Summary</h2>
               {isEmpty && (
                 <p className="text-sm text-text-body mb-4">
                   Nothing to check out yet — add items from the{' '}
                   <Link href="/shop" className="text-accent hover:text-accent-hover font-medium">
                     shop
                   </Link>{' '}
-                  with “Add to Cart”, or use Buy Now on any product.
+                  with “Add to List”, or use Send Request on any product.
                 </p>
               )}
               <div className="space-y-3 mb-4">
@@ -436,18 +445,18 @@ function CheckoutInner() {
                   <span>Subtotal</span>
                   <span className="text-text-heading">৳{subtotal.toLocaleString()}</span>
                 </div>
-                <div className="flex justify-between text-text-body">
-                  <span>Delivery</span>
-                  <span className="text-text-heading">৳{DELIVERY_FEE.toLocaleString()}</span>
-                </div>
                 <div className="border-t border-text-heading/10 pt-3 mt-3 flex justify-between">
-                  <span className="font-semibold text-text-heading">Total</span>
+                  <span className="font-semibold text-text-heading">Estimated value</span>
                   <span className="font-bold text-accent text-lg">৳{total.toLocaleString()}</span>
                 </div>
+                <p className="text-xs text-text-body pt-1">
+                  Listed Bangladesh prices, for reference only — no delivery fee, because
+                  nothing is shipped, and no payment is taken.
+                </p>
               </div>
               {buyNow && (
                 <p className="text-xs text-text-body mt-4">
-                  You&apos;re buying this item directly — your cart isn&apos;t included.
+                  This request covers only this item — your list isn&apos;t included.
                 </p>
               )}
             </div>

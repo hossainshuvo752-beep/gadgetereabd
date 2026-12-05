@@ -2,12 +2,14 @@
  * Purchase-action guard — run with `node scripts/check-product-actions.js`
  * (wired into the build BEFORE next build, so a hand-rolled CTA fails it).
  *
- * Why this exists: every Buy Now / Add to Cart / Pre-Order / Coming Soon /
- * Free Order button must come from src/components/ProductActions.tsx, because
+ * Why this exists: every Send Request / Add to List / Register Interest /
+ * Coming Soon / Request Details button must come from
+ * src/components/ProductActions.tsx, because
  * that one component owns the mode switch:
  *
- *   mode 'buy'        → Add to Cart + Buy Now (Pre-Order / Coming Soon)
- *   mode 'free-order' → ONE Free Order button
+ *   mode 'buy'        → Add to List + Send Request (Register Interest /
+ *                       Coming Soon)
+ *   mode 'free-order' → ONE Request Details button
  *   mode 'notify'     → ONE Notify Me button (no purchase action at all)
  *   mode 'info'       → NOTHING (an information-only page: no button at all)
  *
@@ -17,12 +19,13 @@
  *   2. a product surface starts rendering its own purchase CTA text again, or
  *   3. ProductActions loses the purchaseModeOf() switch, or
  *   4. the free-order block can render a buy action / the buy block can
- *      render Free Order (i.e. Buy Now and Free Order together), or the
+ *      render Request Details (i.e. Send Request and Request Details
+ *      together), or the
  *      notify block renders either (a notify-only product must never take
  *      an order), or
  *   5. a DEAL — any product flagged isDeal, i.e. anything /deals can list — is
  *      in 'free-order' mode or only has an estimated price. /deals shows a
- *      Buy Now + Add to Cart price offer, so a product nobody may actually
+ *      Send Request + Add to List price offer, so a product nobody may actually
  *      buy at a confirmed price must never appear there.
  *   6. the information-only mode drifts: a quickLookOnly product without
  *      purchaseMode 'info' (would still render a button), an 'info' product
@@ -58,13 +61,15 @@ const DIRECT_RENDERERS = [
   'src/components/QuickLookDetail.tsx',
 ];
 
-/** A rendered CTA is JSX text: `>Buy Now<`, not prose or a status string. */
-const CTA_WORDS = />\s*(Buy Now|Add to Cart|Pre-Order|Coming Soon|Free Order)\s*</;
+/** A rendered CTA is JSX text: `>Send Request<`, not prose or a status string.
+ *  Labels are request-shaped on purpose: the site takes no payment, ships
+ *  nothing and sells nothing, so no CTA may say buy/order/delivery. */
+const CTA_WORDS = />\s*(Send Request|Add to List|Register Interest|Coming Soon|Request Details)\s*</;
 const FREE_ORDER_BLOCK = /data-purchase-block="free-order"/;
 const BUY_BLOCK = /data-purchase-block="buy"/;
 const NOTIFY_BLOCK = /data-purchase-block="notify"/;
-const BUY_ACTIONS = /(\bBuy Now\b|\bAdd to Cart\b|\bPre-Order\b|\bComing Soon\b)/;
-const FREE_ACTION = /\bFree Order\b/;
+const BUY_ACTIONS = /(\bSend Request\b|\bAdd to List\b|\bRegister Interest\b|\bComing Soon\b)/;
+const FREE_ACTION = /\bRequest Details\b/;
 
 function fail(message) {
   console.error('\n\x1b[31mcheck-product-actions: FAILED\x1b[0m');
@@ -175,29 +180,29 @@ if (
   const clashInFree = freeBlock.match(BUY_ACTIONS);
   if (clashInFree) {
     problems.push(
-      `${ACTIONS_FILE}: the free-order block renders "${clashInFree[0]}" — Buy Now and Free Order must never appear together.`
+      `${ACTIONS_FILE}: the free-order block renders "${clashInFree[0]}" — Send Request and Request Details must never appear together.`
     );
   }
   if (FREE_ACTION.test(buyBlock)) {
     problems.push(
-      `${ACTIONS_FILE}: the buy block can render Free Order — a product must have exactly one purchase mode.`
+      `${ACTIONS_FILE}: the buy block can render Request Details — a product must have exactly one request mode.`
     );
   }
   const clashInNotify = notifyBlock.match(BUY_ACTIONS) || notifyBlock.match(FREE_ACTION);
   if (clashInNotify) {
     problems.push(
-      `${ACTIONS_FILE}: the notify block renders "${clashInNotify[0]}" — a notify-only product must not offer any purchase action.`
+      `${ACTIONS_FILE}: the notify block renders "${clashInNotify[0]}" — a notify-only product must not offer any request action.`
     );
   }
   // Exactly one visible label per action across the whole component (the
   // detail + card layouts share the same JSX branch, so one occurrence each).
-  const freeLabels = (actionsCode.match(/>\s*Free Order\s*</g) || []).length;
-  const buyLabels = (actionsCode.match(/>\s*Buy Now\s*</g) || []).length;
+  const freeLabels = (actionsCode.match(/>\s*Request Details\s*</g) || []).length;
+  const buyLabels = (actionsCode.match(/>\s*Send Request\s*</g) || []).length;
   if (freeLabels !== 1) {
-    problems.push(`${ACTIONS_FILE}: expected exactly one "Free Order" label, found ${freeLabels}.`);
+    problems.push(`${ACTIONS_FILE}: expected exactly one "Request Details" label, found ${freeLabels}.`);
   }
   if (buyLabels !== 1) {
-    problems.push(`${ACTIONS_FILE}: expected exactly one "Buy Now" label, found ${buyLabels}.`);
+    problems.push(`${ACTIONS_FILE}: expected exactly one "Send Request" label, found ${buyLabels}.`);
   }
 }
 
