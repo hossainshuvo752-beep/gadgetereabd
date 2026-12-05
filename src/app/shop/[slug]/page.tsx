@@ -25,6 +25,10 @@ import {
  * the URL search engines should index. The canonical therefore points at the
  * Quick Look twin, and the sitemap lists only the twin (src/lib/sitemapData.ts).
  * Both URLs stay live for visitors; no route is deleted or redirected.
+ *
+ * EXCEPTION — a car whose Quick Look page is noindex (quickLookNoindex):
+ * a canonical that points at a noindex page would drop BOTH URLs, so those
+ * Shop pages carry noindex,follow themselves instead of the canonical.
  */
 export function generateStaticParams() {
   // Information-only entries have no Shop page at all (their Quick Look page
@@ -47,9 +51,13 @@ export async function generateMetadata({
   // builder in lib/productSeo.ts — same copy basis as the Quick Look
   // route; hand-tuned per-product description phrases included). The
   // canonical deliberately points at the Quick Look twin: this page is the
-  // near-duplicate of that one, so that URL owns the indexing signals.
+  // near-duplicate of that one, so that URL owns the indexing signals —
+  // except for the cars whose twin is itself noindex: there, a canonical
+  // would hand the signals to a page that refuses them and both URLs would
+  // leave the index, so those Shop pages are noindex,follow instead.
   const title = shopSeoTitle(product);
   const description = shopSeoDescription(product);
+  const noindexShop = product.quickLookNoindex === true;
   // Social card: a product with its own 1200x630 card (ogImage) uses it
   // instead of the square hero. Only the image source changes here — every
   // other product keeps the hero, exactly as before.
@@ -58,7 +66,15 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: { canonical: `/quick-look/${slugify(product.title)}` },
+    ...(noindexShop
+      ? {
+          robots: { index: false, follow: true },
+          // Self-referencing canonical: the Shop listing LAYOUT sets
+          // canonical '/shop', which would otherwise leak onto this page
+          // and point it at another URL. A self-reference never does.
+          alternates: { canonical: `/shop/${slugify(product.title)}` },
+        }
+      : { alternates: { canonical: `/quick-look/${slugify(product.title)}` } }),
     openGraph: {
       title,
       description,

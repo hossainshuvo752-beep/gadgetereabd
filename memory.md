@@ -1502,4 +1502,4 @@ Cars: audi-q7 published 2026-11-27.
 
 ### 2026-12-06 — Indexing rule: car Quick Look pages and Shop twins
 
-A car Quick Look page becomes indexable and goes into the sitemap only after it has a full guide (about 1,500+ words of verified content). Shop pages canonicalise to their Quick Look twin.
+A car Quick Look page becomes indexable and goes into the sitemap only after it has a full guide (about 1,500+ words of verified content). Shop pages canonicalise to their Quick Look twin; shop pages of cars whose Quick Look is noindex are noindex too.
