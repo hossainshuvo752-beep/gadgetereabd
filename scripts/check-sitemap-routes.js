@@ -76,6 +76,14 @@ const APP_DIR = path.join(process.cwd(), 'src', 'app');
  */
 const DYNAMIC_SEGMENT = /^\[.+\]$/;
 
+/**
+ * Route-group folder: '(listing)' & co. Grouping does NOT add a URL segment
+ * (/quick-look/(listing)/page.tsx is /quick-look), so its name must never
+ * end up in the route path — the sitemap would be flagged for a route that
+ * does not exist.
+ */
+const ROUTE_GROUP = /^\(.+\)$/;
+
 /** Recursively find every page.tsx under src/app → its route path. */
 function findPageRoutes(dir, base = '') {
   const routes = [];
@@ -83,7 +91,8 @@ function findPageRoutes(dir, base = '') {
     if (!entry.isDirectory() || entry.name.startsWith('_')) continue;
     const full = path.join(dir, entry.name);
     const isPage = fs.existsSync(path.join(full, 'page.tsx'));
-    const routePath = `${base}/${entry.name}`;
+    const isGroup = ROUTE_GROUP.test(entry.name);
+    const routePath = isGroup ? base : `${base}/${entry.name}`;
     if (isPage && !DYNAMIC_SEGMENT.test(entry.name)) routes.push(routePath);
     routes.push(...findPageRoutes(full, routePath));
   }
