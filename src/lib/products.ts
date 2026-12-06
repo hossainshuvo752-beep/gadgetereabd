@@ -451,7 +451,10 @@ export const products: Product[] = [
         charging: '120W wired SuperCharge',
       },
       buildDesign: {
-        dimensions: 'Approx. 9.6 mm thick (full dimensions TBD)',
+        /** HONOR's own global comparison data (151.43 x 72.86 x 9.59 mm,
+         *  ~248 g), corroborated by WIRED and GSMArena. Depth is with the
+         *  gimbal stowed; the camera housing bulges past it. */
+        dimensions: '151.43 x 72.86 x 9.59 mm (gimbal stowed)',
         weight: '248g',
         materials: 'Aluminum frame, glass back',
         colors: ['Black', 'Silver', 'Green'],
@@ -548,8 +551,10 @@ export const products: Product[] = [
         charging: '45W wired, wireless charging supported',
       },
       buildDesign: {
-        dimensions: 'TBD (not yet officially confirmed)',
-        weight: 'TBD',
+        /** Samsung's own spec table (163.6 x 78.1 x 7.9 mm, 214 g) and
+         *  GSMArena agree exactly. */
+        dimensions: '163.6 x 78.1 x 7.9 mm',
+        weight: '214 g',
         materials: 'Armor Aluminum frame, Gorilla Armor 2 glass, IP68',
         colors: ['Titanium Black', 'Titanium Gray', 'Titanium Silver'],
       },
@@ -747,8 +752,11 @@ export const products: Product[] = [
         charging: '90W wired, 40W wireless',
       },
       buildDesign: {
-        dimensions: 'TBD',
-        weight: 'TBD',
+        /** vivo's global and India spec pages (161.98 x 75.48 x 7.99 mm,
+         *  226 g); GSMArena agrees on weight and depth and rounds the
+         *  height to 161.2 mm, which contradicts vivo's own pages. */
+        dimensions: '161.98 x 75.48 x 7.99 mm',
+        weight: '226 g',
         materials: 'Aluminum frame, glass back, IP68/IP69',
         colors: ['Phantom Black', 'Mist Blue', 'Dune Brown', 'Cloud White'],
       },
@@ -959,8 +967,11 @@ export const products: Product[] = [
         charging: '90W wired, 30W wireless',
       },
       buildDesign: {
-        dimensions: 'TBD',
-        weight: 'TBD',
+        /** Infinix's own spec page (162.37 x 77.17 x 7.36 mm for Torino
+         *  Black, 7.45 mm for the other colours; 201.7 g), corroborated by
+         *  GSMArena and UL's database. */
+        dimensions: '162.37 x 77.17 x 7.36 mm',
+        weight: '201.7 g',
         materials: 'Gorilla Glass 7i front, aluminum frame, IP64',
         colors: ['Mist Titanium', 'Frost Silver', 'Torino Black', 'Solar Orange'],
       },

@@ -347,7 +347,7 @@ const guides: Record<string, QuickLookGuide> = {
       { term: 'Estimated price (12GB/512GB)', detail: '৳179,999' },
       { term: 'Price basis', detail: 'China launch price ¥9,999 (~$1,480)' },
       { term: 'Official Bangladesh price', detail: 'Not announced — grey-market quotes may vary' },
-      { term: 'Other storage option', detail: '1TB (pricing TBD until launch)' },
+      { term: 'Other storage option', detail: '1TB (price not announced)' },
     ],
     features: [
       {
