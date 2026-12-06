@@ -212,9 +212,12 @@ export const posts: Post[] = [
     date: 'Sep 27, 2026',
     readTime: '6 min read',
     views: 9100,
-    imageAlt: 'iPhone Duo foldable — front and open views',
+    imageAlt:
+      'AI-generated illustration, not a photograph: the iPhone Duo foldable held open in two hands',
     heroImage: '/images/posts/iphone-duo-foldable-price-specs-release/hero.webp',
     heroBannerImage: '/images/posts/iphone-duo-foldable-price-specs-release/hero-banner-2.webp',
+    heroCaption:
+      'AI-generated illustration, not a photograph: it visualises Apple’s announced design, not a retail unit.',
     mentions: [{ name: 'iPhone Duo', brand: 'Apple' }],
     // Audit: genuinely covers HONOR (Robot Phone named as the first
     // Snapdragon 8 Elite Gen 5 phone, with price framing), the Galaxy

@@ -380,8 +380,14 @@ export const products: Product[] = [
     category: 'Smartphones',
     topCategory: 'Mobile',
     subCategory: 'HONOR',
-    imageAlt: 'HONOR Robot Phone',
-    /** Real product photos (hero = 1.webp; rest are gallery angles).
+    imageAlt: 'AI-generated illustration of the HONOR Robot Phone',
+    /** AI-GENERATED RENDERS, not photographs (hero = 1.webp; rest are
+     *  gallery angles). Supplied as concept art — files 2 and 5 carry
+     *  garbled lens lettering and file 3 carries a non-HONOR logo, which is
+     *  how they were recognised. They are declared as renders three ways,
+     *  following the Apple HomeView page: the gallery note (visible under
+     *  the gallery), every alt string below, and the copy. Never edit or
+     *  re-upload these files without carrying the disclosure across.
      *  Served from public/images/products/honor-robot-phone/ — the single
      *  shared copy used by Shop, Quick Look, and every other surface. */
     heroImage: '/images/products/honor-robot-phone/1.webp',
@@ -392,6 +398,15 @@ export const products: Product[] = [
             "/images/products/honor-robot-phone/4.webp",
             "/images/products/honor-robot-phone/5.webp"
     ],
+    galleryAlts: [
+      { src: '/images/products/honor-robot-phone/1.webp', alt: 'AI-generated illustration, not a photograph: the HONOR Robot Phone with its gimbal camera raised above the screen' },
+      { src: '/images/products/honor-robot-phone/2.webp', alt: 'AI-generated illustration, not a photograph: front and back views of the HONOR Robot Phone with the gimbal camera lifted' },
+      { src: '/images/products/honor-robot-phone/3.webp', alt: 'AI-generated illustration, not a photograph: rear view of the HONOR Robot Phone on a stand, gimbal camera at the top' },
+      { src: '/images/products/honor-robot-phone/4.webp', alt: 'AI-generated illustration, not a photograph: close view of the HONOR Robot Phone gimbal camera against a star field' },
+      { src: '/images/products/honor-robot-phone/5.webp', alt: 'AI-generated illustration, not a photograph: two HONOR Robot Phones, one with the gimbal camera extended, on a space background' },
+    ],
+    galleryNote:
+      'Images are AI-generated illustrations based on HONOR\'s announced design, not photographs. Final retail design may differ.',
     views: 5200,
     dateAdded: '2026-08-15',
     price: 179999,
