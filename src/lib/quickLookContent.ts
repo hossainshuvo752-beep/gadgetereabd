@@ -616,7 +616,7 @@ const guides: Record<string, QuickLookGuide> = {
     productName: 'Apple iPhone 17 Pro Max',
     heading: 'Apple iPhone 17 Pro Max Price in Bangladesh: Full Guide',
     lead:
-      'The Apple iPhone 17 Pro Max is Apple\'s largest 2025 flagship — a 6.9-inch ProMotion phone with the A19 Pro chip, three 48MP cameras and 4K120 Dolby Vision recording — officially priced at ৳209,900 in Bangladesh for the 256GB model.',
+      'The Apple iPhone 17 Pro Max is Apple\'s largest 2025 flagship — a 6.9-inch ProMotion phone with the A19 Pro chip, three 48MP cameras and 4K120 Dolby Vision recording — officially priced at ৳249,999 in Bangladesh for the 256GB model.',
     overview: [
       'The iPhone 17 Pro Max is the biggest and most capable iPhone Apple sells: a 6.9-inch Super Retina XDR OLED with ProMotion 120Hz, the A19 Pro chip with 12GB of RAM, a triple 48MP rear camera system, and storage options running from 256GB all the way to 2TB. It launched in September 2025 and is officially sold in Bangladesh through Apple\'s authorized resellers.',
       'This page covers the official local price and storage tiers, what the aluminum unibody redesign changes in daily use, who this phone is genuinely for over the smaller Pro, and what to verify when buying — from IMEI checks to the charging-speed trade-off Apple still hasn\'t fixed.',
@@ -624,12 +624,12 @@ const guides: Record<string, QuickLookGuide> = {
     priceSection: {
       heading: 'Apple iPhone 17 Pro Max price in Bangladesh',
       paragraphs: [
-        'The official Apple price at Star Tech Bangladesh is ৳209,900 for the 256GB model — the baseline tier for this phone. Storage climbs steeply from there: 512GB, 1TB and even a 2TB option exist, and each doubling of storage adds meaningfully to the price. There\'s no expandable storage, so the decision is made at purchase.',
+        'The official Apple Bangladesh list price is ৳249,999 for the 256GB model — the baseline tier for this phone. Retailer cash offers can sit well below that list price, so confirm the current shop figure before you budget. Storage climbs steeply from there: 512GB, 1TB and even a 2TB option exist, and each doubling of storage adds meaningfully to the price. There\'s no expandable storage, so the decision is made at purchase.',
         'The Pro Max usually carries a premium over the regular iPhone 17 Pro for its larger battery (4823mAh vs the smaller Pro), bigger display and, in this generation, the same camera hardware — so if you don\'t need the screen size, the smaller Pro can be the value pick. Colors are Cosmic Orange, Deep Blue and Silver in an aluminum unibody, an aesthetic break from the titanium years.',
       ],
     },
     keyFacts: [
-      { term: 'Official price (256GB)', detail: '৳209,900 at Star Tech BD' },
+      { term: 'Official price (256GB)', detail: '৳249,999 (official list price)' },
       { term: 'Storage options', detail: '256GB / 512GB / 1TB / 2TB' },
       { term: 'Battery', detail: '4823mAh, 40W wired + 25W MagSafe' },
       { term: 'Weight', detail: '233g aluminum unibody' },
@@ -671,7 +671,7 @@ const guides: Record<string, QuickLookGuide> = {
       skip: [
         'Anyone who values fast charging: 40W wired is the confirmed ceiling, and Android rivals charge roughly twice as fast.',
         'Zoom photographers: the telephoto tops out at 4x optical — the Vivo X300 Pro and S26 Ultra reach much further.',
-        'Budget-conscious buyers: at ৳209,900 for 256GB, the smaller iPhone 17 Pro (or last year\'s Pro Max at discount) delivers most of this for less.',
+        'Budget-conscious buyers: at ৳249,999 for 256GB, the smaller iPhone 17 Pro (or last year\'s Pro Max at discount) delivers most of this for less.',
         'microSD and headphone-jack users: no expandable storage and no 3.5mm jack — permanent Apple design choices.',
       ],
     },
@@ -682,7 +682,7 @@ const guides: Record<string, QuickLookGuide> = {
         'Triple 48MP cameras with 4K120 Dolby Vision and ProRes',
         '6.9-inch ProMotion 120Hz display with Ceramic Shield 2',
         '4823mAh battery, up to 2TB storage option',
-        'Official Bangladesh price and warranty (৳209,900 for 256GB)',
+        'Official Bangladesh price and warranty (৳249,999 for 256GB)',
         'Full Apple Intelligence suite on-device',
       ],
       cons: [
@@ -690,13 +690,13 @@ const guides: Record<string, QuickLookGuide> = {
         '4x optical zoom trails the 10x-class periscopes on Android rivals',
         'No expandable storage, no 3.5mm jack',
         '233g and 6.9 inches — genuinely large to carry',
-        'Higher storage tiers add serious cost over the ৳209,900 base',
+        'Higher storage tiers add serious cost over the ৳249,999 base',
       ],
     },
     buyingTips: {
       heading: 'Buying the iPhone 17 Pro Max in Bangladesh: what to know',
       paragraphs: [
-        'Authorized channels are where this phone makes sense: ৳209,900 at Star Tech with official warranty beats any grey-market saving once you price in service access and resale value. Storage is the expensive decision — moving from 256GB to 512GB or 1TB costs proportionally more than the capacity gained, so price your real usage first (a month of 4K footage or a large offline game library is what justifies the jump).',
+        'Authorized channels are where this phone makes sense: the ৳249,999 official list price with Apple warranty beats any grey-market saving once you price in service access and resale value. Storage is the expensive decision — moving from 256GB to 512GB or 1TB costs proportionally more than the capacity gained, so price your real usage first (a month of 4K footage or a large offline game library is what justifies the jump).',
         'For imports, run the basics: *#06# for the IMEI, cross-check against the box and invoice, confirm PTA approval for network use, and inspect the aluminum unibody for dents that GREY units sometimes hide in transit. In store, test the Center Stage front camera, ProMotion smoothness and a MagSafe accessory fitting, since third-party MagSafe clones with weak magnets are common locally. Keep the receipt tied to the serial number — Apple warranty claims here go through the seller first.',
       ],
     },
@@ -704,7 +704,7 @@ const guides: Record<string, QuickLookGuide> = {
       {
         question: 'What is the iPhone 17 Pro Max price in Bangladesh?',
         answer:
-          'The official Apple price is ৳209,900 for the 256GB model at Star Tech Bangladesh. Storage goes up to 2TB at progressively higher prices.',
+          'The official Apple Bangladesh list price is ৳249,999 for the 256GB model, and retailer cash offers can run below it. Storage goes up to 2TB at progressively higher prices.',
       },
       {
         question: 'How fast does the iPhone 17 Pro Max charge?',
@@ -4497,9 +4497,8 @@ const guides: Record<string, QuickLookGuide> = {
     heading:
       'Realme C85 Pro Price in Bangladesh: Official Prices, Specs and Colours',
     lead:
-      'The Realme C85 Pro is realme’s 4G phone for buyers who want a large screen and a long-running battery rather than a 5G modem. Bangladesh gets it officially in three configurations: ৳20,999 for 6GB/128GB, ৳22,999 for 8GB/128GB and ৳24,999 for 8GB/256GB, each with a one-year official warranty. The hardware is a 6.8-inch AMOLED screen at 1080 x 2344 with a 120Hz refresh rate, a 7000mAh silicon-carbon battery charged at 45W, a single 50MP rear camera, an 8MP front camera and IP66/IP68/IP69/IP69K dust and water resistance, running realme UI 6.0 on Android 15.',
-    summaryBn:
-      'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳20,999 (৬জিবি/১২৮জিবি), ৳22,999 (৮জিবি/১২৮জিবি) এবং ৳24,999 (৮জিবি/২৫৬জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন — ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
+      'The Realme C85 Pro is realme’s 4G phone for buyers who want a large screen and a long-running battery rather than a 5G modem. Bangladesh gets it officially in three configurations: ৳29,999 for 6GB/128GB, ৳32,999 for 8GB/128GB and ৳29,999 for 8GB/256GB, each with a one-year official warranty. The hardware is a 6.8-inch AMOLED screen at 1080 x 2344 with a 120Hz refresh rate, a 7000mAh silicon-carbon battery charged at 45W, a single 50MP rear camera, an 8MP front camera and IP66/IP68/IP69/IP69K dust and water resistance, running realme UI 6.0 on Android 15.',
+    summaryBn:          'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳29,999 (৬জিবি/১২৮জিবি), ৳32,999 (৮জিবি/১২৮জিবি) এবং ৳29,999 (৮জিবি/২৫৬জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন — ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
     overview: [
       'This page covers one phone: the Realme C85 Pro, model number RMX5555. It is not the Realme C85 5G — a different handset with an LCD screen, a MediaTek chip and a 5G modem — and it is not the later Realme C85 4G, which shares the Snapdragon 685 but keeps an LCD panel. The AMOLED display is what separates the Pro from both of them. realme launched it in Bangladesh in the first week of November 2025 in two colours, Parrot Purple and Peacock Green.',
       'The body measures 164.40mm tall, 77.99mm wide and 8.09mm thick, and it weighs about 205g — heavy for a 6.8-inch phone, and most of that weight is the 7000mAh cell. The screen is rated at 4000 nits peak brightness with 1200 nits in high-brightness mode, covers 100% of DCI-P3 and samples touch at 180Hz. realme certifies the phone to IP66, IP68, IP69 and IP69K and to MIL-STD-810H for shock, and markets the combination as “IP69 Pro”. Those are laboratory ratings: the warranty does not cover liquid damage, and water resistance weakens as the phone ages.',
@@ -4508,15 +4507,15 @@ const guides: Record<string, QuickLookGuide> = {
     priceSection: {
       heading: 'Realme C85 Pro price in Bangladesh: three official configurations',
       paragraphs: [
-        'realme Bangladesh prices the phone at ৳20,999 for 6GB/128GB, ৳22,999 for 8GB/128GB and ৳24,999 for 8GB/256GB. These are the launch prices, and the same three figures appear in the Bangladesh launch coverage published in the first week of November 2025. The extra ৳2,000 from 6GB/128GB to 8GB/128GB buys 2GB more memory; the next ৳2,000 doubles storage from 128GB to 256GB. The chip, screen, cameras and battery are identical in all three.',
+        'realme Bangladesh now lists the phone at ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB, with VAT applicable, and Bangladesh price listings put the 8GB/256GB unit at ৳29,999. These are not the launch figures: when the C85 Pro arrived in the first week of November 2025, the three configurations opened at ৳20,999, ৳22,999 and ৳24,999, and the official listing has since moved up. What changes between configurations is memory and storage — ৳3,000 buys the 2GB of extra RAM in the 8GB/128GB model, while the 8GB/256GB unit carries double the storage of the entry model at the same listed price. The chip, screen, cameras and battery are identical in all three.',
         'All three are official-channel prices, so every configuration carries the one-year warranty that realme’s Bangladesh retailers describe as claimable at a realme service centre. That warranty is the practical difference between this phone and an imported unit, and it is why this page quotes official figures only.',
-        'The prices were checked on 30 October 2026. Prices move with promotions and from seller to seller, so treat these as the listed official prices and confirm the final amount at the counter. Both colours are offered across the range: nothing in realme’s Bangladesh material ties Parrot Purple or Peacock Green to a single memory size, so the selector on this page allows either colour with any configuration.',
+        'The prices were checked on 6 December 2026. Prices move with promotions, with VAT treatment and from seller to seller, so treat these as the listed official prices and confirm the final amount at the counter. Both colours are offered across the range: nothing in realme’s Bangladesh material ties Parrot Purple or Peacock Green to a single memory size, so the selector on this page allows either colour with any configuration.',
       ],
     },
     keyFacts: [
-      { term: '6GB/128GB', detail: '৳20,999' },
-      { term: '8GB/128GB', detail: '৳22,999' },
-      { term: '8GB/256GB', detail: '৳24,999' },
+      { term: '6GB/128GB', detail: '৳29,999' },
+      { term: '8GB/128GB', detail: '৳32,999' },
+      { term: '8GB/256GB', detail: '৳29,999' },
       { term: 'Display', detail: '6.8-inch AMOLED, 1080 x 2344, 120Hz' },
       { term: 'Battery and charging', detail: '7000mAh, 45W wired' },
       { term: 'Main camera', detail: '50MP f/1.8, one rear camera' },
@@ -4530,22 +4529,22 @@ const guides: Record<string, QuickLookGuide> = {
       rows: [
         {
           configuration: '6GB RAM / 128GB storage',
-          price: '৳20,999',
+          price: '৳29,999',
           note: 'Entry configuration. Same Snapdragon 685, 6.8-inch 120Hz AMOLED, 50MP rear camera and 7000mAh battery as the two above it.',
         },
         {
           configuration: '8GB RAM / 128GB storage',
-          price: '৳22,999',
+          price: '৳32,999',
           note: '2GB more memory than the entry model; storage stays at 128GB.',
         },
         {
           configuration: '8GB RAM / 256GB storage',
-          price: '৳24,999',
+          price: '৳29,999',
           note: 'The only configuration with 256GB of storage.',
         },
       ],
       footer:
-        'Official Bangladesh launch prices, checked 30 October 2026. Both colours — Parrot Purple and Peacock Green — are offered on all three configurations. Prices vary with seller promotions; confirm the final figure before you pay.',
+        'Official Bangladesh prices, checked 6 December 2026, up from the November 2025 launch prices. Both colours — Parrot Purple and Peacock Green — are offered on all three configurations. Prices vary with VAT and seller promotions; confirm the final figure before you pay.',
     },
     comparison: {
       heading: 'Realme C85 Pro vs Realme C85 5G',
@@ -4553,7 +4552,7 @@ const guides: Record<string, QuickLookGuide> = {
       rows: [
         {
           label: 'Price in Bangladesh',
-          left: '৳20,999–৳24,999 official',
+          left: '৳29,999–৳32,999 official',
           right: 'Priced separately as its own model',
         },
         {
@@ -4642,7 +4641,7 @@ const guides: Record<string, QuickLookGuide> = {
     buyers: {
       heading: 'Who should buy the Realme C85 Pro — and who should skip it',
       should: [
-        'Buyers who want a 6.8-inch AMOLED screen at a starting price of ৳20,999.',
+        'Buyers who want a 6.8-inch AMOLED screen at a starting price of ৳29,999.',
         'People who want the longest possible runtime: a 7000mAh cell is bigger than most phones at this price carry.',
         'Buyers who care about durability ratings — IP66, IP68, IP69 and IP69K plus MIL-STD-810H.',
         'Anyone who wants an official Bangladesh unit with a one-year warranty rather than an import.',
@@ -4678,23 +4677,23 @@ const guides: Record<string, QuickLookGuide> = {
     buyingTips: {
       heading: 'Buying notes for Bangladesh',
       paragraphs: [
-        'Choose the configuration by memory, because that is the only thing that changes. The 6GB/128GB unit costs ৳20,999, the 8GB/128GB costs ৳22,999 and the 8GB/256GB costs ৳24,999, and all three share the Snapdragon 685, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera and the 7000mAh battery. If you keep games and video on the phone, the 256GB unit is the one that will last; if the phone is for calls, messaging and streaming, the entry model does the same job.',
+        'Choose the configuration by memory, because that is the only thing that changes. The 6GB/128GB unit is listed at ৳29,999, the 8GB/128GB at ৳32,999 and the 8GB/256GB at ৳29,999, and all three share the Snapdragon 685, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera and the 7000mAh battery. At the same listed price, the 256GB unit is the obvious pick if you keep games and video on the phone; if the phone is for calls, messaging and streaming, the memory in the entry model does the same job.',
         'Check that you are buying the official Bangladesh unit. The model number for the C85 Pro is RMX5555, and the one-year warranty is claimed at a realme service centre rather than through the shop, so ask for the warranty card and an invoice that names the exact configuration and colour. Both colours, Parrot Purple and Peacock Green, are sold in all three memory sizes.',
         'Confirm the things this phone does not have before you pay: no 5G, no NFC, no 3.5mm headphone jack and no second rear camera. Try the side-mounted fingerprint sensor on the unit itself, since realme’s specification page does not list a fingerprint type, and check the SIM tray if you were planning to add a memory card — realme publishes no card slot for this model while GSMArena describes a hybrid tray. As with any handset, dial *#06# and match the IMEI against the box and the invoice.',
       ],
     },
     sourcesChecked:
-      'Specs checked against realme Bangladesh’s Realme C85 Pro specification page and marketing page, GSMArena’s Realme C85 Pro page, gsmarena.com.bd’s Bangladesh listing and the Bangladesh launch coverage, all opened on 30 October 2026, with Star Tech’s and MobileDokan’s specification tables used as a third check on the display, battery and dimensions. Prices checked the same day against the same sources. No reviewer unit was tested for this page.',
+      'Specs checked against realme Bangladesh’s Realme C85 Pro specification page and marketing page, GSMArena’s Realme C85 Pro page, gsmarena.com.bd’s Bangladesh listing and the Bangladesh launch coverage, all opened on 30 October 2026, with two Bangladeshi retailers’ specification tables used as a third check on the display, battery and dimensions. Prices re-checked on 6 December 2026 against realme Bangladesh’s current product listing and two independent Bangladesh price listings, which also record the November 2025 launch prices this page used to quote. No reviewer unit was tested for this page.',
     faqs: [
       {
         question: 'What is the Realme C85 Pro price in Bangladesh?',
         answer:
-          '৳20,999 for 6GB/128GB, ৳22,999 for 8GB/128GB and ৳24,999 for 8GB/256GB — the official Bangladesh launch prices, checked on 30 October 2026. Each configuration comes with a one-year official warranty.',
+          '৳29,999 for 6GB/128GB, ৳32,999 for 8GB/128GB and ৳29,999 for 8GB/256GB — realme Bangladesh’s current listed prices, checked on 6 December 2026, up from the ৳20,999/৳22,999/৳24,999 launch figures of November 2025. Each configuration comes with a one-year official warranty.',
       },
       {
         question: 'What do the three memory variants cost, and what changes between them?',
         answer:
-          'The 6GB/128GB unit is ৳20,999, the 8GB/128GB is ৳22,999 and the 8GB/256GB is ৳24,999. Only memory and storage change: the Snapdragon 685 chip, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera, the 8MP front camera and the 7000mAh battery are the same in all three.',
+          'The 6GB/128GB unit is ৳29,999, the 8GB/128GB is ৳32,999 and the 8GB/256GB is ৳29,999. Only memory and storage change: the Snapdragon 685 chip, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera, the 8MP front camera and the 7000mAh battery are the same in all three.',
       },
       {
         question: 'Is the Realme C85 Pro a 5G phone?',
@@ -4729,7 +4728,7 @@ const guides: Record<string, QuickLookGuide> = {
       {
         question: 'রিয়েলমি সি৮৫ প্রো-এর দাম কত?',
         answer:
-          'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳20,999 (৬জিবি/১২৮জিবি), ৳22,999 (৮জিবি/১২৮জিবি) এবং ৳24,999 (৮জিবি/২৫৬জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন, ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
+          'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳29,999 (৬জিবি/১২৮জিবি), ৳32,999 (৮জিবি/১২৮জিবি) এবং ৳29,999 (৮জিবি/২৫৬জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন, ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
       },
     ],
     links: [

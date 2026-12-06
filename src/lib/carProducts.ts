@@ -1062,7 +1062,7 @@ export const carProducts: Product[] = [
     topCategory: 'Cars',
     subCategory: 'SUV',
     imageAlt: 'Porsche Cayenne luxury SUV',
-    altOverride: 'Black Porsche Cayenne, front three-quarter view with SANAM CARS plate',
+    altOverride: 'Black Porsche Cayenne, front three-quarter view with a showroom number plate',
     heroImage: '/images/products/porsche-cayenne/1.webp',
     gallery: [
       '/images/products/porsche-cayenne/1.webp',
@@ -1074,8 +1074,8 @@ export const carProducts: Product[] = [
       '/images/products/porsche-cayenne/7.webp',
     ],
     galleryAlts: [
-      { src: '/images/products/porsche-cayenne/1.webp', alt: 'Black Porsche Cayenne, front three-quarter view in a showroom with SANAM CARS plate' },
-      { src: '/images/products/porsche-cayenne/2.webp', alt: 'Black Porsche Cayenne, head-on view with SANAM CARS Dhaka showroom plate' },
+      { src: '/images/products/porsche-cayenne/1.webp', alt: 'Black Porsche Cayenne, front three-quarter view in a showroom with a dealer number plate' },
+      { src: '/images/products/porsche-cayenne/2.webp', alt: 'Black Porsche Cayenne, head-on view with a Dhaka showroom number plate' },
       { src: '/images/products/porsche-cayenne/3.webp', alt: 'Porsche Cayenne cabin, red leather dashboard and steering wheel' },
       { src: '/images/products/porsche-cayenne/4.webp', alt: 'Porsche Cayenne front seats in red leather with black bolsters' },
       { src: '/images/products/porsche-cayenne/5.webp', alt: 'Porsche Cayenne infotainment screen with Apple CarPlay and the Sport Chrono clock' },
@@ -1083,7 +1083,7 @@ export const carProducts: Product[] = [
       { src: '/images/products/porsche-cayenne/7.webp', alt: 'Silver Porsche Cayenne, straight rear view with PORSCHE lettering' },
     ],
     galleryNote:
-      'The gallery shows two cars: a black example with red leather and a silver example. The black car carries a SANAM CARS showroom plate, left visible as supplied. Only the E-Hybrid has a published Bangladesh figure; the base car and the S are quoted on request.',
+      'The gallery shows two cars: a black example with red leather and a silver example. The black car carries a showroom number plate, left visible as supplied. Only the E-Hybrid has a published Bangladesh figure, and that figure is a dated quote; the base car and the S are quoted on request.',
     views: 280,
     dateAdded: '2026-11-28',
     price: null,
@@ -1091,7 +1091,8 @@ export const carProducts: Product[] = [
     oldPrice: null,
     priceEstimated: true,
     priceDisplayNote: '(Price unavailable — no published Bangladesh figure)',
-    priceEstimateLine: '(Last published dealer quote — 2020 E-Hybrid, Continental Motors, 2022)',
+    priceEstimateLine:
+      '(Dated quote — a 2020 E-Hybrid at about ৳2.70 crore, reported in October 2022; not a current price)',
     purchaseMode: 'notify',
     /** Thin page (~450–550 words, no full guide yet): noindex + out of the
      *  sitemap until the guide section is written (see memory.md rule). */

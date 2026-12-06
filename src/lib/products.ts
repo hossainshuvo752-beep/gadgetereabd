@@ -589,12 +589,20 @@ export const products: Product[] = [
     ],
     views: 6100,
     dateAdded: '2025-09-19',
-    price: 209900,
+    price: 249999,
+    /** OFFICIAL: ৳249,999 is the official Bangladesh list price for the
+     *  256GB model — the figure Apple's authorised reseller opened with at
+     *  launch (reported by The Daily Star) and the regular price current
+     *  listings still print. Re-checked 6 December 2026. Retailer cash
+     *  offers run below the list price; the guide says so, without naming
+     *  the shop. */
     priceStatus: 'official',
     oldPrice: null,
     priceEstimated: false,
     status: 'available',
-    priceNote: 'Official Apple price at Star Tech Bangladesh for the 256GB model.',
+    priceNote:
+      'Official Apple Bangladesh list price for the 256GB model, re-checked on 6 December 2026. Retailer cash offers run below the list price.',
+    priceCheckedAt: '2026-12-06',
     specSheet: {
       basicInfo: {
         model: 'iPhone 17 Pro Max',
@@ -3231,10 +3239,14 @@ export const products: Product[] = [
     ],
     views: 300,
     dateAdded: '2026-10-30',
-    price: 20999,
-    /** OFFICIAL: realme Bangladesh's own C85 Pro pages list the three launch
-     *  prices, and the Bangladesh launch coverage records the same three
-     *  figures. */
+    price: 29999,
+    /** OFFICIAL: realme Bangladesh's own C85 Pro listing now shows ৳29,999
+     *  for 6GB/128GB and ৳32,999 for 8GB/128GB (+ VAT applicable), up from
+     *  the ৳20,999/৳22,999 November 2025 launch prices this page used to
+     *  carry. Bangladesh retailers list the same two figures, and the
+     *  8GB/256GB configuration — which realme's own page no longer prices —
+     *  is ৳29,999 on both Bangladesh price listings. Re-checked 6 December
+     *  2026. */
     priceStatus: 'official',
     oldPrice: null,
     priceEstimated: false,
@@ -3249,8 +3261,8 @@ export const products: Product[] = [
      *  matches realme's 12-month handset term. */
     priceWarranty: 'one-year official warranty at a realme service centre',
     priceNote:
-      'Official launch prices in Bangladesh. Retail prices may vary slightly by seller.',
-    priceCheckedAt: '2026-10-30',
+      'Official realme Bangladesh prices, re-checked on 6 December 2026: ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB (+ VAT applicable) on realme’s own Bangladesh listing, and ৳29,999 for 8GB/256GB on both Bangladesh price listings. These replace the ৳20,999/৳22,999/৳24,999 November 2025 launch prices. Retail prices may vary slightly by seller.',
+    priceCheckedAt: '2026-12-06',
     /**
      * Verified on realme Bangladesh's own Realme C85 Pro specification page
      * and cross-checked against GSMArena, gsmarena.com.bd and the Bangladesh
@@ -3360,9 +3372,9 @@ export const products: Product[] = [
           },
         ],
         variants: [
-          { label: '6GB/128GB', price: 20999 },
-          { label: '8GB/128GB', price: 22999 },
-          { label: '8GB/256GB', price: 24999 },
+          { label: '6GB/128GB', price: 29999 },
+          { label: '8GB/128GB', price: 32999 },
+          { label: '8GB/256GB', price: 29999 },
         ],
       },
     ],

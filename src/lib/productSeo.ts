@@ -200,7 +200,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     descriptionFromVariantPrices: true,
     descriptionTail: 'Colors, full specs and warranty.',
     shopDescriptionOverride:
-      'Realme C85 Pro price in Bangladesh: ৳20,999 for 6GB/128GB, ৳22,999 for 8GB/128GB and ৳24,999 for 8GB/256GB. 6.8-inch 120Hz AMOLED, 7000mAh.',
+      'Realme C85 Pro price in Bangladesh: ৳29,999 for 6GB/128GB, ৳32,999 for 8GB/128GB and ৳29,999 for 8GB/256GB. 6.8-inch 120Hz AMOLED, 7000mAh.',
   },
   /** Realme Neo 8 — a China-market phone with no official Bangladesh launch,
    *  documented on Quick Look only (quickLookOnly + purchaseMode 'info'). The
@@ -568,9 +568,13 @@ function slugOf(product: Product): string {
     .replace(/(^-|-$)/g, '');
 }
 
-/** Closing availability sentence — one per data state, nothing invented. */
+/** Closing availability sentence — one per data state, nothing invented.
+ *  An estimated price gets a sentence about the ESTIMATE, not about
+ *  availability: "Coming soon." claimed a future sale the data does not
+ *  support (the Lexus and Porsche pages are being sold today, by
+ *  importers, at prices we only estimate). */
 function availabilityTail(product: Product): string {
   if (product.status === 'upcoming') return 'Pre-order available.';
-  if (product.priceEstimated) return 'Coming soon.';
+  if (product.priceEstimated) return 'Estimated price, not a quotation.';
   return 'In stock now.';
 }
