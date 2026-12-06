@@ -34,7 +34,7 @@ const CATEGORY_INTROS: Record<
   explainer: {
     paragraphs: [
       'Explainers answer the questions Bangladeshi buyers ask before they spend money: what a launch means for local prices, how an official model differs from an imported one, and which features change day-to-day use.',
-      'A post is written when a launch, a software release or a price change leaves a common question unanswered — not simply because a new device exists. Each explainer is built from manufacturer documentation, official Bangladesh pricing where it exists, and dated launch coverage, and it marks estimates and import prices as such rather than presenting them as shop prices. Posts are corrected when a source publishes new information, and the correction date appears on the page.',
+      'A post is written when a launch, a software release or a price change leaves a common question unanswered — not simply because a new device exists. Each explainer is built from manufacturer documentation, official Bangladesh pricing where it exists, and dated launch coverage, and it marks estimates and import prices as such rather than presenting them as shop prices. Posts are corrected when a source publishes new information, and each post shows the date it was published.',
     ],
     start: 'Start with',
     links: [
@@ -55,7 +55,7 @@ const CATEGORY_INTROS: Record<
   guide: {
     paragraphs: [
       'Guides are the long-form buying pieces: one question, worked through with the figures and trade-offs that decide it in Bangladesh.',
-      'A guide is written when the answer depends on budget, import status or warranty rather than on one product\u2019s spec sheet, and it stays on one question so the advice stays usable — a laptop under a stated budget, not a list of every laptop we could name. Each guide is built from published specifications, current Bangladesh listings and retailer prices, and it marks which figures are official, which are market estimates and which were unavailable when it was written. Advice explains what a buyer gets at each price; it does not tell anyone where to shop. Guides are revised when prices move materially or a model is replaced, and the revision date appears on the page.',
+      'A guide is written when the answer depends on budget, import status or warranty rather than on one product\u2019s spec sheet, and it stays on one question so the advice stays usable — a laptop under a stated budget, not a list of every laptop we could name. Each guide is built from published specifications, current Bangladesh listings and retailer prices, and it marks which figures are official, which are market estimates and which were unavailable when it was written. Advice explains what a buyer gets at each price; it does not tell anyone where to shop. Guides are revised when prices move materially or a model is replaced, and each post shows the date it was published.',
     ],
     start: 'Start with',
     links: [
@@ -68,7 +68,7 @@ const CATEGORY_INTROS: Record<
   news: {
     paragraphs: [
       'News covers launches and announcements that change what is available in Bangladesh: a new model, a regional release, a price or a date.',
-      'A story is written when it answers a question a buyer would ask this week — is it coming here, what will it cost, when can it be bought — rather than when a company merely posts an update. Each story is based on the manufacturer\u2019s own announcement and dated coverage, and every Bangladesh price is either an official figure or clearly marked as an estimate or an import price. Where a local price or date is still unknown, the story says so instead of guessing. Stories are updated when the company publishes new information, and the update date appears on the post.',
+      'A story is written when it answers a question a buyer would ask this week — is it coming here, what will it cost, when can it be bought — rather than when a company merely posts an update. Each story is based on the manufacturer\u2019s own announcement and dated coverage, and every Bangladesh price is either an official figure or clearly marked as an estimate or an import price. Where a local price or date is still unknown, the story says so instead of guessing. Stories are updated when the company publishes new information, and each post shows the date it was published.',
     ],
     start: 'Start with',
     links: [
@@ -85,7 +85,7 @@ const CATEGORY_INTROS: Record<
   review: {
     paragraphs: [
       'Reviews look at one product closely enough to say whether it is worth its price in Bangladesh.',
-      'A review is written when a device is on sale here or is widely imported and enough is published to describe it honestly — not because a launch was loud. Each review states what it is built from: manufacturer specifications, official Bangladesh pricing, retailer listings and published hands-on coverage, and it says plainly when we have not used the device ourselves. Prices are the official or listed figures, with estimates marked as estimates, and no rating is invented to fill a space. Reviews are revised when a price changes or a correction is needed, and the revision date appears on the post.',
+      'A review is written when a device is on sale here or is widely imported and enough is published to describe it honestly — not because a launch was loud. Each review states what it is built from: manufacturer specifications, official Bangladesh pricing, retailer listings and published hands-on coverage, and it says plainly when we have not used the device ourselves. Prices are the official or listed figures, with estimates marked as estimates, and no rating is invented to fill a space. Reviews are revised when a price changes or a correction is needed, and each post shows the date it was published.',
     ],
     start: 'Start with',
     links: [
@@ -106,7 +106,7 @@ const CATEGORY_INTROS: Record<
   roundup: {
     paragraphs: [
       'Roundups compare several products against one job to be done, so the trade-offs sit in one place instead of five browser tabs.',
-      'A roundup is written when the same question keeps returning — a tower fan for a Dhaka flat, a laptop for a programming course — and when the products compared are genuinely available or commonly imported here. Each comparison uses published specifications and current Bangladesh prices, names which figures are official and which are estimates, and explains why each product is in the list instead of ranking shops. Nothing is included because a brand asked; the list answers the question the post starts with. Roundups are revised when a price or a model changes, and the revision date appears on the post.',
+      'A roundup is written when the same question keeps returning — a tower fan for a Dhaka flat, a laptop for a programming course — and when the products compared are genuinely available or commonly imported here. Each comparison uses published specifications and current Bangladesh prices, names which figures are official and which are estimates, and explains why each product is in the list instead of ranking shops. Nothing is included because a brand asked; the list answers the question the post starts with. Roundups are revised when a price or a model changes, and each post shows the date it was published.',
     ],
     start: 'Start with',
     links: [
