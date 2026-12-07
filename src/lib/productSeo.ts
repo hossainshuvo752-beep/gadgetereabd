@@ -451,7 +451,11 @@ function versionPricePhrase(product: Product): string {
 function variantPriceList(product: Product): string {
   const version =
     product.versions?.find((v) => v.id === product.defaultVersion) ?? product.versions?.[0];
-  const priced = version?.variants ?? product.variants ?? [];
+  // An option with no confirmed price carries `price: null` and contributes
+  // no figure to the snippet — a typed ৳0 or a "৳null" must never appear.
+  const priced = (version?.variants ?? product.variants ?? []).filter(
+    (v): v is { label: string; price: number } => typeof v.price === 'number'
+  );
   const parts = priced.map((v) => `${taka(v.price)} for ${v.label.replace(/GB\//g, '/')}`);
   if (parts.length === 0) return priceWithStatus(product);
   if (parts.length === 1) return parts[0];

@@ -10,8 +10,12 @@
  *   1. a version has no id / label / shortLabel, or two versions share an id;
  *   2. a version has no colorImages (the gallery and the swatches both come
  *      from them), an empty colour name, or a colour with no images;
- *   3. a version has no priced variant (nothing selectable to buy/price), or
- *      a variant with a missing/non-positive price;
+ *   3. a version has no priced variant at all (nothing can be priced, so the
+ *      selector would be decorative), or a variant whose price is missing,
+ *      zero or negative. `price: null` is the ONE deliberate exception: it
+ *      means the configuration is listed and selectable but no official
+ *      source publishes its price (the realme C85 Pro 8GB/256GB), and the
+ *      page then says "Price unavailable" and offers no purchase action.
  *   4. an image path a version points at does not exist in public/ (a typo
  *      here is a broken gallery on a live page);
  *   5. `defaultVersion` does not name one of the versions;
@@ -60,6 +64,7 @@ const problems = [];
 let versionedProducts = 0;
 let versionsChecked = 0;
 let variantsChecked = 0;
+let unconfirmedVariants = 0;
 let imagesChecked = 0;
 
 for (const product of products) {
@@ -113,14 +118,25 @@ for (const product of products) {
 
     const variants = version.variants ?? [];
     if (variants.length === 0) {
-      problems.push(`${vWhere}: no priced variant — nothing can be selected or priced`);
+      problems.push(`${vWhere}: no variant — nothing can be selected or priced`);
     }
     for (const variant of variants) {
-      variantsChecked++;
       if (!variant.label || !variant.label.trim()) problems.push(`${vWhere}: a variant has no label`);
+      if (variant.price === null) {
+        // Deliberate no-price state (see rule 3): counted separately, never
+        // treated as a priced variant.
+        unconfirmedVariants++;
+        continue;
+      }
+      variantsChecked++;
       if (typeof variant.price !== 'number' || !(variant.price > 0)) {
         problems.push(`${vWhere}: variant "${variant.label}" has no positive price`);
       }
+    }
+    if (!variants.some((v) => typeof v.price === 'number' && v.price > 0)) {
+      problems.push(
+        `${vWhere}: no variant with a confirmed price — the price box could show nothing at all`
+      );
     }
   }
 
@@ -142,5 +158,6 @@ if (problems.length > 0) fail(problems);
 
 console.log(
   `check-product-versions: OK — ${versionedProducts} versioned product(s), ${versionsChecked} version(s), ` +
-    `${variantsChecked} priced variant(s), ${imagesChecked} image(s) present.`
+    `${variantsChecked} priced variant(s), ${unconfirmedVariants} listed without a price, ` +
+    `${imagesChecked} image(s) present.`
 );

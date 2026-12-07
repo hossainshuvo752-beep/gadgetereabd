@@ -4497,25 +4497,28 @@ const guides: Record<string, QuickLookGuide> = {
     heading:
       'Realme C85 Pro Price in Bangladesh: Official Prices, Specs and Colours',
     lead:
-      'The Realme C85 Pro is realme’s 4G phone for buyers who want a large screen and a long-running battery rather than a 5G modem. Bangladesh gets it officially in three configurations: ৳29,999 for 6GB/128GB, ৳32,999 for 8GB/128GB and ৳29,999 for 8GB/256GB, each with a one-year official warranty. The hardware is a 6.8-inch AMOLED screen at 1080 x 2344 with a 120Hz refresh rate, a 7000mAh silicon-carbon battery charged at 45W, a single 50MP rear camera, an 8MP front camera and IP66/IP68/IP69/IP69K dust and water resistance, running realme UI 6.0 on Android 15.',
-    summaryBn:          'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳29,999 (৬জিবি/১২৮জিবি), ৳32,999 (৮জিবি/১২৮জিবি) এবং ৳29,999 (৮জিবি/২৫৬জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন — ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
+      'The Realme C85 Pro is realme’s 4G phone for buyers who want a large screen and a long-running battery rather than a 5G modem. Bangladesh gets it officially in two priced configurations: ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB, both marked VAT applicable and both with a one-year official warranty. realme also lists an 8GB/256GB size, but publishes no Bangladesh price for it and no official-channel retailer prices it either, so this page quotes no figure for that configuration. The hardware is a 6.8-inch AMOLED screen at 1080 x 2344 with a 120Hz refresh rate, a 7000mAh silicon-carbon battery charged at 45W, a single 50MP rear camera, an 8MP front camera and IP66/IP68/IP69/IP69K dust and water resistance, running realme UI 6.0 on Android 15.',
+    summaryBn:
+      'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳29,999 (৬জিবি/১২৮জিবি) এবং ৳32,999 (৮জিবি/১২৮জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ৮জিবি/২৫৬জিবি সংস্করণটি রিয়েলমির তালিকায় আছে, কিন্তু রিয়েলমি বাংলাদেশ এর কোনো দাম প্রকাশ করেনি — তাই এই পেজে ওই সংস্করণের দাম দেওয়া নেই। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন — ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
     overview: [
       'This page covers one phone: the Realme C85 Pro, model number RMX5555. It is not the Realme C85 5G — a different handset with an LCD screen, a MediaTek chip and a 5G modem — and it is not the later Realme C85 4G, which shares the Snapdragon 685 but keeps an LCD panel. The AMOLED display is what separates the Pro from both of them. realme launched it in Bangladesh in the first week of November 2025 in two colours, Parrot Purple and Peacock Green.',
       'The body measures 164.40mm tall, 77.99mm wide and 8.09mm thick, and it weighs about 205g — heavy for a 6.8-inch phone, and most of that weight is the 7000mAh cell. The screen is rated at 4000 nits peak brightness with 1200 nits in high-brightness mode, covers 100% of DCI-P3 and samples touch at 180Hz. realme certifies the phone to IP66, IP68, IP69 and IP69K and to MIL-STD-810H for shock, and markets the combination as “IP69 Pro”. Those are laboratory ratings: the warranty does not cover liquid damage, and water resistance weakens as the phone ages.',
       'Three omissions matter more than any single feature. There is no 5G, because the Snapdragon 685 is a 4G-only chip; there is no ultra-wide, macro or telephoto camera, only the one 50MP rear lens; and the Bangladesh unit carries no NFC, which realme’s own Bangladesh specification page lists as unsupported even though its marketing page mentions NFC. realme also publishes no memory-card slot for this model, while GSMArena and some Bangladesh retailers describe a hybrid tray shared with the second SIM — so treat expandable storage as something to confirm on the unit. Bluetooth is 5.0 and Wi-Fi is 802.11ac.',
     ],
     priceSection: {
-      heading: 'Realme C85 Pro price in Bangladesh: three official configurations',
+      heading: 'Realme C85 Pro price in Bangladesh: two official configurations',
       paragraphs: [
-        'realme Bangladesh now lists the phone at ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB, with VAT applicable, and Bangladesh price listings put the 8GB/256GB unit at ৳29,999. These are not the launch figures: when the C85 Pro arrived in the first week of November 2025, the three configurations opened at ৳20,999, ৳22,999 and ৳24,999, and the official listing has since moved up. What changes between configurations is memory and storage — ৳3,000 buys the 2GB of extra RAM in the 8GB/128GB model, while the 8GB/256GB unit carries double the storage of the entry model at the same listed price. The chip, screen, cameras and battery are identical in all three.',
-        'All three are official-channel prices, so every configuration carries the one-year warranty that realme’s Bangladesh retailers describe as claimable at a realme service centre. That warranty is the practical difference between this phone and an imported unit, and it is why this page quotes official figures only.',
-        'The prices were checked on 6 December 2026. Prices move with promotions, with VAT treatment and from seller to seller, so treat these as the listed official prices and confirm the final amount at the counter. Both colours are offered across the range: nothing in realme’s Bangladesh material ties Parrot Purple or Peacock Green to a single memory size, so the selector on this page allows either colour with any configuration.',
+        'realme Bangladesh lists the phone at ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB, each marked “+ VAT Applicable”, and those are the only two configurations the company prices for Bangladesh. It does list an 8GB/256GB storage size on the specification page, but no Bangladesh price appears on realme’s own pages or on the pages of the official-channel retailers we opened, so this page shows no figure for it. The ৳29,999 that third-party price aggregators print for the 8GB/256GB unit is the 6GB/128GB number repeated: it would put the 256GB phone at the same price as the entry model and below the 128GB model with the same RAM, which no retailer sells at, so it is not quoted here.',
+        'These are not the launch figures. When the C85 Pro arrived in the first week of November 2025, the three configurations opened at ৳20,999, ৳22,999 and ৳24,999 — the launch coverage of 6 November 2025 and the mobile-press report of 3 November 2025 give the same three numbers — and realme’s own listing has since moved up to the present figures. That launch pricing is history, not what the phone costs now.',
+        'What changes between the two priced configurations is memory: ৳3,000 buys the 2GB of extra RAM in the 8GB/128GB model. The chip, screen, cameras and battery are identical in both, and the 8GB/256GB size adds storage only.',
+        'Both priced configurations are official-channel prices, so each carries the one-year warranty that realme’s Bangladesh retailers describe as claimable at a realme service centre. That warranty is the practical difference between this phone and an imported unit, and it is why this page quotes official figures only.',
+        'The prices were checked on 7 December 2026. Prices move with promotions, with VAT treatment and from seller to seller, so treat these as the listed official prices and confirm the final amount at the counter — and ask specifically for the 8GB/256GB figure if that is the size you want, because no official channel publishes one. Both colours are offered across the range: nothing in realme’s Bangladesh material ties Parrot Purple or Peacock Green to a single memory size, so the selector on this page allows either colour with any configuration.',
       ],
     },
     keyFacts: [
       { term: '6GB/128GB', detail: '৳29,999' },
       { term: '8GB/128GB', detail: '৳32,999' },
-      { term: '8GB/256GB', detail: '৳29,999' },
+      { term: '8GB/256GB', detail: 'Listed by realme, no published Bangladesh price' },
       { term: 'Display', detail: '6.8-inch AMOLED, 1080 x 2344, 120Hz' },
       { term: 'Battery and charging', detail: '7000mAh, 45W wired' },
       { term: 'Main camera', detail: '50MP f/1.8, one rear camera' },
@@ -4529,22 +4532,22 @@ const guides: Record<string, QuickLookGuide> = {
       rows: [
         {
           configuration: '6GB RAM / 128GB storage',
-          price: '৳29,999',
+          price: '৳29,999 (+ VAT)',
           note: 'Entry configuration. Same Snapdragon 685, 6.8-inch 120Hz AMOLED, 50MP rear camera and 7000mAh battery as the two above it.',
         },
         {
           configuration: '8GB RAM / 128GB storage',
-          price: '৳32,999',
+          price: '৳32,999 (+ VAT)',
           note: '2GB more memory than the entry model; storage stays at 128GB.',
         },
         {
           configuration: '8GB RAM / 256GB storage',
-          price: '৳29,999',
-          note: 'The only configuration with 256GB of storage.',
+          price: 'Not published',
+          note: 'The only configuration with 256GB of storage. realme Bangladesh lists the size but publishes no price for it, and no official-channel retailer prices it either, so no figure is shown — ask the seller.',
         },
       ],
       footer:
-        'Official Bangladesh prices, checked 6 December 2026, up from the November 2025 launch prices. Both colours — Parrot Purple and Peacock Green — are offered on all three configurations. Prices vary with VAT and seller promotions; confirm the final figure before you pay.',
+        'Official Bangladesh prices, checked 7 December 2026, up from the November 2025 launch prices. Both colours — Parrot Purple and Peacock Green — are offered on all configurations. Prices vary with VAT and seller promotions, and the 8GB/256GB size carries no published price at all; confirm the final figure before you pay.',
     },
     comparison: {
       heading: 'Realme C85 Pro vs Realme C85 5G',
@@ -4661,8 +4664,8 @@ const guides: Record<string, QuickLookGuide> = {
         '6.8-inch AMOLED at 1080 x 2344 with a 120Hz refresh rate',
         '7000mAh silicon-carbon battery with 45W wired charging',
         'IP66, IP68, IP69 and IP69K ratings plus MIL-STD-810H shock compliance',
-        'Three official configurations, all with the same chip, screen, cameras and battery',
-        'A one-year official Bangladesh warranty on every configuration',
+        'Two officially priced configurations, both with the same chip, screen, cameras and battery',
+        'A one-year official Bangladesh warranty on every official configuration',
         '4000-nit peak brightness rating and 180Hz touch sampling',
       ],
       cons: [
@@ -4672,28 +4675,29 @@ const guides: Record<string, QuickLookGuide> = {
         'Bluetooth 5.0 and Wi-Fi 5 only',
         '205g and 8.09mm thick',
         'realme publishes no memory-card slot, so expandable storage is unconfirmed',
+        'realme Bangladesh publishes no price for the 8GB/256GB size, so what that version costs has to be confirmed at the counter',
       ],
     },
     buyingTips: {
       heading: 'Buying notes for Bangladesh',
       paragraphs: [
-        'Choose the configuration by memory, because that is the only thing that changes. The 6GB/128GB unit is listed at ৳29,999, the 8GB/128GB at ৳32,999 and the 8GB/256GB at ৳29,999, and all three share the Snapdragon 685, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera and the 7000mAh battery. At the same listed price, the 256GB unit is the obvious pick if you keep games and video on the phone; if the phone is for calls, messaging and streaming, the memory in the entry model does the same job.',
-        'Check that you are buying the official Bangladesh unit. The model number for the C85 Pro is RMX5555, and the one-year warranty is claimed at a realme service centre rather than through the shop, so ask for the warranty card and an invoice that names the exact configuration and colour. Both colours, Parrot Purple and Peacock Green, are sold in all three memory sizes.',
+        'Choose the configuration by memory, because that is the only thing that changes. The 6GB/128GB unit is listed at ৳29,999 and the 8GB/128GB at ৳32,999, and both share the Snapdragon 685, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera and the 7000mAh battery. If the phone is for calls, messaging and streaming, the memory in the entry model does the same job; the 8GB units matter if you keep many apps open at once. The 8GB/256GB size is listed too, but with no published Bangladesh price, so do not assume it costs the same as the entry model — get its figure in writing from the shop.',
+        'Check that you are buying the official Bangladesh unit. The model number for the C85 Pro is RMX5555, and the one-year warranty is claimed at a realme service centre rather than through the shop, so ask for the warranty card and an invoice that names the exact configuration and colour. Both colours, Parrot Purple and Peacock Green, are sold in the priced memory sizes.',
         'Confirm the things this phone does not have before you pay: no 5G, no NFC, no 3.5mm headphone jack and no second rear camera. Try the side-mounted fingerprint sensor on the unit itself, since realme’s specification page does not list a fingerprint type, and check the SIM tray if you were planning to add a memory card — realme publishes no card slot for this model while GSMArena describes a hybrid tray. As with any handset, dial *#06# and match the IMEI against the box and the invoice.',
       ],
     },
     sourcesChecked:
-      'Specs checked against realme Bangladesh’s Realme C85 Pro specification page and marketing page, GSMArena’s Realme C85 Pro page, gsmarena.com.bd’s Bangladesh listing and the Bangladesh launch coverage, all opened on 30 October 2026, with two Bangladeshi retailers’ specification tables used as a third check on the display, battery and dimensions. Prices re-checked on 6 December 2026 against realme Bangladesh’s current product listing and two independent Bangladesh price listings, which also record the November 2025 launch prices this page used to quote. No reviewer unit was tested for this page.',
+      'Specs checked against realme Bangladesh’s Realme C85 Pro specification page and marketing page, GSMArena’s Realme C85 Pro page, gsmarena.com.bd’s Bangladesh listing and the Bangladesh launch coverage, all opened on 30 October 2026, with two Bangladeshi retailers’ specification tables used as a third check on the display, battery and dimensions. Prices re-checked on 7 December 2026 against realme Bangladesh’s current Bangladesh listing and the official-channel retailers’ pages: realme prices 6GB/128GB and 8GB/128GB only, and because no official source prices the 8GB/256GB size, this page shows no figure for it. The November 2025 launch prices come from the launch coverage of 3–6 November 2025 and are kept as dated history. No reviewer unit was tested for this page.',
     faqs: [
       {
         question: 'What is the Realme C85 Pro price in Bangladesh?',
         answer:
-          '৳29,999 for 6GB/128GB, ৳32,999 for 8GB/128GB and ৳29,999 for 8GB/256GB — realme Bangladesh’s current listed prices, checked on 6 December 2026, up from the ৳20,999/৳22,999/৳24,999 launch figures of November 2025. Each configuration comes with a one-year official warranty.',
+          '৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB — realme Bangladesh’s current listed prices, both marked “+ VAT Applicable” and checked on 7 December 2026, up from the ৳20,999/৳22,999 launch figures of November 2025. realme lists an 8GB/256GB size but publishes no Bangladesh price for it, so this page quotes none. Each priced configuration comes with a one-year official warranty.',
       },
       {
-        question: 'What do the three memory variants cost, and what changes between them?',
+        question: 'What do the three memory sizes cost, and what changes between them?',
         answer:
-          'The 6GB/128GB unit is ৳29,999, the 8GB/128GB is ৳32,999 and the 8GB/256GB is ৳29,999. Only memory and storage change: the Snapdragon 685 chip, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera, the 8MP front camera and the 7000mAh battery are the same in all three.',
+          'The 6GB/128GB unit is ৳29,999 and the 8GB/128GB is ৳32,999; the 8GB/256GB size is listed by realme without a published Bangladesh price. Only memory and storage change: the Snapdragon 685 chip, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera, the 8MP front camera and the 7000mAh battery are the same in all configurations.',
       },
       {
         question: 'Is the Realme C85 Pro a 5G phone?',
@@ -4723,12 +4727,12 @@ const guides: Record<string, QuickLookGuide> = {
       {
         question: 'What colours does the Realme C85 Pro come in?',
         answer:
-          'Parrot Purple and Peacock Green. Both colours are listed across the three memory configurations, and the gallery on this page shows three photos of each.',
+          'Parrot Purple and Peacock Green. Both colours are listed across all three memory sizes, and the gallery on this page shows three photos of each.',
       },
       {
         question: 'রিয়েলমি সি৮৫ প্রো-এর দাম কত?',
         answer:
-          'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳29,999 (৬জিবি/১২৮জিবি), ৳32,999 (৮জিবি/১২৮জিবি) এবং ৳29,999 (৮জিবি/২৫৬জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন, ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
+          'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳29,999 (৬জিবি/১২৮জিবি) এবং ৳32,999 (৮জিবি/১২৮জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ৮জিবি/২৫৬জিবি সংস্করণটি রিয়েলমির তালিকায় আছে, কিন্তু রিয়েলমি বাংলাদেশ এর কোনো দাম প্রকাশ করেনি। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন, ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
       },
     ],
     links: [

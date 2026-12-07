@@ -210,6 +210,12 @@ function VariantButton({
  */
 const SHOW_AVAILABILITY_BADGES = false;
 
+/** The ONE line a page shows when a selected configuration exists but has no
+ *  verified Bangladesh price (car trims today, the realme C85 Pro's
+ *  8GB/256GB from 7 December 2026). Same sentence on every surface. */
+const NO_VARIANT_PRICE_LINE =
+  '(Price not published for this variant — no verified Bangladesh figure)';
+
 /**
  * Full Quick Look detail layout for any product: sticky gallery column on the
  * left (native CSS sticky), info column on the right, sectioned spec cards below.
@@ -330,9 +336,13 @@ const QuickLookDetail: React.FC<{
   const channelLine =
     car && carVariant
       ? carVariant.price === null
-        ? '(Price not published for this variant — no verified Bangladesh figure)'
+        ? NO_VARIANT_PRICE_LINE
         : product.priceEstimateLine ?? null
-      : priceChannelLine(product, {
+      : resolvedPrice.price === null
+        ? /* A listed configuration nobody prices officially: no channel can
+             be claimed for a figure that does not exist. */
+          NO_VARIANT_PRICE_LINE
+        : priceChannelLine(product, {
           variantLabel: selectedOptionLabel,
           version: version ?? null,
           // Only a versioned product passes this, so an approximate import
@@ -913,8 +923,13 @@ const QuickLookDetail: React.FC<{
               variant={selectedVariant}
               /* A version may have its own purchase mode: the Redmi Note 17
                  Pro's official unit buys normally, its China unit is
-                 information only (Notify Me). Absent = product mode. */
-              purchaseMode={version?.purchaseMode}
+                 information only (Notify Me). Absent = product mode. A
+                 configuration with no confirmed price can only be asked
+                 about, never requested at a price — so it drops to Notify
+                 Me, the existing no-price action. */
+              purchaseMode={
+                resolvedPrice.price === null ? 'notify' : version?.purchaseMode
+              }
             />
           </div>
         </div>

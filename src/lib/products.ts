@@ -107,10 +107,15 @@ export interface Product {
    *  dimension (e.g. DJI Standard vs Adventure Combo), that dimension's
    *  label. Selecting a variant on the detail page shows THAT variant's
    *  price everywhere (price box, cart, checkout) via variantPrice().
-   *  Absent = the product's flat price applies to every option. */
+   *  Absent = the product's flat price applies to every option.
+   *  `price: null` = the option EXISTS (it is listed and sold) but no
+   *  official-channel source prices that exact configuration, so the option
+   *  stays selectable and the price box says "Price unavailable" with the
+   *  no-verified-figure line — never a guessed number, and no purchase action
+   *  (same rule the car variants already follow). */
   variants?: {
     label: string;
-    price: number;
+    price: number | null;
     oldPrice?: number;
     priceEstimated?: boolean;
   }[];
@@ -204,10 +209,12 @@ export interface Product {
     colorImages: { color: string; images: string[] }[];
     /** Priced RAM/storage options for THIS version — a label here is the
      *  only way that option can be selected, so an unpriced combination is
-     *  never shown. */
+     *  never shown. `price: null` keeps a listed-but-unpriced configuration
+     *  selectable while the price box says "Price unavailable" and offers no
+     *  purchase action. */
     variants: {
       label: string;
-      price: number;
+      price: number | null;
       oldPrice?: number;
       priceEstimated?: boolean;
     }[];
@@ -3266,13 +3273,13 @@ export const products: Product[] = [
     views: 300,
     dateAdded: '2026-10-30',
     price: 29999,
-    /** OFFICIAL: realme Bangladesh's own C85 Pro listing now shows ৳29,999
-     *  for 6GB/128GB and ৳32,999 for 8GB/128GB (+ VAT applicable), up from
-     *  the ৳20,999/৳22,999 November 2025 launch prices this page used to
-     *  carry. Bangladesh retailers list the same two figures, and the
-     *  8GB/256GB configuration — which realme's own page no longer prices —
-     *  is ৳29,999 on both Bangladesh price listings. Re-checked 6 December
-     *  2026. */
+    /** OFFICIAL: realme Bangladesh's own C85 Pro listing shows ৳29,999 for
+     *  6GB/128GB and ৳32,999 for 8GB/128GB (+ VAT applicable), up from the
+     *  ৳20,999/৳22,999/৳24,999 November 2025 launch prices this page used to
+     *  carry. The 8GB/256GB configuration is NOT priced by realme Bangladesh
+     *  or by any official-channel retailer we could open, so it carries
+     *  `price: null` and the page shows no figure for it. Re-checked 7
+     *  December 2026. */
     priceStatus: 'official',
     oldPrice: null,
     priceEstimated: false,
@@ -3287,8 +3294,8 @@ export const products: Product[] = [
      *  matches realme's 12-month handset term. */
     priceWarranty: 'one-year official warranty at a realme service centre',
     priceNote:
-      'Official realme Bangladesh prices, re-checked on 6 December 2026: ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB (+ VAT applicable) on realme’s own Bangladesh listing, and ৳29,999 for 8GB/256GB on both Bangladesh price listings. These replace the ৳20,999/৳22,999/৳24,999 November 2025 launch prices. Retail prices may vary slightly by seller.',
-    priceCheckedAt: '2026-12-06',
+      'Official realme Bangladesh prices, checked on 7 December 2026: ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB (+ VAT applicable) on realme’s own Bangladesh listing. realme Bangladesh publishes no price for 8GB/256GB and no official-channel retailer prices it either, so no figure is shown for that configuration. The launch prices of ৳20,999/৳22,999/৳24,999 (November 2025) are history and no longer the current prices. Retail prices may vary slightly by seller.',
+    priceCheckedAt: '2026-12-07',
     /**
      * Verified on realme Bangladesh's own Realme C85 Pro specification page
      * and cross-checked against GSMArena, gsmarena.com.bd and the Bangladesh
@@ -3397,10 +3404,15 @@ export const products: Product[] = [
             ],
           },
         ],
+        /** Two configurations priced by realme Bangladesh itself; the
+         *  8GB/256GB one is listed there as a storage size but carries no
+         *  Bangladesh price, and the only ৳29,999 figures for it come from
+         *  third-party price aggregators (which copy the 6GB/128GB number).
+         *  So it stays selectable with `price: null` — "Price unavailable". */
         variants: [
           { label: '6GB/128GB', price: 29999 },
           { label: '8GB/128GB', price: 32999 },
-          { label: '8GB/256GB', price: 29999 },
+          { label: '8GB/256GB', price: null },
         ],
       },
     ],
