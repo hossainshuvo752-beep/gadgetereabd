@@ -5378,7 +5378,7 @@ const guides: Record<string, QuickLookGuide> = {
       'The Audi Q7 on this page is the second-generation 4M in pre-facelift form (2015–2019). Used asking prices in Bangladesh in November 2026 ran from about ৳85 lakh to ৳99 lakh, with clean 2017–2018 40 TFSI cars typically at ৳92–95 lakh. This page covers the generation\'s 2.0 TFSI, 3.0 TFSI and 3.0 TDI engines, the five- and seven-seat layouts, and what to check before buying a used one.',
     overview: [
       'The 4M is the second generation of the Q7, built on the Volkswagen Group\'s MLB evo platform. It is 5,052 mm long on a 2,994 mm wheelbase, with five seats as standard and an optional third row that turns it into a seven-seater. The five-seat boot is 890 litres behind the second row, or 2,075 litres with that row folded. Those numbers are what make it a practical family SUV rather than a style statement: it is a large car, but the space is real.',
-      'The photos supplied for this page show the pre-facelift car: horizontal grille bars, the double-arrow LED daytime running light signature, and a cabin with a free-standing 8.3-inch screen and a rotary MMI controller. The 2020 facelift moved to vertical grille slats and two touchscreens, so it is a different car and is not covered here. If you are shopping, check which one you are looking at before comparing prices.',
+      'The AI-generated illustrations on this page show the pre-facelift car (they are not photographs of a specific vehicle): horizontal grille bars, the double-arrow LED daytime running light signature, and a cabin with a free-standing 8.3-inch screen and a rotary MMI controller. The 2020 facelift moved to vertical grille slats and two touchscreens, so it is a different car and is not covered here. If you are shopping, check which one you are looking at before comparing prices.',
       'In Bangladesh the 4M Q7 is a used-car purchase. Every pre-facelift Q7 in the Bangladesh listings we checked was a 40 TFSI 2.0-litre petrol car; no 3.0 TFSI or 3.0 TDI example of this generation appeared in them. Audi\'s authorised distributor lists the Q7, but it is a later generation and publishes no current price. No car was tested for this page, and every specification below describes the generation, not the condition of one particular vehicle.',
     ],
     priceSection: {
@@ -5522,7 +5522,7 @@ const guides: Record<string, QuickLookGuide> = {
       {
         question: 'Which Audi Q7 generation is this page about?',
         answer:
-          'The second-generation 4M in pre-facelift form, sold globally from 2015 to 2019. The photos show the pre-facelift cabin with the free-standing 8.3-inch screen and rotary MMI controller; the 2020 facelift is a different car with vertical grille slats and two touchscreens.',
+          'The second-generation 4M in pre-facelift form, sold globally from 2015 to 2019. The images show the pre-facelift cabin with the free-standing 8.3-inch screen and rotary MMI controller; the 2020 facelift is a different car with vertical grille slats and two touchscreens.',
       },
       {
         question: 'Is the Audi Q7 available new in Bangladesh?',

@@ -240,7 +240,8 @@ export const posts: Post[] = [
       <h3>Titanium build and Touch ID</h3>
       <p>The frame and hinge cover are Grade 5 titanium, and Apple claims a precision hinge rated for years of daily open-close cycles. Face ID is out — Touch ID moves to the power button, the same space-saving trade-off every book-style foldable has made.</p>
       <figure class="my-6">
-        <img src="/images/posts/iphone-duo-foldable-price-specs-release/iphone-duo-2.webp" alt="iPhone Duo closed form factor" class="rounded-lg w-full" loading="lazy" />
+        <img src="/images/posts/iphone-duo-foldable-price-specs-release/iphone-duo-2.webp" alt="AI-generated illustration, not a photograph: the iPhone Duo closed, showing its outer display and passport-like footprint" class="rounded-lg w-full" loading="lazy" />
+        <figcaption>AI-generated illustration, not a photograph: it visualises Apple’s announced design, not a retail unit.</figcaption>
       </figure>
 
       <h2>Specs That Matter</h2>
@@ -252,7 +253,8 @@ export const posts: Post[] = [
         <li><strong>Durability:</strong> IP68 dust/water resistance; finishes in Star White and Night Sky.</li>
       </ul>
       <figure class="my-6">
-        <img src="/images/posts/iphone-duo-foldable-price-specs-release/iphone-duo-3.webp" alt="iPhone Duo inner display open" class="rounded-lg w-full" loading="lazy" />
+        <img src="/images/posts/iphone-duo-foldable-price-specs-release/iphone-duo-3.webp" alt="AI-generated illustration, not a photograph: the iPhone Duo opened to its 7.6-inch inner display" class="rounded-lg w-full" loading="lazy" />
+        <figcaption>AI-generated illustration, not a photograph: it visualises Apple’s announced design, not a retail unit.</figcaption>
       </figure>
 
       <h2>Software Built for the Big Screen</h2>
@@ -261,13 +263,15 @@ export const posts: Post[] = [
       <h2>Price and Release Date</h2>
       <p>The iPhone Duo starts at <strong>$1,999 for 256GB</strong> — the most expensive iPhone ever sold. Pre-orders opened October 16, with stores getting stock October 23, 2026 across 70+ countries; a second wave follows October 30. Apple confirmed the iPhone 18 Pro and Pro Max alongside it at $1,199 and $1,299, so the Duo now defines the top of the lineup.</p>
       <figure class="my-6">
-        <img src="/images/posts/iphone-duo-foldable-price-specs-release/iphone-duo-4.webp" alt="iPhone Duo camera system" class="rounded-lg w-full" loading="lazy" />
+        <img src="/images/posts/iphone-duo-foldable-price-specs-release/iphone-duo-4.webp" alt="AI-generated illustration, not a photograph: the iPhone Duo rear camera system" class="rounded-lg w-full" loading="lazy" />
+        <figcaption>AI-generated illustration, not a photograph: it visualises Apple’s announced design, not a retail unit.</figcaption>
       </figure>
 
       <h2>What It Means for Bangladesh</h2>
       <p>At $1,999 US MSRP, expect official-channel pricing well above ৳2.5 lakh after import duties and VAT when it reaches local premium resellers, with grey-market units landing earlier but without warranty. First-gen Apple hardware is historically brilliant and occasionally flawed — if you'd rather not pay flagship-foldable money to be an early adopter, waiting for the first round of long-term reviews is the pragmatic move.</p>
       <figure class="my-6">
-        <img src="/images/posts/iphone-duo-foldable-price-specs-release/iphone-duo-5.webp" alt="iPhone Duo in hand" class="rounded-lg w-full" loading="lazy" />
+        <img src="/images/posts/iphone-duo-foldable-price-specs-release/iphone-duo-5.webp" alt="AI-generated illustration, not a photograph: the iPhone Duo held in one hand, showing its cover screen" class="rounded-lg w-full" loading="lazy" />
+        <figcaption>AI-generated illustration, not a photograph: it visualises Apple’s announced design, not a retail unit.</figcaption>
       </figure>
     `,
     faqs: [

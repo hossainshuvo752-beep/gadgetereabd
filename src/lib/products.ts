@@ -4194,7 +4194,8 @@ export const products: Product[] = [
     topCategory: 'Cars',
     subCategory: 'SUV',
     imageAlt: 'Audi Q7 SUV',
-    altOverride: 'White Audi Q7 SUV, front three-quarter view',
+    altOverride:
+      'AI-generated illustration, not a photograph: white Audi Q7 SUV, front three-quarter view',
     /** Seven supplied photos, in filename order; the first is the main image. */
     heroImage: '/images/products/audi-q7/1.webp',
     gallery: [
@@ -4206,37 +4207,43 @@ export const products: Product[] = [
       '/images/products/audi-q7/6.webp',
       '/images/products/audi-q7/7.webp',
     ],
-    /** One unique, visible-only description per supplied file. */
+    /** One unique, visible-only description per supplied file. Every alt says
+     *  "AI-generated illustration, not a photograph" — the same three-way
+     *  disclosure the HONOR Robot Phone page uses (alt text, the visible
+     *  galleryNote below, and copy that never claims a hands-on photo). */
     galleryAlts: [
       {
         src: '/images/products/audi-q7/1.webp',
-        alt: 'White Audi Q7 SUV, front three-quarter view on a tree-lined road',
+        alt: 'AI-generated illustration, not a photograph: white Audi Q7 SUV, front three-quarter view on a tree-lined road',
       },
       {
         src: '/images/products/audi-q7/2.webp',
-        alt: 'White Audi Q7 SUV, front three-quarter view from the other side',
+        alt: 'AI-generated illustration, not a photograph: white Audi Q7 SUV, front three-quarter view from the other side',
       },
       {
         src: '/images/products/audi-q7/3.webp',
-        alt: 'White Audi Q7 SUV, rear three-quarter view with Q7 badge',
+        alt: 'AI-generated illustration, not a photograph: white Audi Q7 SUV, rear three-quarter view with Q7 badge',
       },
       {
         src: '/images/products/audi-q7/4.webp',
-        alt: 'White Audi Q7 SUV, rear three-quarter view from the left side',
+        alt: 'AI-generated illustration, not a photograph: white Audi Q7 SUV, rear three-quarter view from the left side',
       },
       {
         src: '/images/products/audi-q7/5.webp',
-        alt: 'Audi Q7 black leather dashboard and front seats, interior view',
+        alt: 'AI-generated illustration, not a photograph: Audi Q7 black leather dashboard and front seats, interior view',
       },
       {
         src: '/images/products/audi-q7/6.webp',
-        alt: 'Audi Q7 front cabin, steering wheel and centre console, interior view',
+        alt: 'AI-generated illustration, not a photograph: Audi Q7 front cabin, steering wheel and centre console, interior view',
       },
       {
         src: '/images/products/audi-q7/7.webp',
-        alt: 'Audi Q7 black leather rear bench and door panel, interior view',
+        alt: 'AI-generated illustration, not a photograph: Audi Q7 black leather rear bench and door panel, interior view',
       },
     ],
+    /** Visible line under the gallery — the HONOR Robot Phone pattern. */
+    galleryNote:
+      'Images are AI-generated illustrations of the pre-facelift Audi Q7, not photographs of a specific car. Trim, colour and condition of the car you buy will differ.',
     views: 300,
     dateAdded: '2026-11-27',
     price: 9200000,
