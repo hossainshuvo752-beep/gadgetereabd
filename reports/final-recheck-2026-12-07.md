@@ -201,4 +201,5 @@ Two figures worth your attention, neither of which I changed: the iPhone 17 Pro 
 - `/contact` measures 34 words because the form is client-rendered; the server frame now carries the H1, the intro, "The contact form needs JavaScript." and the email address.
 - One "in stock" string survives in the HTML of `/quick-look/redmi-note-15-pro-plus-5g`. It comes from that product's `priceNote` field, carried in the page's data payload — not from rendered text. Rendered copy no longer makes a stock claim.
 - The rare remaining bare `N/A` on the affected product pages sits in the desktop highlight tiles (icon stat boxes), not in a `KeyValue` row; they were left alone because hiding a tile changes the five-column layout.
+- One follow-up commit, `6ec37b5`, moves a misplaced docblock in `src/lib/sitemapData.ts` so it documents `buildSitemapEntries` again; no behaviour change, build green.
 - This pass measured the site over HTTP only: no browser rendering, no Core Web Vitals, no account data.
