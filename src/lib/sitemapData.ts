@@ -35,7 +35,10 @@ export const STATIC_ROUTES: { path: string; lastChanged: string }[] = [
   { path: '/blog', lastChanged: '2026-09-27' }, // Blog listing
   { path: '/quick-look', lastChanged: '2026-11-27' }, // Quick Look listing — Cars category added
   { path: '/shop', lastChanged: '2026-10-10' }, // Shop listing
-  { path: '/new-arrivals', lastChanged: '2024-10-05' }, // derived grid; changes only with new products
+  // /new-arrivals is a DERIVED grid of the newest catalog entries, so its
+  // lastmod follows the latest product date automatically (see
+  // NEW_ARRIVALS_PATH below) — the date here is never used.
+  { path: '/new-arrivals', lastChanged: '2026-12-07' },
   { path: '/deals', lastChanged: '2026-09-20' }, // derived grid; changes only with new deals
   { path: '/about', lastChanged: '2026-09-28' },
   { path: '/contact', lastChanged: '2026-09-28' },
@@ -78,11 +81,32 @@ export const EXCLUDED_ROUTES: string[] = [
  * check can validate the URL set against the routes that actually exist
  * in src/app without duplicating this logic.
  */
+/** /new-arrivals' real last change IS the newest product's catalog date: the
+ *  page renders the newest entries first and changes whenever one is added. */
+const NEW_ARRIVALS_PATH = '/new-arrivals';
+
+/** Latest `dateAdded` in the catalog (ISO calendar date), or null when absent. */
+function latestProductDate(): Date | null {
+  let best: Date | null = null;
+  for (const product of products) {
+    const parsed = new Date(product.dateAdded);
+    if (Number.isNaN(parsed.getTime())) continue;
+    if (!best || parsed > best) best = parsed;
+  }
+  return best;
+}
+
 export function buildSitemapEntries(): MetadataRoute.Sitemap {
+  const newestProduct = latestProductDate();
   const staticRoutes: MetadataRoute.Sitemap = STATIC_ROUTES.map(({ path, lastChanged }) => {
     // Real last-change date — parsed from the explicit STATIC_ROUTES entry;
     // today's date is ONLY a last-resort fallback for an unparseable value.
-    const parsed = new Date(lastChanged);
+    // The New Arrivals grid instead follows the newest product, so the date is
+    // never a stale hand-typed one.
+    const parsed =
+      path === NEW_ARRIVALS_PATH && newestProduct
+        ? new Date(`${isoCalendarDate(newestProduct)}T00:00:00.000Z`)
+        : new Date(lastChanged);
     return {
       url: `${SITE_URL}${path}`,
       lastModified: Number.isNaN(parsed.getTime()) ? new Date() : parsed,

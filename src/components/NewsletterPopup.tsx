@@ -9,21 +9,58 @@ import LegalLinks from './LegalLinks';
 // Display gate ONLY — set after a confirmed Supabase success/already-subscribed
 // result so this browser stops auto-showing the popup. The actual subscription
 // record lives in the newsletter_subscribers table; this flag never creates or
-// fakes one. Closing the popup (X / outside click) stores nothing.
+// fakes one.
 const SUBSCRIBED_KEY = 'jupiterbd_newsletter_subscribed';
-const SHOW_DELAY_MS = 15000;
+// Closing the popup (X / outside click) is remembered for 30 days: a visitor
+// who said no is not asked again on every page. The value is the dismissal
+// timestamp; anything unreadable in storage counts as "not dismissed".
+const DISMISSED_KEY = 'jupiterbd_newsletter_dismissed_at';
+const DISMISS_DAYS = 30;
+// 45 seconds: long enough that a reader reaches the content first.
+const SHOW_DELAY_MS = 45000;
+
+/** localStorage can throw (Safari private mode, blocked storage, quota) — every
+ *  access is wrapped so the popup degrades to "no memory" instead of crashing. */
+function readDismissedAt(): number | null {
+  try {
+    const raw = localStorage.getItem(DISMISSED_KEY);
+    const at = raw ? Number(raw) : NaN;
+    return Number.isFinite(at) ? at : null;
+  } catch {
+    return null;
+  }
+}
+
+function hasRecentDismissal(): boolean {
+  const at = readDismissedAt();
+  if (at === null) return false;
+  return Date.now() - at < DISMISS_DAYS * 24 * 60 * 60 * 1000;
+}
+
+function rememberDismissal(): void {
+  try {
+    localStorage.setItem(DISMISSED_KEY, String(Date.now()));
+  } catch {
+    /* storage unavailable — the popup simply shows again next visit */
+  }
+}
 
 const NewsletterPopup: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [email, setEmail] = useState('');
   const { submit, status, error } = useNewsletterSignup('popup');
 
-  // Show the popup 15s after landing on a mounted page, unless this browser
-  // has already completed a real subscription through Supabase. No
-  // "shown/dismissed" tracking of any kind.
+  // Show the popup 45s after landing on a mounted page, unless this browser
+  // has already completed a real subscription through Supabase or closed the
+  // popup within the last 30 days. Funnel tracking is unchanged.
   useEffect(() => {
     if (typeof window === 'undefined') return;
-    if (localStorage.getItem(SUBSCRIBED_KEY)) return;
+    try {
+      if (localStorage.getItem(SUBSCRIBED_KEY)) return;
+    } catch {
+      /* storage unavailable — treat as not subscribed */
+    }
+    if (hasRecentDismissal()) return;
 
     const timer = setTimeout(() => {
       setIsOpen(true);
@@ -35,10 +72,12 @@ const NewsletterPopup: React.FC = () => {
     return () => clearTimeout(timer);
   }, []);
 
-  // X button / overlay click: close this instance only. Nothing persisted —
-  // the popup will reappear on the next page/visit after 15 seconds.
+  // X button / overlay click: close, and remember it for 30 days so the same
+  // visitor is not asked again on the next page. The body is never locked —
+  // the overlay scrolls with the page on mobile.
   const dismiss = () => {
     setIsOpen(false);
+    rememberDismissal();
   };
 
   // Subscribe: the hook validates inline (no native tooltip), inserts into
@@ -49,8 +88,10 @@ const NewsletterPopup: React.FC = () => {
     const result = await submit(email);
     if (result.outcome === 'error') return; // inline error is rendered from the hook
 
-    if (typeof window !== 'undefined') {
+    try {
       localStorage.setItem(SUBSCRIBED_KEY, 'true');
+    } catch {
+      /* storage unavailable — the success message still shows */
     }
     setTimeout(() => setIsOpen(false), 1600);
   };

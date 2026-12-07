@@ -271,7 +271,22 @@ export default function ContactPage() {
               Have a question, feedback, or a product you want us to review next? Tell us below —
               we read every message.
             </p>
-            <p className="text-text-body">Loading contact form…</p>
+            {/* Server-rendered fallback — this is what a visitor (or a
+                crawler) sees before hydration and what anyone with
+                JavaScript disabled keeps. It names a real way to reach us
+                instead of claiming a form is "loading" forever. */}
+            <div className="bg-text-on-dark border border-text-heading/10 rounded-lg p-5 max-w-xl">
+              <p className="text-text-body mb-2">The contact form needs JavaScript.</p>
+              <p className="text-text-body">
+                You can email us instead:{' '}
+                <a
+                  href="mailto:hossainshuvo752@gmail.com"
+                  className="text-accent hover:text-accent-hover font-medium"
+                >
+                  hossainshuvo752@gmail.com
+                </a>
+              </p>
+            </div>
           </div>
         </section>
       }
