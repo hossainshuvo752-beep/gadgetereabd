@@ -76,11 +76,6 @@ export const EXCLUDED_ROUTES: string[] = [
   '/search', // query-result page (noindex in its layout)
 ];
 
-/**
- * Build the full sitemap entry list. Exported so the build-time route
- * check can validate the URL set against the routes that actually exist
- * in src/app without duplicating this logic.
- */
 /** /new-arrivals' real last change IS the newest product's catalog date: the
  *  page renders the newest entries first and changes whenever one is added. */
 const NEW_ARRIVALS_PATH = '/new-arrivals';
@@ -96,6 +91,11 @@ function latestProductDate(): Date | null {
   return best;
 }
 
+/**
+ * Build the full sitemap entry list. Exported so the build-time route
+ * check can validate the URL set against the routes that actually exist
+ * in src/app without duplicating this logic.
+ */
 export function buildSitemapEntries(): MetadataRoute.Sitemap {
   const newestProduct = latestProductDate();
   const staticRoutes: MetadataRoute.Sitemap = STATIC_ROUTES.map(({ path, lastChanged }) => {
