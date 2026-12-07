@@ -138,6 +138,13 @@ function KeyValue({ label, value }: { label: string; value: string }) {
   // the data and the ROW IS OMITTED here — that is how a spec we cannot
   // verify stays off the page instead of printing "TBD" or "N/A".
   if (!value || !value.trim()) return null;
+  // The same rule applies to a value that is ONLY the "N/A" marker — the
+  // devices with no display, RAM or storage (earbuds, power bank, robot
+  // vacuum, watch) carry "N/A" in those fields, and a row reading "RAM: N/A"
+  // is noise. A value that carries real words as well ("N/A (mains powered)")
+  // still renders. Commas and spaces are stripped first, so a composed row
+  // of nothing but markers ("N/A, N/A") is omitted too.
+  if (/^n\/a$/i.test(value.replace(/[\s,]+/g, ''))) return null;
   // Two-column CSS GRID row (not flex): the label owns a fixed-width left
   // column (min 90px, max 35%), the value owns the rest — a long value can
   // only ever wrap WITHIN its own column, never below/into the label space
