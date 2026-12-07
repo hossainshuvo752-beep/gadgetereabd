@@ -57,6 +57,12 @@ export type Post = {
    *  their existing numeric /posts/<id> URLs (AEO Standards 10: published
    *  URLs are never changed retroactively). New posts should always set one. */
   slug?: string;
+  /** Keep this post live and linkable but OUT of the index until its copy is
+   *  rewritten to match verified data: the page renders `robots: noindex,
+   *  follow` and sitemapData omits it. Nothing else changes — the post keeps
+   *  its URL, its links to the Quick Look page and its place in the blog
+   *  listing. Absent = indexable, exactly as before. */
+  noindex?: boolean;
   /** Hero photo (optimized WebP in public/images/posts/<slug>/). Rendered
    *  by the detail hero, ArticleCard, and used as og:image; posts without
    *  one keep the placeholder box. */
@@ -455,6 +461,12 @@ export const posts: Post[] = [
     id: 12,
     title: 'Realme C85 Pro Review: Is It Worth ৳20,999 in Bangladesh?',
     slug: 'realme-c85-pro-review-worth-it-bangladesh',
+    /** NOINDEX until rewritten (owner decision, 7 December 2026): the title,
+     *  description and body still quote the ৳20,999 November 2025 launch
+     *  price, while the phone now lists at ৳29,999 for 6GB/128GB and ৳32,999
+     *  for 8GB/128GB. The post stays live with a followed noindex tag and is
+     *  left out of sitemap.xml; nothing else about it changes. */
+    noindex: true,
     // Owner-specified exact meta title, including the brand suffix — the
     // only post allowed to end in " | Jupiter BD" (see the documented
     // TITLE_SUFFIX_EXCEPTIONS entry in scripts/check-seo-metadata.js).

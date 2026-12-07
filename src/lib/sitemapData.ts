@@ -91,7 +91,9 @@ export function buildSitemapEntries(): MetadataRoute.Sitemap {
     };
   });
 
-  const postRoutes: MetadataRoute.Sitemap = posts.map((post) => {
+  // A post carrying `noindex: true` is deliberately out of the index, so it
+  // must not be advertised here either (the page itself stays live).
+  const postRoutes: MetadataRoute.Sitemap = posts.filter((post) => !post.noindex).map((post) => {
     // post.updated (when the post has been materially revised) is the real
     // last change; otherwise the published date. Both are display strings
     // like "Sep 27, 2026" — parse, and fall back to today if parsing fails.

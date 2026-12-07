@@ -124,6 +124,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       [post.category, ...post.title.split(/[^\w৳]+/).filter((w) => w.length > 3)]
         .slice(0, 8)
         .join(', '),
+    /* A post held back from the index (stale copy awaiting a rewrite): it
+       stays live and keeps its links crawler-followable, but never enters
+       the index. Absent = the existing indexable metadata, byte for byte. */
+    ...(post.noindex ? { robots: { index: false, follow: true } } : {}),
     alternates: { canonical: url },
     openGraph: {
       type: 'article',
