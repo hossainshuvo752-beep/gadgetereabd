@@ -392,16 +392,22 @@ const QuickLookDetail: React.FC<{
 
   // Storage variants (see storageOptions above)
 
-  // Deterministic pseudo "Spec Score": share of filled key spec fields, not invented data.
-  // Computed from the SELECTED version's spec sheet — the same formula every
-  // other product uses, so the badge is per-version and deterministic (the
-  // Global sheet is the base, China's overrides are merged in).
+  // "Spec data completeness": how many of SIX key spec fields this page
+  // actually fills — display type, processor, rear camera, battery capacity,
+  // network and AI features. Not a score of the product: a percentage of a
+  // fixed six-item checklist, computed from the SELECTED version's sheet so it
+  // is per-version and deterministic (the Global sheet is the base, China's
+  // overrides are merged in). A field holding the "None"/"N/A" marker or
+  // nothing at all counts as unfilled; real data counts as filled. Because it
+  // is six of the sheet's ~35 fields, most complete pages read 100% — that is
+  // what the label says, and nothing more.
+  const present = (v: string) => !!v && v.trim() !== '' && v !== 'None' && v !== 'N/A';
   const filled = [
-    spec.display.type !== 'None',
-    spec.performance.processor !== 'N/A',
-    spec.cameraSystem.rear !== 'None',
-    spec.batteryCharging.capacity !== 'N/A',
-    spec.connectivity.network !== 'N/A',
+    present(spec.display.type),
+    present(spec.performance.processor),
+    present(spec.cameraSystem.rear),
+    present(spec.batteryCharging.capacity),
+    present(spec.connectivity.network),
     spec.aiFeatures.length > 0,
   ].filter(Boolean).length;
   const specScore = Math.round((filled / 6) * 100);
@@ -601,7 +607,7 @@ const QuickLookDetail: React.FC<{
                       spec sheet is not graded by the phone-field formula. */}
                   {!car && (
                     <div className="absolute top-3 left-3 z-10 bg-bg-dark text-text-on-dark rounded-lg px-3 py-2 shadow-md">
-                      <div className="text-[10px] uppercase tracking-wide text-text-on-dark/70">Spec Score</div>
+                      <div className="text-[10px] uppercase tracking-wide leading-tight text-text-on-dark/70">Spec data completeness</div>
                       <div className="text-lg font-bold text-accent leading-none">{specScore}%</div>
                     </div>
                   )}
