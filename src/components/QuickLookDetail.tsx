@@ -457,7 +457,9 @@ const QuickLookDetail: React.FC<{
         {SHOW_AVAILABILITY_BADGES && (
           <div className="flex flex-nowrap items-center gap-1.5 md:gap-2 mb-3 md:mb-6 overflow-x-auto hide-scrollbar">
             <span className="inline-flex items-center gap-1 min-w-0 truncate px-2 py-0.5 text-[11px] md:px-3 md:py-1 md:text-xs rounded-full font-semibold bg-accent/10 text-accent-hover">
-              {isUpcoming(product) ? '◌ Upcoming — Pre-Order Open' : '● In Stock'}
+              {/* "Released" is the data's own status word, not a stock claim:
+                  nothing here holds stock or ships. */}
+              {isUpcoming(product) ? '◌ Upcoming — Announced' : '● Released'}
             </span>
             <span className="inline-flex items-center gap-1 min-w-0 truncate px-2 py-0.5 text-[11px] md:px-3 md:py-1 md:text-xs rounded-full font-semibold bg-bg-dark-secondary/10 text-text-heading border border-text-heading/10">
               Official Warranty

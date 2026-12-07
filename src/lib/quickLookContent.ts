@@ -4149,7 +4149,7 @@ const guides: Record<string, QuickLookGuide> = {
     priceSection: {
       heading: 'Redmi Note 15 Pro+ 5G price in Bangladesh: official and China import',
       paragraphs: [
-        'The official Bangladesh price is ৳46,999 for 8GB/256GB and ৳59,999 for 12GB/512GB. Both figures are on Xiaomi Bangladesh’s own product page, and MobileDokan records the same two official prices on a page last updated on 27 September 2026. Star Tech lists the 12GB/512GB unit in stock at ৳59,999 with a one-year warranty claimable at the nearest Xiaomi Care, and Gadget & Gear lists the 8GB/256GB at ৳46,999 while showing it out of stock. Those pages were opened on 24 October 2026, the date printed beside the price box on this page.',
+        'The official Bangladesh price is ৳46,999 for 8GB/256GB and ৳59,999 for 12GB/512GB. Both figures are on Xiaomi Bangladesh’s own product page, and MobileDokan records the same two official prices on a page last updated on 27 September 2026. Star Tech lists the 12GB/512GB unit at ৳59,999 with a one-year warranty claimable at the nearest Xiaomi Care, and Gadget & Gear lists the 8GB/256GB at ৳46,999. Those pages were opened on 24 October 2026, the date printed beside the price box on this page.',
         'The China version is the cheaper route and a different phone in two important places. MobileDokan.co prices the China 12GB/256GB unit at ৳40,000 on a page updated on 27 August 2026, and Diamu lists a China-specification unit at ৳41,500 with VAT excluded, checked on 24 October 2026. MobileDokan.co also lists a China 12GB/512GB at ৳46,000, but that is a single listing, so this page does not quote it as a price. Import prices move with the seller, and the China unit is not the same hardware: the import listings describe a 7000mAh battery with 90W charging and a 50MP main camera paired with a 50MP telephoto and an 8MP ultra-wide, where the official Bangladesh unit has 6500mAh, 100W and a 200MP main camera with an 8MP ultra-wide.',
         'One configuration is deliberately not offered. Xiaomi lists 8GB/256GB, 12GB/256GB and 12GB/512GB for this model, but no Bangladesh seller we opened publishes a price for 12GB/256GB, so it is left out rather than shown on the strength of a guess. On VAT: MobileDokan marks its official figures as plus VAT, Diamu states that its import price excludes VAT, and Xiaomi does not say either way — so treat every figure here as the listed price and ask the seller for the VAT-inclusive total before you pay.',
       ],
@@ -4171,12 +4171,12 @@ const guides: Record<string, QuickLookGuide> = {
         {
           configuration: 'Official (Bangladesh) · 8GB/256GB',
           price: '৳46,999',
-          note: 'Xiaomi Bangladesh product page, opened 24 October 2026, and MobileDokan’s official figure (page updated 27 September 2026); Gadget & Gear lists the same price and shows it out of stock.',
+          note: 'Xiaomi Bangladesh product page, opened 24 October 2026, and MobileDokan’s official figure (page updated 27 September 2026); Gadget & Gear lists the same price (opened 24 October 2026).',
         },
         {
           configuration: 'Official (Bangladesh) · 12GB/512GB',
           price: '৳59,999',
-          note: 'Xiaomi Bangladesh product page, opened 24 October 2026; Star Tech lists it in stock with a one-year warranty at Xiaomi Care (opened 24 October 2026); MobileDokan’s official figure (page updated 27 September 2026).',
+          note: 'Xiaomi Bangladesh product page, opened 24 October 2026; Star Tech lists ৳59,999 with a one-year warranty at Xiaomi Care (opened 24 October 2026); MobileDokan’s official figure (page updated 27 September 2026).',
         },
         {
           configuration: 'China version (unofficial) · 12GB/256GB',
@@ -4446,7 +4446,7 @@ const guides: Record<string, QuickLookGuide> = {
       {
         question: 'Is the Redmi Note 15 Pro+ 5G available officially in Bangladesh, and with what warranty?',
         answer:
-          'Yes. Xiaomi Bangladesh lists it with Bangladesh prices, and Star Tech sells the 12GB/512GB unit in stock with a one-year warranty claimable at the nearest Xiaomi Care. Xiaomi’s page also carries a two-year quality-assurance footnote with one free battery replacement within 48 months, but the dates on that footnote are left blank as opened, so confirm the warranty term on the invoice.',
+          'Yes. Xiaomi Bangladesh lists it with Bangladesh prices, and Star Tech lists the 12GB/512GB unit with a one-year warranty claimable at the nearest Xiaomi Care. Xiaomi’s page also carries a two-year quality-assurance footnote with one free battery replacement within 48 months, but the dates on that footnote are left blank as opened, so confirm the warranty term on the invoice.',
       },
       {
         question: 'Which RAM and storage should I buy?',

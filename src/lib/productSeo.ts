@@ -78,7 +78,8 @@ interface ProductSeoCopy {
   descriptionFromChinaImport?: boolean;
   /** Exact Shop-route description. Needed only for a product whose shared
    *  Shop template would add a claim its data cannot support — the template
-   *  ends "In stock, fast delivery", which an unofficial-import product with
+   *  used to end "In stock, fast delivery" (now removed everywhere), which an
+   *  unofficial-import product with
    *  no confirmed stock must not say. Absent = the generated Shop copy. */
   shopDescriptionOverride?: string;
   /** Exact Shop-route <title> (brand suffix included) for a product whose
@@ -138,7 +139,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
    *  Xiaomi Bangladesh does not sell it, so every price is UNOFFICIAL. The
    *  title is the plain model + "Price in Bangladesh" (no year), the
    *  description quotes the default variant of each version, and the Shop
-   *  copy drops the shared "In stock, fast delivery" tail. */
+   *  copy names both figures instead of relying on the generated tail. */
   'redmi-note-14-pro-plus-5g': {
     shopSpecs: 'Global and China versions, 6.67-inch 1.5K 120Hz AMOLED',
     quickLookSpecs: 'Global and China versions',
@@ -176,7 +177,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   /** Realme C85 Pro — an official Bangladesh launch sold in three memory
    *  configurations, so the description lists all three from the data (a
    *  single headline figure would misdescribe the launch). The Shop copy
-   *  drops the shared "In stock, fast delivery" tail because no retailer we
+   *  states both figures and nothing about stock because no retailer we
    *  opened confirms current stock for this handset. */
   /** Xiaomi Redmi Note 17 Pro — one model sold as an official Bangladesh
    *  unit and a cheaper China import, so the description quotes each
@@ -220,7 +221,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   /** Vivo V80 — an official Bangladesh launch with two configurations, so the
    *  description lists both figures from the data (the taka amounts and their
    *  RAM/storage labels are never typed here). The Shop copy drops the shared
-   *  "In stock, fast delivery" tail: the page makes no stock claim. The owner
+   *  stock claim entirely: the generated copy makes none. The owner
    *  supplied the exact title, including the brand suffix — see
    *  TITLE_SUFFIX_EXCEPTIONS in scripts/check-seo-metadata.js. */
   'vivo-v80': {
@@ -375,14 +376,16 @@ export function quickLookSeoDescription(product: Product): string {
   // Products whose launch price list is the point of the page: every
   // configured price is printed, read from the data itself.
   if (copy?.descriptionFromVariantPrices) {
-    return `${name} price in Bangladesh: ${variantPriceList(product)}. ${
+    return withTail(
+      `${name} price in Bangladesh: ${variantPriceList(product)}.`,
       copy.descriptionTail ?? availabilityTail(product)
-    }`;
+    );
   }
   if (copy?.descriptionFromVersionPrices) {
-    return `${name} price in Bangladesh: ${versionPricePhrase(product)}. ${
+    return withTail(
+      `${name} price in Bangladesh: ${versionPricePhrase(product)}.`,
       copy.descriptionTail ?? availabilityTail(product)
-    }`;
+    );
   }
   if (copy?.descriptionFromPriceRange && product.priceRange) {
     return `${name} price in Bangladesh: estimated ${taka(product.priceRange.low)}–${taka(product.priceRange.high)} by year and condition. ${
@@ -399,9 +402,10 @@ export function quickLookSeoDescription(product: Product): string {
     const config = [ram, storage].filter(Boolean).join('+');
     const price =
       product.price !== null ? `about ${taka(product.price)}` : 'not announced yet';
-    return `${name} price in Bangladesh: ${price} for the ${config} China version (unofficial). ${
+    return withTail(
+      `${name} price in Bangladesh: ${price} for the ${config} China version (unofficial).`,
       copy.descriptionTail ?? availabilityTail(product)
-    }`;
+    );
   }
   const model = copy?.quickLookModelLabel ? ` (${copy.quickLookModelLabel})` : '';
   const specs = copy?.quickLookSpecs ?? 'full specifications and Bangladesh price';
@@ -409,7 +413,7 @@ export function quickLookSeoDescription(product: Product): string {
     ? `${priceWithStatus(product)}, ${copy.quickLookPriceQualifier}`
     : priceWithStatus(product);
   const tail = copy?.descriptionTail ?? availabilityTail(product);
-  return `${name}${model} price in Bangladesh (BD): ${price}. ${specs}. ${tail}`;
+  return withTail(`${name}${model} price in Bangladesh (BD): ${price}. ${specs}.`, tail);
 }
 
 /**
@@ -504,10 +508,10 @@ export function shopSeoTitle(product: Product): string {
   return `${product.title} — Price in Bangladesh | ${BRAND_NAME}`;
 }
 
-/** Cars (category 'Cars') exist for information only: the shared Shop copy —
- *  "Buy … in Bangladesh … In stock, fast delivery" or "Reserve your spot" —
- *  would claim a sale and stock we do not have. Per-product overrides (Audi
- *  Q7) still take precedence in the callers below. */
+/** Cars (category 'Cars') exist for information only: the shared Shop copy
+ *  ("Buy … in Bangladesh …", "Reserve your spot") would claim a sale we do
+ *  not take. Per-product overrides (Audi Q7) still take precedence in the
+ *  callers below. */
 function isCar(product: Product): boolean {
   return product.category === 'Cars';
 }
@@ -572,13 +576,24 @@ function slugOf(product: Product): string {
     .replace(/(^-|-$)/g, '');
 }
 
-/** Closing availability sentence — one per data state, nothing invented.
- *  An estimated price gets a sentence about the ESTIMATE, not about
- *  availability: "Coming soon." claimed a future sale the data does not
- *  support (the Lexus and Porsche pages are being sold today, by
- *  importers, at prices we only estimate). */
-function availabilityTail(product: Product): string {
-  if (product.status === 'upcoming') return 'Pre-order available.';
+/** Optional closing sentence — the ONLY thing a generated snippet may add
+ *  after the price and the specs, and only when the data supports it.
+ *
+ *  Stock and availability are not claims this site can make: it holds no
+ *  stock and ships nothing, so "In stock now." (the old default) and
+ *  "Pre-order available." asserted a physical availability nobody verified.
+ *  Those sentences are gone — a snippet now ends on the price and the specs.
+ *  The one exception is a sentence about the PRICE itself: an estimated
+ *  figure says so, because that is the caveat a buyer needs. ("Coming soon."
+ *  was already dropped for the same reason: the Lexus and Porsche pages are
+ *  sold today, by importers, at prices we only estimate.) */
+function availabilityTail(product: Product): string | null {
   if (product.priceEstimated) return 'Estimated price, not a quotation.';
-  return 'In stock now.';
+  return null;
+}
+
+/** Join a sentence with an optional closing one — exactly one space, and no
+ *  trailing space or dangling punctuation when the tail is null/absent. */
+function withTail(sentence: string, tail: string | null | undefined): string {
+  return tail ? `${sentence} ${tail}` : sentence;
 }
