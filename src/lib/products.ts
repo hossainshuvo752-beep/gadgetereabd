@@ -4939,6 +4939,128 @@ export const products: Product[] = [
     },
   },
 
+  {
+    id: 48,
+    title: 'Redmi Buds 6 Play',
+    seoName: 'Redmi Buds 6 Play',
+    h1: 'Redmi Buds 6 Play Price in Bangladesh',
+    h1Subtitle: 'Official price, specs, colors and buying notes in BDT',
+    /** Earbuds > Bluetooth Earbuds, the branch the Anker R50i page uses. */
+    category: 'Audio',
+    topCategory: 'Earbuds',
+    subCategory: 'Bluetooth Earbuds',
+    imageAlt: 'Redmi Buds 6 Play true-wireless earbuds and charging case',
+    /** Owner folder “quick look image/headphone/Redmi Buds 6 Play”: three
+     *  numbered files plus one black and one white file. Converted unedited
+     *  with the shared sharp pipeline. */
+    heroImage: '/images/products/redmi-buds-6-play/1.webp',
+    gallery: [
+      '/images/products/redmi-buds-6-play/1.webp',
+      '/images/products/redmi-buds-6-play/2.webp',
+      '/images/products/redmi-buds-6-play/3.webp',
+    ],
+    /** Opens on the numbered gallery, with Black and White as swatches. */
+    defaultGalleryFirst: true,
+    colorImages: [
+      {
+        color: 'Black',
+        images: ['/images/products/redmi-buds-6-play/black/1.webp'],
+      },
+      {
+        color: 'White',
+        images: ['/images/products/redmi-buds-6-play/white/1.webp'],
+      },
+    ],
+    galleryAlts: [
+      {
+        src: '/images/products/redmi-buds-6-play/1.webp',
+        alt: 'Black and white Redmi Buds 6 Play cases with earbuds',
+      },
+      {
+        src: '/images/products/redmi-buds-6-play/2.webp',
+        alt: 'Person wearing a white Redmi Buds 6 Play earbud, eyes closed',
+      },
+      {
+        src: '/images/products/redmi-buds-6-play/3.webp',
+        alt: 'Person outdoors wearing a white Redmi Buds 6 Play earbud',
+      },
+      {
+        src: '/images/products/redmi-buds-6-play/black/1.webp',
+        alt: 'Black Redmi Buds 6 Play earbuds above their closed black case',
+      },
+      {
+        src: '/images/products/redmi-buds-6-play/white/1.webp',
+        alt: 'White Redmi Buds 6 Play earbuds above their closed white case',
+      },
+    ],
+    views: 2100,
+    dateAdded: '2026-12-12',
+    price: 1499,
+    priceStatus: 'official',
+    priceChannel: 'official',
+    priceWarranty: 'one-year warranty',
+    oldPrice: null,
+    priceEstimated: false,
+    status: 'available',
+    priceCheckedAt: '2026-12-12',
+    /** No retailer we opened confirms a unit on the shelf, and this site
+     *  holds none: the offer carries no availability value. */
+    omitSchemaAvailability: true,
+    priceNote:
+      'Checked on 12 December 2026. Xiaomi Bangladesh lists ৳1,499; two large retailers list ৳1,340 (one with a one-year term, one with three months), and a fourth asks ৳1,590. None of the listings marks the figure as +VAT.',
+    specSheet: {
+      basicInfo: {
+        model: 'M2420E1',
+        brand: 'Xiaomi (Redmi)',
+        releaseDate: 'Sep 2024',
+      },
+      display: {
+        type: 'None',
+        size: 'N/A',
+        resolution: 'N/A',
+        refreshRate: 'N/A',
+        protection: 'IPX4 on the earbuds only; the case is not rated',
+      },
+      performance: {
+        processor: 'None published by Xiaomi',
+        ram: 'N/A',
+        storage: 'N/A',
+        os: 'Xiaomi Earbuds app (Android 6.0 and iOS 14 or later)',
+      },
+      cameraSystem: {
+        rear: 'None',
+        front: 'None',
+        features: [],
+      },
+      batteryCharging: {
+        capacity:
+          '57mAh per earbud, 600mAh case; up to 7.5 hours per charge and 36 hours in total',
+        charging:
+          'USB-C; about 60 minutes for the earbuds, and 10 minutes gives up to 3 hours',
+      },
+      buildDesign: {
+        dimensions: 'Bean-shaped in-ear; earbud 20.6 x 14.5 x 22mm, case 53.9 x 53.9 x 27.4mm',
+        weight: '3.6g per earbud, 32.8g case',
+        materials: 'Plastic, IPX4 on the earbuds',
+        colors: ['Black', 'White', 'Blue', 'Pink'],
+      },
+      connectivity: {
+        network: 'N/A (Bluetooth only)',
+        bluetooth: '5.4 — SBC only; AAC is not supported on this model',
+        ports: ['USB-C (charging only)'],
+      },
+      sensors: ['Touch sensor on each earbud'],
+      aiFeatures: ['AI call noise reduction with one microphone per earbud'],
+      notableLimitations: [
+        'No active noise cancelling and no transparency mode',
+        'SBC is the only codec — no AAC, aptX or LDAC',
+        'The charging case has no IP rating',
+        'No USB-C cable in the box',
+        'Five equaliser presets in the app, with no custom equaliser',
+      ],
+    },
+  },
+
   // Every other car page lives in its own module so this catalog stays
   // readable; the objects are ordinary Product entries and behave exactly
   // like the Audi Q7 above everywhere (shop, cards, sitemap, schema).

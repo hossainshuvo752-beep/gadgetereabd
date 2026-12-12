@@ -296,6 +296,12 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     descriptionTail:
       'Two-year warranty, 32 ohm, no in-line volume control.',
   },
+  'redmi-buds-6-play': {
+    shopSpecs: '10mm driver, 36-hour battery, IPX4',
+    quickLookSpecs: '10mm driver, 7.5 hours a charge, 36 hours total',
+    titleOverride: 'Redmi Buds 6 Play Price in Bangladesh | Jupiter BD',
+    descriptionTail: 'SBC only, IPX4 earbuds, no ANC, no cable.',
+  },
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
     quickLookSpecs: 'RDNA 2 GPU at 10.28 TFLOPs, 1TB SSD',

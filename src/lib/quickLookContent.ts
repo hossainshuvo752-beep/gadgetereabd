@@ -3682,6 +3682,174 @@ const guides: Record<string, QuickLookGuide> = {
     ],
   },
 
+  'redmi-buds-6-play': {
+    productName: 'Redmi Buds 6 Play',
+    heading: 'Redmi Buds 6 Play Price in Bangladesh: Full Guide',
+    lead:
+      'The Redmi Buds 6 Play is Xiaomi’s cheapest true-wireless earbud: a bean-shaped pair with a single 10mm driver, Bluetooth 5.4, IPX4 on the earbuds and up to 36 hours of playback with the case. It has no noise cancelling and supports SBC only. Xiaomi Bangladesh lists it at ৳1,499.',
+    overview: [
+      'The Buds 6 Play is the model at the bottom of the Redmi Buds 6 family and it is built to a price. That price buys a genuinely small earbud — 3.6g each, 32.8g for the case — with a 10mm driver tuned by Xiaomi’s acoustic lab, up to 7.5 hours per charge and a 600mAh case that Xiaomi rates for 36 hours in total. For a listener who wants music on a commute and does not want to think about charging, that arithmetic is the entire pitch.',
+      'It is also the model where Xiaomi’s cuts are most visible. There is no active noise cancelling and no transparency mode, so isolation is whatever the silicone tip gives you. The only codec is SBC: Xiaomi’s own support answer says twice that the Buds 6 Play does not support AAC, which is unusual at any price and is the single most important fact on this page. Calls run through one microphone per earbud with what Xiaomi calls AI noise reduction. And the charging case carries no IP rating, so the IPX4 protection covers the buds and stops there.',
+      'That combination makes it a specific tool rather than a general recommendation. It suits a second pair for a bag, a pair for a child, or a pair for someone who loses earbuds often. It does not suit anyone who wants silence on a bus, anyone who listens from an iPhone and expects the AAC path, or anyone who wants a case that survives a water bottle leaking in the same pocket. We have not used a review unit: every figure here comes from Xiaomi’s published specification or from a dated Bangladesh listing.',
+    ],
+    priceSection: {
+      heading: 'Redmi Buds 6 Play price in Bangladesh',
+      paragraphs: [
+        'Xiaomi Bangladesh’s own product page lists ৳1,499, and that is the figure this page shows. Two large retailers list ৳1,340 for the same model, one with a one-year warranty and one with a three-month term, and a fourth shop asks ৳1,590. So the real market runs from about ৳1,340 to ৳1,590, and the official number sits inside it rather than above it — unusual at this end of the market, where official prices often carry a premium.',
+        'The warranty is where the listings genuinely differ. One-year terms appear at the two biggest retailers and on one marketplace listing sold by Xiaomi’s own local entity, while three-month terms appear at several smaller shops, sometimes at the same price. A three-month term on a ৳1,499 product is not a bargain; it is a different product in practice. Ask before paying, and keep the box, because these terms are normally claimed with it.',
+        'No listing states that its price is +VAT or VAT-excluded, so no VAT line appears here. Colour does not change the price, and Xiaomi lists the Buds 6 Play in Black, White, Blue and Pink — Bangladesh retail mostly carries Black and White, and the two files on this page are those two. What is not in the box is a USB-C cable: Xiaomi’s packing list stops at the earbuds, the case, the ear tips in S and L with the medium pair fitted, and the manual.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Price', detail: '৳1,499 on Xiaomi Bangladesh; ৳1,340 to ৳1,590 at retail' },
+      { term: 'Driver', detail: 'Single 10mm dynamic driver, 20Hz to 20kHz, 16 ohm' },
+      { term: 'Battery', detail: '57mAh per bud, 7.5 hours a charge, 36 hours with the case' },
+      { term: 'Codec', detail: 'SBC only — Xiaomi states that AAC is not supported' },
+      { term: 'Protection', detail: 'IPX4 on the earbuds; the case is not rated' },
+      { term: 'Noise cancelling', detail: 'None — no ANC and no transparency mode' },
+    ],
+    features: [
+      {
+        heading: 'Key features explained',
+        title: 'SBC only: the detail that decides whether to buy',
+        body:
+          'Xiaomi’s specification page and its own support answer both say the Buds 6 Play decodes SBC and does not support AAC. That matters because AAC is the codec an iPhone uses and the one most Android phones prefer, so on this model both fall back to SBC — the oldest and least efficient of the common Bluetooth codecs. In practice that means a lower bitrate ceiling and, on some phones, a more audible drop in quality when the connection is weak. One independent review claims the buds handled AAC as well, which contradicts Xiaomi twice over; this page follows Xiaomi’s own documentation and treats the AAC claim as an error until it is confirmed. If AAC matters to you, the step up is the standard Redmi Buds 6.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Thirty-six hours, and how the figure is measured',
+        body:
+          'Each earbud holds 57mAh and the case 600mAh. Xiaomi rates 7.5 hours from a single charge and 36 hours in total, both measured at 50% volume on SBC — the only codec the buds support — and the case is quoted as recharging the buds about three and a half times. Ten minutes in the case is quoted as up to three hours of playback, provided the case itself has at least 35% charge. Xiaomi publishes about 60 minutes to charge the earbuds but no figure at all for charging the case, which is the one number a traveller would want. A long-term independent test measured closer to 6 hours from a charge and only about 1.5 to 2 hours from a ten-minute top-up, so treat the marketing figures as best-case.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'No ANC, one microphone per bud, and what that sounds like',
+        body:
+          'There is no active noise cancelling and no transparency mode on this model, which is the clearest line between it and the standard Redmi Buds 6 that carries 49dB of hybrid cancelling. Calls use a single microphone in each earbud, and Xiaomi’s own FAQ is explicit that the earbuds have no noise-reduction function of their own and rely on single-microphone call noise reduction. In a quiet room that is adequate. At a roadside or in a market it is where the price shows. For video, Xiaomi’s marketing quotes a 180ms low-latency figure while its own FAQ describes 330 to 336ms on supported phones — the same company giving two numbers, so this page quotes neither as a promise.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Touch controls, the app and the five presets',
+        body:
+          'Each earbud takes touch gestures on its back panel. By default a double tap plays or pauses and answers or ends a call, a triple tap skips forward or rejects a call, and a two-second press wakes the voice assistant. Previous track and volume are not on any default gesture; both have to be assigned in the Xiaomi Earbuds app, which also carries five equaliser presets — standard, bass, voice, treble and a volume boost — with no custom band control. The app shows battery levels and the serial number, and it is where the low-latency mode is switched on. There is no in-ear detection and no wear sensor, and the case has a physical pairing button for a fresh start.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'IPX4 on the buds, nothing on the case, and no cable in the box',
+        body:
+          'Xiaomi is unusually precise here: the IPX4 rating applies to the earbuds themselves and explicitly not to the charging case, tested to the IEC 60529 standard. IPX4 means splashing water, so sweat and light rain are within the claim and a wet case is not. The buds are bean-shaped with no stem, which keeps them flush in the ear, and they weigh 3.6g each — though Xiaomi’s own FAQ gives a different figure of 3.825g and a total of 46.65g against the spec page’s 40.0g, so treat the weight as approximate. The case measures 53.9mm square and 27.4mm thick. There is no wireless charging, only USB-C, and no cable in the box.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Redmi Buds 6 Play — and who should skip it',
+      should: [
+        'Buyers who want a working pair of true-wireless earbuds for about ৳1,500.',
+        'Anyone who wants a second pair for a bag, a desk or a child.',
+        'Listeners who mostly play podcasts and audiobooks, where SBC costs little.',
+        'People who want long runtime more than features: 36 hours with the case.',
+      ],
+      skip: [
+        'Commuters who need noise cancelling: there is none on this model.',
+        'iPhone owners who care about codec quality — the fallback is SBC, not AAC.',
+        'Anyone who wants a case that survives rain or a water bottle in a bag.',
+        'Buyers who want a custom equaliser: the app offers five fixed presets.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Redmi Buds 6 Play',
+      pros: [
+        '7.5 hours a charge and 36 hours with the case on Xiaomi’s figures',
+        'Very light at 3.6g per earbud with a 32.8g case',
+        'Bluetooth 5.4 with Google Fast Pair',
+        'IPX4 on the earbuds, tested to IEC 60529',
+        '৳1,499 on Xiaomi Bangladesh, inside the retail range rather than above it',
+        'Bean-shaped design that sits flush in the ear',
+      ],
+      cons: [
+        'SBC is the only codec — no AAC, aptX or LDAC',
+        'No active noise cancelling and no transparency mode',
+        'The charging case has no IP rating at all',
+        'No USB-C cable in the box',
+        'Five fixed equaliser presets, no custom EQ',
+        'Call quality relies on one microphone per earbud',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying the Redmi Buds 6 Play in Bangladesh: what to know',
+      paragraphs: [
+        'The first job is to make sure you are buying the Play and not one of its four siblings. The Redmi Buds 6 has two drivers, 49dB of hybrid cancelling, IP54 and 42 hours of playback for roughly twice the money. The Buds 6 Lite and Buds 6 Active are different products again. Several Bangladesh shops title the Play listing “ANC TWS Earbuds”, which is simply wrong — the Play has no noise cancelling — so read the model number, M2420E1, rather than the marketing words on the listing.',
+        'Then settle the warranty. A one-year term and a three-month term are both advertised at about ৳1,340, and the difference is not visible in the price. Ask which one applies and get it on the invoice. Because the box carries no cable, confirm whether the shop includes one; if not, budget for a USB-C cable, which is cheap but easy to forget when the product is already at home.',
+        'When it arrives, pair it, install the Xiaomi Earbuds app and check that the app sees the model — that confirms both the unit and the app path. Assign volume and previous-track gestures if you want them, since they are not there by default. Then test the fit with the medium tips, swap to the small or large pair if the seal is loose, and try a call in a quiet room and again near a road so you know what the single microphone can do before you rely on it outdoors.',
+      ],
+    },
+    sourcesChecked:
+      'Specs checked on 12 December 2026 against Xiaomi’s global Redmi Buds 6 Play specification page, Xiaomi’s global support FAQ for the model (codec, IPX4 scope, microphone, weight), Xiaomi Bangladesh’s product page, and independent coverage from Notebookcheck and a long-term review. Prices checked the same day on Xiaomi Bangladesh’s ৳1,499 figure, two retailers at ৳1,340 and one at ৳1,590. No review unit was tested for this page.',
+    faqs: [
+      {
+        question: 'What is the Redmi Buds 6 Play price in Bangladesh?',
+        answer:
+          'Xiaomi Bangladesh lists ৳1,499. Two large retailers list ৳1,340, one with a one-year warranty and one with three months, and a fourth shop asks ৳1,590, so the market runs from about ৳1,340 to ৳1,590.',
+      },
+      {
+        question: 'Does the Redmi Buds 6 Play have noise cancelling?',
+        answer:
+          'No. There is no active noise cancelling and no transparency mode. Xiaomi’s own FAQ also says the earbuds have no noise-reduction function and rely on single-microphone call noise reduction.',
+      },
+      {
+        question: 'Does the Redmi Buds 6 Play support AAC?',
+        answer:
+          'No. Xiaomi’s specification page and its support FAQ both state that the model decodes SBC only and does not support AAC. One independent review disagrees, but Xiaomi’s own documentation is repeated twice, so this page follows Xiaomi.',
+      },
+      {
+        question: 'How long does the Redmi Buds 6 Play battery last?',
+        answer:
+          'Up to 7.5 hours per charge and 36 hours with the case, measured at 50% volume on SBC. Ten minutes of charging is quoted as up to three hours of playback, and the earbuds take about 60 minutes to fill.',
+      },
+      {
+        question: 'Is the Redmi Buds 6 Play waterproof?',
+        answer:
+          'The earbuds are IPX4, which covers splashing water such as sweat and light rain, tested to IEC 60529. Xiaomi states explicitly that the rating does not apply to the charging case, which has none.',
+      },
+      {
+        question: 'Is a USB-C cable included in the box?',
+        answer:
+          'No. The packing list is the earbuds, the charging case, ear tips in S and L with medium fitted, and the manual. You need to supply a USB-C cable.',
+      },
+      {
+        question: 'How is the Redmi Buds 6 Play different from the Redmi Buds 6?',
+        answer:
+          'The standard Redmi Buds 6 has two drivers per earbud, 49dB of hybrid noise cancelling, IP54 and 42 hours of playback, and it costs about twice as much. The Play is the cut-down model with one driver, no ANC and SBC only.',
+      },
+      {
+        question: 'Can I change the sound with an equaliser?',
+        answer:
+          'Only through five fixed presets in the Xiaomi Earbuds app — standard, bass, voice, treble and a volume boost. There is no custom band control on this model.',
+      },
+    ],
+    links: [
+      {
+        label: 'Redmi Buds 6 Play — Shop page',
+        description: 'The full Shop listing with the current price',
+        href: '/shop/redmi-buds-6-play',
+      },
+      {
+        label: 'Anker Soundcore R50i — Quick Look',
+        description: 'True-wireless earbuds with a case that has its own app',
+        href: '/quick-look/anker-soundcore-r50i-earbuds',
+      },
+      {
+        label: 'CMF Buds Pro 2 — Quick Look',
+        description: 'ANC and LDAC if the budget stretches further',
+        href: '/quick-look/cmf-buds-pro-2',
+      },
+      {
+        label: 'JBL Tune 520BT — Quick Look',
+        description: 'On-ear headphones with a 57-hour battery',
+        href: '/quick-look/jbl-tune-520bt-wireless-on-ear-headphones',
+      },
+    ],
+  },
+
   'dji-osmo-action-5-pro': {
     productName: 'DJI Osmo Action 5 Pro',
     heading: 'DJI Osmo Action 5 Pro Price in Bangladesh: Full Guide',
