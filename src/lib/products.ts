@@ -4685,6 +4685,151 @@ export const products: Product[] = [
     },
   },
 
+  {
+    id: 46,
+    title: 'CMF Buds Pro 2',
+    seoName: 'CMF Buds Pro 2',
+    h1: 'CMF Buds Pro 2 Price in Bangladesh',
+    h1Subtitle: 'Official price, specs, colors and buying notes in BDT',
+    /** Earbuds > Bluetooth Earbuds, the branch the Anker R50i page uses. */
+    category: 'Audio',
+    topCategory: 'Earbuds',
+    subCategory: 'Bluetooth Earbuds',
+    imageAlt: 'CMF Buds Pro 2 earbuds and charging case',
+    /** Owner folder “quick look image/headphone/CMF Buds Pro 2”: four
+     *  numbered lifestyle/group files plus one file per colour. Converted
+     *  unedited with the shared sharp pipeline. */
+    heroImage: '/images/products/cmf-buds-pro-2/1.webp',
+    gallery: [
+      '/images/products/cmf-buds-pro-2/1.webp',
+      '/images/products/cmf-buds-pro-2/2.webp',
+      '/images/products/cmf-buds-pro-2/3.webp',
+      '/images/products/cmf-buds-pro-2/4.webp',
+    ],
+    /** Opens on the numbered gallery; a colour swaps in its own case image
+     *  and the Default chip (or the active colour again) returns. */
+    defaultGalleryFirst: true,
+    colorImages: [
+      {
+        color: 'Blue',
+        images: ['/images/products/cmf-buds-pro-2/blue/1.webp'],
+      },
+      {
+        color: 'Dark Grey',
+        images: ['/images/products/cmf-buds-pro-2/dark-grey/1.webp'],
+      },
+      {
+        color: 'Light Grey',
+        images: ['/images/products/cmf-buds-pro-2/light-grey/1.webp'],
+      },
+      {
+        color: 'Orange',
+        images: ['/images/products/cmf-buds-pro-2/orange/1.webp'],
+      },
+    ],
+    galleryAlts: [
+      {
+        src: '/images/products/cmf-buds-pro-2/1.webp',
+        alt: 'Four CMF Buds Pro 2 cases in blue, orange, grey and black',
+      },
+      {
+        src: '/images/products/cmf-buds-pro-2/2.webp',
+        alt: 'Person holding an orange CMF Buds Pro 2 case with a bud in ear',
+      },
+      {
+        src: '/images/products/cmf-buds-pro-2/3.webp',
+        alt: 'Person wearing a dark CMF Buds Pro 2 earbud in red light',
+      },
+      {
+        src: '/images/products/cmf-buds-pro-2/4.webp',
+        alt: 'Person touching a black CMF Buds Pro 2 earbud worn in the ear',
+      },
+      {
+        src: '/images/products/cmf-buds-pro-2/blue/1.webp',
+        alt: 'Open blue CMF Buds Pro 2 case holding two blue earbuds',
+      },
+      {
+        src: '/images/products/cmf-buds-pro-2/dark-grey/1.webp',
+        alt: 'Open dark grey CMF Buds Pro 2 case holding two dark grey earbuds',
+      },
+      {
+        src: '/images/products/cmf-buds-pro-2/light-grey/1.webp',
+        alt: 'Open light grey CMF Buds Pro 2 case holding two light grey earbuds',
+      },
+      {
+        src: '/images/products/cmf-buds-pro-2/orange/1.webp',
+        alt: 'Open orange CMF Buds Pro 2 case holding two orange earbuds',
+      },
+    ],
+    views: 1800,
+    dateAdded: '2026-12-12',
+    price: 4950,
+    priceStatus: 'official',
+    priceChannel: 'official',
+    priceWarranty: 'six-month warranty',
+    oldPrice: null,
+    priceEstimated: false,
+    status: 'available',
+    priceCheckedAt: '2026-12-12',
+    /** One shop shows no stock and none of the others confirm a unit on the
+     *  shelf, so the offer carries no availability value. */
+    omitSchemaAvailability: true,
+    priceNote:
+      'Checked on 12 December 2026. Six-month-warranty listings run ৳4,900 to ৳4,950, a third shop lists ৳5,350 with the official Nothing warranty, and marketplace listings ask ৳6,599 and above. None of the listings marks the figure as +VAT.',
+    specSheet: {
+      basicInfo: {
+        model: 'CMF Buds Pro 2',
+        brand: 'CMF by Nothing',
+        releaseDate: 'Jul 2024',
+      },
+      display: {
+        type: 'None',
+        size: 'N/A',
+        resolution: 'N/A',
+        refreshRate: 'N/A',
+        protection: 'IP55 on the earbuds only; the case is not rated',
+      },
+      performance: {
+        processor: 'None published by CMF',
+        ram: 'N/A',
+        storage: 'N/A',
+        os: 'Nothing X app (iOS and Android)',
+      },
+      cameraSystem: {
+        rear: 'None',
+        front: 'None',
+        features: [],
+      },
+      batteryCharging: {
+        capacity:
+          '60mAh per earbud, 460mAh case; up to 11 hours per charge and 43 hours with the case (ANC off), 6.5 and 26 hours with ANC on',
+        charging:
+          'USB-C only, no wireless charging; 70 minutes to full, and 10 minutes gives about 3 hours',
+      },
+      buildDesign: {
+        dimensions:
+          'In-ear; earbud 33.1 x 20.2 x 23.8mm, case 53.4 x 53.4 x 23mm with a Smart Dial',
+        weight: '4.9g per earbud, 46g case',
+        materials: 'Plastic, IP55 on the earbuds',
+        colors: ['Dark Grey', 'Light Grey', 'Orange', 'Blue'],
+      },
+      connectivity: {
+        network: 'N/A (Bluetooth only)',
+        bluetooth: '5.3 — SBC, AAC and LDAC; dual connection and Google Fast Pair',
+        ports: ['USB-C (charging only)'],
+      },
+      sensors: ['Six microphones, three per earbud', 'In-ear detection'],
+      aiFeatures: ['Adaptive ANC', 'Clear Voice Technology 2.0', 'Ultra Bass Technology 2.0'],
+      notableLimitations: [
+        'The charging case has no water or dust rating',
+        'No wireless charging',
+        'No USB-C cable in the box since 15 May 2025',
+        'The Smart Dial is switched off until it is set up in the app',
+        '50 dB is CMF’s laboratory maximum, not a measured figure',
+      ],
+    },
+  },
+
   // Every other car page lives in its own module so this catalog stays
   // readable; the objects are ordinary Product entries and behave exactly
   // like the Audi Q7 above everywhere (shop, cards, sitemap, schema).

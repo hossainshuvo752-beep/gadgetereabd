@@ -282,6 +282,13 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     descriptionTail:
       'USB-C, MagSafe and Qi charging, no lossless from a phone.',
   },
+  'cmf-buds-pro-2': {
+    shopSpecs: '50 dB ANC, LDAC, Smart Dial case',
+    quickLookSpecs: '50 dB ANC, LDAC and a 43-hour battery',
+    titleOverride: 'CMF Buds Pro 2 Price in Bangladesh | Jupiter BD',
+    descriptionTail:
+      'Smart Dial case, 11mm bass and 6mm tweeter drivers, IP55.',
+  },
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
     quickLookSpecs: 'RDNA 2 GPU at 10.28 TFLOPs, 1TB SSD',

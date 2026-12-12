@@ -3351,6 +3351,174 @@ const guides: Record<string, QuickLookGuide> = {
     ],
   },
 
+  'cmf-buds-pro-2': {
+    productName: 'CMF Buds Pro 2',
+    heading: 'CMF Buds Pro 2 Price in Bangladesh: Full Guide',
+    lead:
+      'The CMF Buds Pro 2 is a pair of true-wireless earbuds from Nothing’s budget CMF line, with an 11mm bass driver and a 6mm planar tweeter in each bud, hybrid noise cancelling that CMF rates at up to 50dB, LDAC support and up to 43 hours of playback with the case. Six-month-warranty listings in Bangladesh put it at ৳4,950.',
+    overview: [
+      'Two things separate the Buds Pro 2 from almost everything else near ৳5,000. The first is the driver arrangement: each earbud holds a bass driver and a separate tweeter, so the two halves of the frequency range are handled by different parts rather than by one cone trying to do everything. The second is the case. Its lid carries a circular dial that CMF calls the Smart Dial — turn it for volume, press it for playback, mode changes or the voice assistant. It is an unusual idea at this price, and it comes switched off, which is the detail most reviews leave out.',
+      'The radio is the other place where the model punches above its bracket. Bluetooth 5.3 with LDAC is rare below ৳10,000, and LDAC is the codec that lets an Android phone send a higher-bitrate stream than AAC allows. CMF pairs it with five ANC settings in effect — on, off, transparency and an adaptive mode, plus the app’s own control — and it also supports a second device at the same time. On paper that is a flagship feature list at a fifth of a flagship price.',
+      'The compromises are equally clear and worth stating up front. Only the earbuds carry an IP rating; the case is not water resistant at all. There is no wireless charging. Since 15 May 2025 CMF no longer puts a USB-C cable in the box, so a first-time buyer needs one they already own. And the 50dB figure is explicitly a laboratory maximum from Nothing’s own test, not a number you should expect on a bus. We have not used a review unit: everything below comes from CMF’s published specification or from a dated Bangladesh listing.',
+    ],
+    priceSection: {
+      heading: 'CMF Buds Pro 2 price in Bangladesh',
+      paragraphs: [
+        'The ৳4,950 this page shows comes from a large Bangladesh retailer advertising a six-month warranty; a second chain lists ৳4,900 with the same term, so the two agree within ৳50 and the six-month warranty is the norm at this level. A third shop asks ৳5,350 and states the official Nothing warranty, serviced through a service centre rather than the counter. That is the top of the sensible range for a genuine unit.',
+        'Above it, marketplace listings run from ৳6,599 to more than ৳8,000 for the same model, which is a marketplace markup rather than a better product. Below it, a few listings sit near ৳4,800 and pair that with a seven-day window instead of six months — the same trade-off the JBL Tune 520BT page documents. When one shop’s own cached price was ৳4,900 special against ৳5,320 regular, that tells you ৳4,900 is the real street figure and the rest is presentation.',
+        'No listing states that its price is +VAT or VAT-excluded, so no VAT line appears here. Colour does not change the price: CMF sells the Buds Pro 2 in Dark Grey, Light Grey, Orange and Blue, and every listing that names a colour quotes the same number. Be careful with specification tables on Bangladesh retail pages — several still paste the plain CMF Buds Pro or the CMF Buds 2a numbers (28 hours, Bluetooth 5.2, a 10mm driver, IPX5) onto the Pro 2 listing, and none of those figures belong to this model.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Price', detail: '৳4,950 with the six-month warranty' },
+      { term: 'Drivers', detail: '11mm bass driver plus a 6mm planar tweeter in each bud' },
+      { term: 'Battery', detail: 'Up to 11 hours per charge, 43 hours with the case, ANC off' },
+      { term: 'Codecs', detail: 'SBC, AAC and LDAC' },
+      { term: 'Protection', detail: 'IP55 on the earbuds; the case is not rated' },
+      { term: 'Case', detail: '53.4mm square with a Smart Dial, USB-C only' },
+    ],
+    features: [
+      {
+        heading: 'Key features explained',
+        title: 'Two drivers per bud, and what the tweeter changes',
+        body:
+          'Each earbud carries an 11mm bass driver with a titanium-coated PU and PET diaphragm and a 6mm micro-planar tweeter, with CMF quoting a 20Hz to 40kHz range and Hi-Res Audio Wireless certification. The practical effect of a separate tweeter is that the part handling cymbals and vocals does not have to move as far as the part handling bass, so the two can be tuned independently. Whether that sounds better than a good single driver is a judgement this page will not make, because we have not listened to a unit. What is verifiable is the arrangement itself, the titanium coating, the N52 magnet and copper voice coil, and the fact that the 40kHz upper limit only matters to LDAC streams that carry content that high.',
+      },
+      {
+        heading: 'Key features explained',
+        title: '50 dB of noise cancelling, read with care',
+        body:
+          'CMF states hybrid ANC up to 50dB with a 5,000Hz cancellation range, and its own footnote says that figure is the theoretical maximum measured in the Nothing laboratory. That is not the same as 50dB on a Dhaka bus; treat it as the ceiling of the hardware, not a promise. What the app adds is the useful part: adaptive mode, which adjusts to the surroundings, and separate low, medium and maximum levels plus transport, indoor and outdoor scenes. Transparency is there too, and reviewers describe it as serviceable rather than natural. Calls lean on six microphones, three per bud, with Clear Voice Technology 2.0 and wind-noise reduction.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'LDAC, dual connection and the battery cost of both',
+        body:
+          'LDAC support is the headline radio feature: it can carry up to 990kbps at 24-bit/96kHz, well beyond what AAC manages, and it is the reason an Android owner might pick this over a cheaper pair. It costs battery. CMF rates the earbuds at 11 hours and 43 hours total with ANC off on AAC, but 6.5 hours and 25 hours total on LDAC, and with both LDAC and ANC running the figures fall to about 4.3 hours and 16.6 hours. Dual connection holds two devices at once, and Google Fast Pair and Microsoft Swift Pair both shorten first-time pairing. Note that this is a connection that switches between two devices rather than the stricter multipoint some rivals implement, so overlapping audio from both is not the behaviour to expect.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'The Smart Dial, and why it seems broken out of the box',
+        body:
+          'The Smart Dial is a rotary control set into the top of the case. Rotating it changes volume; pressing it can play or pause, skip, cycle the noise mode, wake the voice assistant, toggle the low-lag mode, mute the microphone or answer and end calls — but only the actions you assign in the Nothing X app. Out of the box it is deactivated, which is why some buyers conclude it does not work. Set it up and the case becomes a remote you can use without taking the buds out. The same app carries a three-band equaliser rather than a full parametric one, Dirac Opteo tuning, Ultra Bass Technology 2.0, an ear-tip fit test, control remapping for the buds and the dial, Find My Earbuds and firmware updates.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'What is missing: the case rating, wireless charging and the cable',
+        body:
+          'Three omissions are worth knowing before you buy. The IP55 rating covers the earbuds only — CMF does not rate the case, so a wet case is an unprotected case. There is no wireless charging, only USB-C, and a full charge takes about 70 minutes while ten minutes is quoted as roughly three hours of playback. And since 15 May 2025 the retail box no longer includes a USB-C cable; older stock may still have one, so check the packing list rather than assuming. The box otherwise holds the two earbuds, the case, ear tips in S, M and L and the paperwork. Total weight is 55.8g, of which the case is 46g.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the CMF Buds Pro 2 — and who should skip it',
+      should: [
+        'Android owners who want LDAC without spending five figures.',
+        'Buyers who want long runtime: 43 hours with the case on AAC is unusual here.',
+        'People who take calls on the move: six microphones and wind-noise reduction are real hardware.',
+        'Anyone who likes control without reaching for a phone — the Smart Dial does that.',
+      ],
+      skip: [
+        'Buyers who will use the case outdoors in the rain: it has no IP rating at all.',
+        'People who expect wireless charging at this price: there is none.',
+        'iPhone owners: LDAC and the low-lag mode are of no use on iOS.',
+        'Anyone who wants a full parametric equaliser: the app gives three bands.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the CMF Buds Pro 2',
+      pros: [
+        'Separate 11mm bass driver and 6mm planar tweeter in each bud',
+        'LDAC up to 990kbps, which is rare at this price',
+        'Up to 43 hours with the case and 11 hours per charge on AAC',
+        'Adaptive ANC with manual levels and three scene presets',
+        'Smart Dial on the case once it is set up in the app',
+        'Six microphones with wind-noise reduction',
+      ],
+      cons: [
+        'The charging case has no water or dust rating',
+        'No wireless charging, only USB-C',
+        'No USB-C cable in the box since 15 May 2025',
+        'LDAC and ANC together cut playback to about 4.3 hours',
+        'Three-band equaliser only',
+        'The 50 dB figure is a laboratory maximum, not a measured result',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying the CMF Buds Pro 2 in Bangladesh: what to know',
+      paragraphs: [
+        'The model is easy to confuse with its siblings, so confirm which one you are paying for. The original CMF Buds Pro has 45dB of cancelling, no LDAC and no dial. The CMF Buds 2 Plus has a single 12mm driver, no dial, and a similar price. The Buds Pro 2 is the one with two drivers per bud, LDAC on the box and the round dial on the case. If the listing’s specification table says 28 hours, Bluetooth 5.2 or a 10mm driver, that text belongs to a different product and the shop has copied it across.',
+        'Ask about the warranty before the price. The ৳4,900 to ৳4,950 listings carry a six-month term, one of them needing the box, and the ৳5,350 listing quotes the official Nothing warranty through a service centre. A listing with a seven-day window at a similar price is a worse purchase even though the number looks the same. Keep the box: the six-month term is normally claimed with it, and the serial number on the case is what a service centre checks.',
+        'Test the parts that are easy to get wrong in a shop. Pair the buds, open the Nothing X app and confirm the case appears there, then assign one action to the Smart Dial and try it — this proves the dial is functional and not just switched off. Switch between ANC and transparency in the doorway, put a bud in each ear and run the fit test, and plug the case into a USB-C cable you brought, since the box no longer contains one. Finally, check that the buds sit flush in the case and that the lid closes with a positive click; the dial sits on that lid.',
+      ],
+    },
+    sourcesChecked:
+      'Specs checked on 12 December 2026 against CMF by Nothing’s own product page and its footnotes on the 50dB figure and the box contents, the Nothing X app documentation, and independent coverage from GSMArena, SoundGuys, Notebookcheck and Trusted Reviews. Prices checked the same day on Bangladesh six-month-warranty listings at ৳4,900 and ৳4,950, one shop at ৳5,350 with the official warranty, and marketplace listings from ৳6,599. No review unit was tested for this page.',
+    faqs: [
+      {
+        question: 'What is the CMF Buds Pro 2 price in Bangladesh?',
+        answer:
+          'Six-month-warranty listings put it at ৳4,900 to ৳4,950. A third shop asks ৳5,350 with the official Nothing warranty, and marketplace listings run from ৳6,599, which is a markup rather than a better unit.',
+      },
+      {
+        question: 'Does the CMF Buds Pro 2 support LDAC?',
+        answer:
+          'Yes — SBC, AAC and LDAC, with LDAC up to 990kbps at 24-bit/96kHz. It is one of the cheapest earbuds sold in Bangladesh with LDAC, but expect the battery to drop: about 6.5 hours per charge on LDAC instead of 11.',
+      },
+      {
+        question: 'How loud is the 50 dB noise cancelling really?',
+        answer:
+          'CMF’s own footnote calls 50dB the theoretical maximum measured in the Nothing laboratory, so it is the hardware ceiling rather than a real-world figure. The app offers adaptive mode plus low, medium and maximum levels and three scene presets.',
+      },
+      {
+        question: 'Is the CMF Buds Pro 2 case waterproof?',
+        answer:
+          'No. The IP55 rating applies to the earbuds only; CMF does not rate the charging case, so keep the case dry. The earbuds themselves are rated against dust and water jets.',
+      },
+      {
+        question: 'Why does the Smart Dial do nothing on my unit?',
+        answer:
+          'Because it is deactivated by default. Open the Nothing X app, go to the control settings and assign actions to the dial — volume rotation and a press action at minimum. Until that is done the dial does not respond.',
+      },
+      {
+        question: 'Does the box include a USB-C cable?',
+        answer:
+          'Not for units made after 15 May 2025. CMF’s own packing list now stops at the earbuds, the case, the ear tips and the paperwork, so budget for a cable if you do not already own one.',
+      },
+      {
+        question: 'How long does the CMF Buds Pro 2 battery last?',
+        answer:
+          'Up to 11 hours per charge and 43 hours with the case with ANC off on AAC, or 6.5 and 26 hours with ANC on. LDAC brings those down to about 6.5 and 25 hours, or 4.3 and 16.6 hours with LDAC and ANC together.',
+      },
+      {
+        question: 'How is the Buds Pro 2 different from the original CMF Buds Pro?',
+        answer:
+          'The Pro 2 has two drivers per bud instead of one, LDAC support, the Smart Dial on the case and up to 50dB of cancelling against the original’s 45dB. The original has no LDAC and no dial, so check the model name on the listing.',
+      },
+    ],
+    links: [
+      {
+        label: 'CMF Buds Pro 2 — Shop page',
+        description: 'The full Shop listing with the current price',
+        href: '/shop/cmf-buds-pro-2',
+      },
+      {
+        label: 'Anker Soundcore R50i — Quick Look',
+        description: 'Cheaper true-wireless earbuds with a basic feature set',
+        href: '/quick-look/anker-soundcore-r50i-earbuds',
+      },
+      {
+        label: 'Apple AirPods Pro 2 — Quick Look',
+        description: 'In-ear ANC earbuds for Apple devices',
+        href: '/quick-look/apple-airpods-pro-2-usb-c',
+      },
+      {
+        label: 'JBL Tune 520BT — Quick Look',
+        description: 'On-ear headphones with a much longer single charge',
+        href: '/quick-look/jbl-tune-520bt-wireless-on-ear-headphones',
+      },
+    ],
+  },
+
   'dji-osmo-action-5-pro': {
     productName: 'DJI Osmo Action 5 Pro',
     heading: 'DJI Osmo Action 5 Pro Price in Bangladesh: Full Guide',
