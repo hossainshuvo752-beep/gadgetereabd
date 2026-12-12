@@ -3519,6 +3519,169 @@ const guides: Record<string, QuickLookGuide> = {
     ],
   },
 
+  'logitech-h111-stereo-headset': {
+    productName: 'Logitech H111',
+    heading: 'Logitech H111 Price in Bangladesh: Full Guide',
+    lead:
+      'The Logitech H111 is a wired on-ear headset with a single 3.5mm plug, a boom microphone that rotates through 180 degrees and a two-year Logitech warranty. It has no battery, no Bluetooth and no in-line controls. Two large Bangladesh retailers list it at ৳1,000.',
+    overview: [
+      'The H111 is the cheapest thing Logitech still sells with a microphone on a boom. It is a piece of office furniture rather than a consumer gadget: one 3.5mm four-pole plug carries both the headphones and the microphone, so it works with a laptop, a phone, a tablet or a Chromebook without a driver, a dongle or a pairing step. Logitech lists Windows, macOS, ChromeOS, Linux, iOS and Android as supported and certifies it for Chromebooks; it does not list PlayStation, Xbox or Switch, so console use is not a claim this page makes.',
+      'The specification is unusually thin by modern standards and that is the point. Logitech publishes a frequency response of 20Hz to 20kHz for the headphones and 100Hz to 16kHz for the microphone, an input impedance of 32 ohm and a sensitivity of 100dB plus or minus 3dB. It does not publish a driver size anywhere in its own documentation, so any “30mm” or “40mm” figure you see attributed to this model on a retail page is guesswork. The microphone is unidirectional and Logitech describes it as noise-cancelling, which here means it rejects sound from behind it — there is no active noise cancelling for the audio at all.',
+      'What the price buys is the two-year warranty and the absence of anything to charge. That combination is why this headset survives in call centres and school computer rooms: a wired headset with no battery cannot be flat at the start of a shift, and a 3.5mm plug cannot fail to pair. The trade-off is that it also cannot be used wirelessly, has no volume or mute control on the cable, and is not rated for water or dust. We have not used a review unit: everything here comes from Logitech’s own technical page or from a dated Bangladesh listing.',
+    ],
+    priceSection: {
+      heading: 'Logitech H111 price in Bangladesh',
+      paragraphs: [
+        'The ৳1,000 on this page is what two of the largest Bangladesh computer retailers charge, both stating a two-year warranty. A third lists ৳964, and a fourth shows a ৳849 promotional price against a ৳1,150 regular price. That is a spread of about ৳150 across the whole market, which for a product this cheap is noise — the warranty and the authenticity matter more than the last taka.',
+        'One warning sits under that price. A retailer whose specification table says “1 Year Warranty” while its own product description says two years is telling you that the table was copied rather than checked; Logitech’s own limited hardware warranty for the H111 is two years, so ask the shop to confirm the term in writing before you pay. The warranty is normally handled through the shop rather than a Logitech service centre in Bangladesh, so keep the box and the receipt.',
+        'No listing states that its price is +VAT or VAT-excluded, so no VAT line appears here. There is no colour choice: Logitech sells the H111 in black only, with a black foam earcup and a black boom. The box holds the headset and the documentation — no Y-splitter, no adapter and no pouch, which matters if the computer you plan to use has separate pink and green jacks.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Price', detail: '৳1,000 at both large retailers, with a two-year warranty' },
+      { term: 'Connection', detail: 'Single 3.5mm 4-pole plug, no USB and no Bluetooth' },
+      { term: 'Microphone', detail: 'Unidirectional boom that rotates 180 degrees' },
+      { term: 'Audio', detail: '20Hz to 20kHz, 32 ohm, 100dB ±3dB' },
+      { term: 'Weight', detail: '73.2g on-ear with an adjustable headband' },
+      { term: 'In the box', detail: 'Headset and documentation — no splitter' },
+    ],
+    features: [
+      {
+        heading: 'Key features explained',
+        title: 'One plug, no adapter, and the PC problem it creates',
+        body:
+          'The H111 ends in a single four-pole 3.5mm plug, the same shape a phone uses for a headset. Plug it into a laptop, a tablet or a phone and both the headphones and the microphone work. Plug it into a desktop with separate headphone and microphone sockets and nothing works properly, because there is nowhere for one plug to go. Logitech does not include a Y-splitter, and its own packing list stops at the headset and the documentation, so a desktop user has to buy a splitter separately. That is the single most common surprise with this model and it is worth knowing before you order rather than after.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'The boom microphone, and what noise-cancelling means here',
+        body:
+          'The microphone sits on a boom that rotates through 180 degrees, so the headset can be worn with the boom on either side, and it can be pushed up out of the way without muting it — there is no mute switch anywhere on the product. Logitech rates the microphone from 100Hz to 16kHz with a sensitivity of −58dBV/µBar and −38dBV/Pa plus or minus 4dB, and calls it unidirectional and noise-cancelling. In practice that means it is aimed at your mouth and rejects what is behind it; it is not a noise-cancelling headphone. A buyer review on a Bangladesh retail page makes the same point more bluntly, which is why this page is explicit about it.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'No battery, no controls, nothing to configure',
+        body:
+          'There is no battery and no charging, which is the whole appeal: the headset cannot be flat, cannot need pairing and cannot lose its connection mid-call. There is also no in-line control of any kind — Logitech’s own specification line for in-line audio controls reads not applicable, and the company’s Bangladesh retail partners answer the mute question the same way. Volume is adjusted on the device, and muting is done in whatever software you are calling from. For a call-centre or classroom deployment that is a limitation, because every user has to be taught where the mute is; for a single user at a desk it is simply one less thing to break.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Build, weight and the two figures Logitech contradicts itself on',
+        body:
+          'The headset weighs 73.2g, which is light enough to forget and heavy enough not to feel hollow. The headband is adjustable and the ear cushions are foam, but Logitech specifies padding for the earcups only and none for the headband, so the plastic sits directly on your head; on a long call that is noticeable. Two published figures conflict and this page will not pretend otherwise. Cable length is 1.8m on Logitech’s datasheet and 2.35m on its support page, and the overall dimensions are given as both 160 x 210 x 50mm and 162 x 144 x 46mm. Both are Logitech’s own numbers, so treat the cable as somewhere between six and eight feet and measure the one in front of you.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Where it fits, and where a different headset fits better',
+        body:
+          'The H111 is the entry point of a range, and the step up is worth understanding. Headsets above it in Logitech’s line add USB, in-line volume and mute, or a second earcup with leatherette padding. None of that is in this box. What the H111 does have that many cheap rivals do not is a published specification and a two-year warranty, which in Bangladesh is the difference between a product you can claim on and one you cannot. If you need the microphone on a boom for dictation, online classes, a call queue or a video meeting, and you already have a device with a combined jack, this is the least complicated way to get there.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Logitech H111 — and who should skip it',
+      should: [
+        'Anyone who wants a headset with nothing to charge and nothing to pair.',
+        'Students and office users on laptops, tablets or Chromebooks with a combined jack.',
+        'Buyers who want a two-year warranty on a ৳1,000 product.',
+        'Deployments that need the same cheap headset in quantity.',
+      ],
+      skip: [
+        'Desktop owners with separate headphone and microphone sockets — no splitter is included.',
+        'Anyone who needs in-line volume or a mute button.',
+        'Buyers who want wireless, ANC or water resistance: it has none of the three.',
+        'Console players: Logitech does not list PlayStation, Xbox or Switch for this model.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Logitech H111',
+      pros: [
+        'No battery, so it cannot run flat mid-call',
+        'Single 3.5mm plug works with laptops, tablets and phones without drivers',
+        'Boom microphone rotates 180 degrees for either ear',
+        'Two-year Logitech limited hardware warranty',
+        'Light at 73.2g with an adjustable headband',
+        '৳1,000 at two large retailers, so the price is easy to check',
+      ],
+      cons: [
+        'No in-line volume wheel and no mute button',
+        'No Y-splitter included, which rules out most desktops without an adapter',
+        'No padding on the headband, only on the earcups',
+        'Logitech publishes no driver size and contradicts itself on cable length',
+        'No water or dust rating',
+        'Wired only — no Bluetooth and no USB',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying the Logitech H111 in Bangladesh: what to know',
+      paragraphs: [
+        'Check the socket on the device you will use it with before anything else. A laptop, tablet, phone or Chromebook with one combined 3.5mm jack is the intended host. A desktop with two separate sockets needs a Y-splitter, which is not in the box and costs very little but has to be bought. If the device has no 3.5mm jack at all, no adapter will help unless it is an active USB sound card, and at that point a USB headset is the simpler purchase.',
+        'Confirm the warranty term on the invoice rather than on the page. Logitech’s limited hardware warranty for this model is two years, and the shops that state it agree; one Bangladesh retailer’s table says one year while its own description says two, which is a copying error rather than a different product. Ask for the term in writing and keep the box, because the claim is normally handled by the shop.',
+        'Then test the two things that can be wrong out of the box. Play something with clear stereo separation and confirm both earcups work, then record a short voice note and play it back to hear the microphone, with the boom about two finger-widths from your mouth. Rotate the boom to the other side and repeat. Finally, flex the headband and check that both sides extend evenly and that the earcup foam is not lifting at the edge — at this price the foam is the part that wears first.',
+      ],
+    },
+    sourcesChecked:
+      'Specs checked on 12 December 2026 against Logitech’s own H111 technical specification page, Logitech’s H111 product page and datasheet, and independent retail specification sheets from Currys Business and two Bangladesh retailers. Prices checked the same day on Bangladesh listings at ৳1,000, ৳964 and a ৳849 promotional figure. No review unit was tested for this page.',
+    faqs: [
+      {
+        question: 'What is the Logitech H111 price in Bangladesh?',
+        answer:
+          'Two large retailers list ৳1,000 with a two-year warranty, a third lists ৳964, and one shows a ৳849 promotional price against a ৳1,150 regular price. The spread is small, so compare the warranty rather than the last taka.',
+      },
+      {
+        question: 'Does the Logitech H111 have a mute button?',
+        answer:
+          'No. There is no in-line control of any kind — no volume wheel and no mute switch. Volume and mute are handled by the device or the calling software.',
+      },
+      {
+        question: 'Will the H111 work on a desktop PC with separate microphone and headphone jacks?',
+        answer:
+          'Only with a Y-splitter, which Logitech does not include. The headset ends in a single four-pole 3.5mm plug, so a desktop with two sockets needs an adapter before it will work.',
+      },
+      {
+        question: 'Does the Logitech H111 have noise cancelling?',
+        answer:
+          'Not for audio. The “noise-cancelling” description refers to the unidirectional boom microphone, which rejects sound from behind it. There is no active noise cancelling in the headphones.',
+      },
+      {
+        question: 'What is the H111 cable length?',
+        answer:
+          'Logitech’s own material gives two figures: 1.8m on its datasheet and 2.35m on its support page. Both are Logitech’s, so treat it as roughly six to eight feet and check the unit you receive.',
+      },
+      {
+        question: 'Can I use the Logitech H111 with a phone or tablet?',
+        answer:
+          'Yes, if the device has a 3.5mm combined jack. Logitech lists iOS and Android, along with Windows, macOS, ChromeOS and Linux, and certifies the headset for Chromebooks.',
+      },
+      {
+        question: 'Does the Logitech H111 work with a PlayStation or Xbox controller?',
+        answer:
+          'Logitech does not list either console for this model — its compatibility list covers computers and phones only. Treat console use as unverified and test it before relying on it.',
+      },
+      {
+        question: 'What warranty does the Logitech H111 carry in Bangladesh?',
+        answer:
+          'Logitech’s limited hardware warranty is two years, and the retailers that state a term quote two years. One shop’s specification table says one year while its description says two, so confirm the term on the invoice.',
+      },
+    ],
+    links: [
+      {
+        label: 'Logitech H111 — Shop page',
+        description: 'The full Shop listing with the current price',
+        href: '/shop/logitech-h111-stereo-headset',
+      },
+      {
+        label: 'JBL Tune 520BT — Quick Look',
+        description: 'Wireless on-ear headphones if you want Bluetooth instead',
+        href: '/quick-look/jbl-tune-520bt-wireless-on-ear-headphones',
+      },
+      {
+        label: 'Sony WH-1000XM5 — Quick Look',
+        description: 'Over-ear noise cancelling for travel and commuting',
+        href: '/quick-look/sony-wh-1000xm5-wireless-headphones',
+      },
+    ],
+  },
+
   'dji-osmo-action-5-pro': {
     productName: 'DJI Osmo Action 5 Pro',
     heading: 'DJI Osmo Action 5 Pro Price in Bangladesh: Full Guide',

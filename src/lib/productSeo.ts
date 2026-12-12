@@ -289,6 +289,13 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     descriptionTail:
       'Smart Dial case, 11mm bass and 6mm tweeter drivers, IP55.',
   },
+  'logitech-h111-stereo-headset': {
+    shopSpecs: 'wired 3.5mm headset with a boom microphone',
+    quickLookSpecs: 'Wired 3.5mm stereo headset with a boom mic',
+    titleOverride: 'Logitech H111 Price in Bangladesh | Jupiter BD',
+    descriptionTail:
+      'Two-year warranty, 32 ohm, no in-line volume control.',
+  },
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
     quickLookSpecs: 'RDNA 2 GPU at 10.28 TFLOPs, 1TB SSD',

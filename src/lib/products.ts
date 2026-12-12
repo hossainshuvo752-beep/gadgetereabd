@@ -4830,6 +4830,115 @@ export const products: Product[] = [
     },
   },
 
+  {
+    id: 47,
+    title: 'Logitech H111 Stereo Headset',
+    seoName: 'Logitech H111',
+    h1: 'Logitech H111 Price in Bangladesh',
+    h1Subtitle: 'Official price, specs and buying notes in BDT',
+    /** A wired headset, not an earbud: Gadget Accessories > Sound, exactly
+     *  where the Sony and JBL headphone pages sit. */
+    category: 'Accessories',
+    topCategory: 'Gadget Accessories',
+    subCategory: 'Sound',
+    imageAlt: 'Logitech H111 stereo headset with boom microphone',
+    /** Owner folder “quick look image/headphone/Logitech H111”: four numbered
+     *  files, no colour files, so no swatches are rendered. */
+    heroImage: '/images/products/logitech-h111/1.webp',
+    gallery: [
+      '/images/products/logitech-h111/1.webp',
+      '/images/products/logitech-h111/2.webp',
+      '/images/products/logitech-h111/3.webp',
+      '/images/products/logitech-h111/4.webp',
+    ],
+    galleryAlts: [
+      {
+        src: '/images/products/logitech-h111/1.webp',
+        alt: 'Black Logitech H111 headset with a boom microphone and foam earcup',
+      },
+      {
+        src: '/images/products/logitech-h111/2.webp',
+        alt: 'Logitech H111 retail box showing the headset and 3.5mm plug',
+      },
+      {
+        src: '/images/products/logitech-h111/3.webp',
+        alt: 'Grey Logitech H111 headset resting on a laptop keyboard',
+      },
+      {
+        src: '/images/products/logitech-h111/4.webp',
+        alt: 'Person wearing a black Logitech H111 headset in an office',
+      },
+    ],
+    views: 2400,
+    dateAdded: '2026-12-12',
+    price: 1000,
+    priceStatus: 'official',
+    priceChannel: 'official',
+    priceWarranty: 'two-year warranty',
+    oldPrice: null,
+    priceEstimated: false,
+    status: 'available',
+    priceCheckedAt: '2026-12-12',
+    /** This site holds no stock: the offer carries no availability value. */
+    omitSchemaAvailability: true,
+    priceNote:
+      'Checked on 12 December 2026. Two large retailers list ৳1,000 with a two-year warranty, a third lists ৳964, and one lists a ৳849 promotional price against a ৳1,150 regular price. None of the listings marks the figure as +VAT.',
+    specSheet: {
+      basicInfo: {
+        model: 'H111',
+        brand: 'Logitech',
+        releaseDate: 'Not published by Logitech',
+      },
+      display: {
+        type: 'None',
+        size: 'N/A',
+        resolution: 'N/A',
+        refreshRate: 'N/A',
+        protection: 'None — no water or dust rating',
+      },
+      performance: {
+        processor: 'None',
+        ram: 'N/A',
+        storage: 'N/A',
+        os: 'Windows, macOS, ChromeOS, Linux, iOS and Android via 3.5mm',
+      },
+      cameraSystem: {
+        rear: 'None',
+        front: 'None',
+        features: [],
+      },
+      batteryCharging: {
+        capacity: 'None — wired headset with no battery',
+        charging: 'None',
+      },
+      buildDesign: {
+        dimensions:
+          'On-ear with an adjustable headband; Logitech publishes two different size figures',
+        weight: '73.2g',
+        materials: 'Plastic frame, foam ear cushions, no headband padding',
+        colors: ['Black'],
+      },
+      connectivity: {
+        network: 'N/A (wired only, no Bluetooth)',
+        bluetooth: 'None — single 3.5mm 4-pole plug',
+        ports: [
+          '3.5mm combined headphone and microphone plug',
+          'No USB',
+          'No in-line volume wheel or mute button',
+        ],
+      },
+      sensors: [],
+      aiFeatures: [],
+      notableLimitations: [
+        'No in-line volume wheel and no mute button',
+        'No Y-splitter in the box, so a PC with separate jacks needs an adapter',
+        'Logitech publishes no driver size for this model',
+        'No active noise cancelling — the noise-cancelling claim covers the microphone',
+        'Cable length is listed as both 1.8m and 2.35m in Logitech’s own material',
+      ],
+    },
+  },
+
   // Every other car page lives in its own module so this catalog stays
   // readable; the objects are ordinary Product entries and behave exactly
   // like the Audi Q7 above everywhere (shop, cards, sitemap, schema).
