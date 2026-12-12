@@ -86,6 +86,16 @@ const TITLE_LENGTH_EXCEPTIONS = {
     'owner-supplied exact comparison title ("Aqua vs Corolla Cross vs Prado vs Land Cruiser V8 | Jupiter BD", 62 chars)',
 };
 
+/**
+ * The owner's standard Quick Look product title is
+ * "<Product> Price in Bangladesh | Jupiter BD". That exact shape is allowed
+ * on Quick Look PRODUCT pages (not the /quick-look listing), so a new product
+ * page needs no entry below: the guard is keyed by route, and adding one line
+ * per product had already started to duplicate the same reason. Every other
+ * page type still may not carry the brand suffix, and the 60-char budget is
+ * unchanged. */
+const QUICK_LOOK_BRANDED_TITLE = /^\S.* Price in Bangladesh \| Jupiter BD$/;
+
 const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 155;
 const PLACEHOLDERS = /\b(N\/A|None|null|undefined)\b/;
@@ -168,7 +178,11 @@ for (const file of pages) {
     if (title.length > MAX_TITLE && !TITLE_LENGTH_EXCEPTIONS[route]) {
       fail(`title is ${title.length} chars (max ${MAX_TITLE}) — "${title}"`);
     }
-    if (/\|\s*Jupiter BD\s*$/i.test(title) && !TITLE_SUFFIX_EXCEPTIONS[route]) {
+    if (
+      /\|\s*Jupiter BD\s*$/i.test(title) &&
+      !TITLE_SUFFIX_EXCEPTIONS[route] &&
+      !(route.startsWith('quick-look/') && QUICK_LOOK_BRANDED_TITLE.test(title))
+    ) {
       fail(`title carries the " | Jupiter BD" suffix — render it absolute: "${title}"`);
     }
     if (!/bangladesh/i.test(title) && !TITLE_BANGLADESH_EXCEPTIONS[route]) {
@@ -227,7 +241,7 @@ console.log(
     TITLE_LENGTH_EXCEPTIONS
   ).length} documented length exception(s)), no brand suffix outside the ${Object.keys(
     TITLE_SUFFIX_EXCEPTIONS
-  ).length} documented exception(s), descriptions ≤ ${MAX_DESCRIPTION} chars, Bangladesh in every title outside the ${Object.keys(
+  ).length} documented exception(s) plus the standard Quick Look product titles, descriptions ≤ ${MAX_DESCRIPTION} chars, Bangladesh in every title outside the ${Object.keys(
     TITLE_BANGLADESH_EXCEPTIONS
   ).length} documented title exception(s), twitter tags mirror og.`
 );

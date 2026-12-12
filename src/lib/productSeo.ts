@@ -271,6 +271,17 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     titleOverride: 'JBL Tune 520BT Price in Bangladesh | Jupiter BD',
     descriptionTail: 'Bluetooth 5.3 multipoint, on-ear and foldable, no ANC.',
   },
+  /** Apple AirPods Pro 2 (USB-C). The owner's standard Quick Look product
+   *  title, so no per-page exception is needed (see the guard's
+   *  QUICK_LOOK_BRANDED_TITLE rule). The price in the description is read
+   *  from the product record, never typed here. */
+  'apple-airpods-pro-2-usb-c': {
+    shopSpecs: 'USB-C case, H2 chip, IP54',
+    quickLookSpecs: 'H2 chip, IP54, up to 6 hours with ANC',
+    titleOverride: 'AirPods Pro 2 Price in Bangladesh | Jupiter BD',
+    descriptionTail:
+      'USB-C, MagSafe and Qi charging, no lossless from a phone.',
+  },
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
     quickLookSpecs: 'RDNA 2 GPU at 10.28 TFLOPs, 1TB SSD',

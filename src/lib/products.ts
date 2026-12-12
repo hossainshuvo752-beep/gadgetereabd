@@ -4562,6 +4562,129 @@ export const products: Product[] = [
     },
   },
 
+  {
+    id: 45,
+    title: 'Apple AirPods Pro 2 (USB-C)',
+    seoName: 'AirPods Pro 2',
+    h1: 'AirPods Pro 2 Price in Bangladesh',
+    h1Subtitle: 'Official price, specs and buying notes in BDT',
+    /** Same audio branch as the AirPods Pro 3 page: Earbuds > AirPods. */
+    category: 'Audio',
+    topCategory: 'Earbuds',
+    subCategory: 'AirPods',
+    imageAlt: 'Apple AirPods Pro 2 earbuds with their USB-C charging case',
+    /** Owner folder “quick look image/headphone/Apple AirPods Pro 2 (USB-C)”.
+     *  Numbered files 1-4 only: 5.png is held back at the owner's request
+     *  because it carries another company's logo (see the page report). */
+    heroImage: '/images/products/apple-airpods-pro-2-usb-c/1.webp',
+    gallery: [
+      '/images/products/apple-airpods-pro-2-usb-c/1.webp',
+      '/images/products/apple-airpods-pro-2-usb-c/2.webp',
+      '/images/products/apple-airpods-pro-2-usb-c/3.webp',
+      '/images/products/apple-airpods-pro-2-usb-c/4.webp',
+    ],
+    galleryAlts: [
+      {
+        src: '/images/products/apple-airpods-pro-2-usb-c/1.webp',
+        alt: 'White Apple AirPods Pro 2 earbuds with an open charging case',
+      },
+      {
+        src: '/images/products/apple-airpods-pro-2-usb-c/2.webp',
+        alt: 'Open white AirPods Pro 2 case and earbuds in front of their box',
+      },
+      {
+        src: '/images/products/apple-airpods-pro-2-usb-c/3.webp',
+        alt: 'Pair of white Apple AirPods Pro 2 earbuds marked left and right',
+      },
+      {
+        src: '/images/products/apple-airpods-pro-2-usb-c/4.webp',
+        alt: 'Person wearing a white Apple AirPods Pro 2 earbud at a party',
+      },
+    ],
+    views: 4100,
+    dateAdded: '2026-12-12',
+    price: 26499,
+    priceStatus: 'official',
+    priceChannel: 'official',
+    priceWarranty: 'one-year Apple Bangladesh warranty',
+    oldPrice: null,
+    priceEstimated: false,
+    status: 'available',
+    priceCheckedAt: '2026-12-12',
+    /** No retailer we opened confirms the USB-C unit in stock on 12 December
+     *  2026, and this site holds none: the offer carries no availability. */
+    omitSchemaAvailability: true,
+    priceNote:
+      'Checked on 12 December 2026. The official Apple reseller listing with the one-year Apple Bangladesh warranty is ৳26,499. Listings without that warranty run from ৳20,499 to ৳22,999 (one advertises a seven-day term), and the Lightning-cased version is a different product at a higher price. No listing marks the figure as +VAT.',
+    specSheet: {
+      basicInfo: {
+        model: 'AirPods Pro 2 (USB-C)',
+        brand: 'Apple',
+        releaseDate: 'Sep 2023',
+      },
+      display: {
+        type: 'None',
+        size: 'N/A',
+        resolution: 'N/A',
+        refreshRate: 'N/A',
+        protection: 'IP54 on the earbuds and the case',
+      },
+      performance: {
+        processor: 'Apple H2 chip, with the Apple U1 inside the case',
+        ram: 'N/A',
+        storage: 'N/A',
+        os: 'iPhone, iPad and Mac; iOS 18 for Adaptive Audio, iOS 26 for Live Translation',
+      },
+      cameraSystem: {
+        rear: 'None',
+        front: 'None',
+        features: [],
+      },
+      batteryCharging: {
+        capacity:
+          'Up to 6 hours on one charge (5.5 with Spatial Audio) and up to 30 hours with the case',
+        charging:
+          'USB-C, MagSafe, Qi and Apple Watch chargers; 5 minutes in the case gives about an hour',
+      },
+      buildDesign: {
+        dimensions:
+          'In-ear with silicone tips in XS, S, M and L; earbud 30.9 x 21.8 x 24.0mm, case 45.2 x 60.6 x 21.7mm',
+        weight: '5.3g per earbud, 50.8g case',
+        materials: 'Glossy white plastic, IP54 dust, sweat and water resistance',
+        colors: ['White'],
+      },
+      connectivity: {
+        network: 'N/A (Bluetooth only)',
+        bluetooth:
+          '5.3 — SBC and AAC; lossless only with Apple Vision Pro, and no aptX or LDAC',
+        ports: ['USB-C charging case', 'Case speaker and lanyard loop'],
+      },
+      sensors: [
+        'Skin-detect sensor',
+        'Motion accelerometer',
+        'Speech accelerometer',
+        'Dual beamforming microphones',
+        'Inward-facing microphone',
+        'Touch control on the stem',
+      ],
+      aiFeatures: [
+        'Adaptive Audio',
+        'Conversation Awareness',
+        'Personalised Volume',
+        'Loud Sound Reduction',
+        'Voice Isolation',
+        'Live Translation (iOS 26)',
+      ],
+      notableLimitations: [
+        'No lossless audio from an iPhone, iPad or Mac — only from Apple Vision Pro',
+        'Hearing Test, Hearing Aid and Hearing Protection are not listed for Bangladesh',
+        'SBC and AAC only, with no aptX or LDAC',
+        'No wired listening, even with a cable in the case',
+        'Spatial Audio with head tracking cuts the 6-hour figure to 5.5 hours',
+      ],
+    },
+  },
+
   // Every other car page lives in its own module so this catalog stays
   // readable; the objects are ordinary Product entries and behave exactly
   // like the Audi Q7 above everywhere (shop, cards, sitemap, schema).

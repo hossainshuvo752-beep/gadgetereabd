@@ -3183,6 +3183,174 @@ const guides: Record<string, QuickLookGuide> = {
     ],
   },
 
+  'apple-airpods-pro-2-usb-c': {
+    productName: 'AirPods Pro 2',
+    heading: 'AirPods Pro 2 Price in Bangladesh: Full Guide',
+    lead:
+      'The AirPods Pro 2 with the USB-C charging case is Apple’s in-ear noise-cancelling earbud built on the H2 chip, with IP54 protection on both the buds and the case, up to 6 hours of listening per charge and up to 30 hours with the case. The official Bangladesh listing that carries the one-year Apple warranty puts it at ৳26,499, while listings without that warranty sit between ৳20,499 and ৳22,999.',
+    overview: [
+      'This is the September 2023 revision of the AirPods Pro 2, the one whose case charges over USB-C instead of Lightning. The earbuds themselves are the same H2 design Apple introduced in 2022 — the change is the port, plus an IP54 rating that now covers the case as well as the buds, and the U1 chip and speaker inside the case that make Precision Finding work. It is a different product from the AirPods Pro 3 on this site, which is a later generation with its own price and its own spec page; nothing here is copied across from that page.',
+      'What the H2 chip buys is the processing: two-times better noise cancelling than the first-generation AirPods Pro by Apple’s own figure, Adaptive Audio that blends cancelling and transparency as you move, Conversation Awareness that ducks the music when you start speaking, and Personalised Volume that adjusts to your listening habits. All three of those arrived by firmware and need iOS 18 or later to appear. The rest of the package is familiar: press the stem to control playback, swipe it for volume, and let Siri or the skin-detect sensor handle the rest.',
+      'Where the model shows its age is the radio. It is Bluetooth 5.3 with SBC and AAC and nothing else — no aptX, no LDAC and no LE Audio — and the only lossless path Apple offers is 20-bit/48kHz with the Apple Vision Pro headset, not with an iPhone. For an iPhone owner that is invisible, because iOS does not use any of the missing codecs anyway. For an Android owner paying flagship money, it is the single strongest reason to look elsewhere. We have not used a review unit: every figure here comes from Apple’s published specification or from a dated Bangladesh listing.',
+    ],
+    priceSection: {
+      heading: 'AirPods Pro 2 price in Bangladesh',
+      paragraphs: [
+        'The ৳26,499 this page shows is the official-channel figure: an Apple reseller listing that states a one-year Apple Bangladesh and international warranty. That warranty is the whole difference between this price and the ones below it, and it is why the page leads with it rather than with the cheapest number on the market. When we checked on 12 December 2026 that listing showed the product out of stock, which is normal for a model Apple has superseded — the price stands as the official reference, not as a promise that a unit is on a shelf today.',
+        'Below that line sits the unofficial tier, from ৳20,499 to ৳22,999. Those pages carry no Apple Bangladesh warranty: one states none at all, one offers a seven-day term, and the rest point at a general warranty policy without naming a length. The gap of roughly ৳3,500 to ৳6,000 is what that warranty costs. Two further traps are worth knowing. Several shops sell the older Lightning-cased version alongside this one, sometimes at a higher price, so the port on the case is the thing to check. And at least one large retailer’s specification table still describes a Lightning connector and an IPX4 rating even though the product title and part number on the same page are the USB-C model.',
+        'No Bangladesh listing we opened states that its figure is +VAT or VAT-excluded, so this page adds no VAT line. Colour does not apply here in the way it does to a phone: Apple sells the AirPods Pro 2 in white only, and the retail box contains the two earbuds, the USB-C case, silicone tips in XS, S, M and L, a USB-C charging cable and the documentation. There is no mains adapter in the box.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Price', detail: '৳26,499 with the one-year Apple Bangladesh warranty' },
+      { term: 'Chip', detail: 'Apple H2, with a U1 chip and speaker in the case' },
+      { term: 'Battery', detail: 'Up to 6 hours per charge, up to 30 hours with the case' },
+      { term: 'Protection', detail: 'IP54, stated for the earbuds and the case' },
+      { term: 'Codecs', detail: 'SBC and AAC; lossless only with Apple Vision Pro' },
+      { term: 'Weight', detail: '5.3g per earbud, 50.8g case' },
+    ],
+    features: [
+      {
+        heading: 'Key features explained',
+        title: 'Noise cancelling, Adaptive Audio and what needs iOS 18',
+        body:
+          'Apple quotes the noise cancelling as up to twice that of the first-generation AirPods Pro, and publishes no decibel figure at all, so any dB number quoted for this model comes from a reviewer’s bench rather than from Apple. Three software features surround it: Adaptive Audio, which mixes cancelling and transparency continuously instead of making you pick; Conversation Awareness, which lowers the music and the background noise when it hears you start to talk; and Personalised Volume, which leans on your listening history. All three arrived by firmware and need iOS 18, iPadOS 18 or macOS Sequoia on the device they are paired to. On an older iPhone the earbuds still cancel noise and still switch modes by press-and-hold, but the adaptive behaviour does not appear.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Six hours a charge, thirty with the case',
+        body:
+          'Apple rates one charge at up to 6 hours of listening, dropping to 5.5 hours with Spatial Audio and head tracking switched on, and 4.5 hours of talk time. With the case the totals are up to 30 hours of listening and 24 hours of talking. Five minutes in the case is quoted as about an hour of listening. The case itself takes USB-C, MagSafe, any Qi charger and an Apple Watch charger, and an iPhone 15 or later can charge it in reverse. What Apple does not publish is a charging time to full or a battery capacity in mAh — the widely repeated 49.7mAh and 523mAh figures come from a certification filing, not from Apple, so this page does not treat them as specification.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Hearing features, and the ones Bangladesh cannot use',
+        body:
+          'The iOS 18 update turned the AirPods Pro 2 into a clinical-grade hearing aid in supported markets: a Hearing Test, a Hearing Aid mode and Hearing Protection, all authorised by the US FDA. The catch is the country list. Apple’s own feature-availability page does not include Bangladesh for the Hearing Test or the Hearing Aid, and it lists Hearing Protection on the Pro 2 for a small set of countries that begins with the United States and Canada and does not reach South Asia. If you are buying specifically for those features, check the current list before paying rather than assuming they will unlock here.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Live Translation, Siri and the case as a finder',
+        body:
+          'Live Translation works on the AirPods Pro 2, but it is gated three ways: an iPhone 15 Pro or later, iOS 26 with Apple Intelligence switched on, and the Translate app, and Apple notes that it is not available in every region or language. Siri, by contrast, needs nothing special — “Hey Siri” or a press-and-hold both work, and Siri can announce messages and answer calls. The case earns its place in this list for a different reason: the U1 chip plus a built-in speaker means Find My can lead you to it with Precision Finding and play a sound, and the lanyard loop lets you clip it to a bag. Losing one earbud is still the more common accident, and each bud is tracked separately.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'IP54, four tip sizes and a case that survives a pocket',
+        body:
+          'The USB-C revision was the point at which the case stopped being the unprotected part of the set: Apple now states IP54 for the earbuds and the case, which covers dust as well as splashes of water, sweat and rain. That is stricter than the IPX4 the first-generation case carried and it is why the model still makes sense for a gym bag. Fit is handled by four sizes of silicone tip — XS, S, M and L — which is one more small size than most rivals offer, and the skin-detect sensor stops playback when a bud leaves your ear. Weight is 5.3g per earbud and 50.8g for the case, and the case measures 45.2 by 60.6 by 21.7mm, so it is a pocket object rather than a bag object.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the AirPods Pro 2 — and who should skip it',
+      should: [
+        'iPhone owners who want the best-integrated noise cancelling earbuds Apple sells at this price.',
+        'People who use a mix of MagSafe, Qi and USB-C and do not want to carry a second charger.',
+        'Buyers who care about the case surviving a gym bag: IP54 now covers it, not just the buds.',
+        'Anyone who needs four ear-tip sizes to get a seal that actually holds.',
+      ],
+      skip: [
+        'Android owners: no aptX, no LDAC, no LE Audio — that budget buys more codec support elsewhere.',
+        'Anyone who wants lossless from a phone: only the Vision Pro gets it, not an iPhone.',
+        'Buyers who need the hearing-aid features: Bangladesh is not on Apple’s availability list.',
+        'Shoppers who need an official warranty receipt today: the official listing shows no stock.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the AirPods Pro 2 (USB-C)',
+      pros: [
+        'Noise cancelling rated at twice the first-generation Pro by Apple',
+        'IP54 on the earbuds and the case, not just the buds',
+        'One case that takes USB-C, MagSafe, Qi and an Apple Watch charger',
+        'H2 features including Adaptive Audio and Conversation Awareness',
+        'U1 chip, speaker and lanyard loop make the case findable',
+        'Four ear-tip sizes, including an extra-small option',
+      ],
+      cons: [
+        'SBC and AAC only — no aptX, LDAC or LE Audio',
+        'Lossless works only with Apple Vision Pro',
+        'Hearing Test and Hearing Aid are not available in Bangladesh',
+        'No wired listening, even with the case connected',
+        'The official-warranty price is roughly ৳3,500–6,000 above the import tier',
+        'Superseded by a later generation, so official stock is thin',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying the AirPods Pro 2 in Bangladesh: what to know',
+      paragraphs: [
+        'Start with the port on the case, because two products share almost the same box. The USB-C version is the 2023 revision with the IP54 case rating and the U1 finder; the Lightning version is the 2022 model, sells alongside it, and in at least one shop costs more. The word “USB-C” in the title is not enough — some specification tables on Bangladesh retail pages are copied from the older model, so read the port line and the part number, and ask the shop to confirm the case takes a USB-C cable before you pay.',
+        'Then settle the warranty question, because it is the entire price gap. The ৳26,499 figure comes with a one-year Apple Bangladesh warranty; the ৳20,499 to ৳22,999 listings come with nothing, seven days, or a policy page that names no term. Ask where a claim is handled, whether the shop or an authorised service point, and keep the box, the receipt and the serial number — Apple’s own coverage check needs the serial. A unit sealed in a box with a serial that Apple’s website does not recognise is not covered, whatever the shop says.',
+        'Finally, test the parts that fail first. Pair the earbuds to your own phone, run the fit test in settings with each tip size, switch noise cancelling on and off in a noisy doorway, cover one bud to hear the other mute, swipe the stem for volume and press once to pause. Put the case on a Qi pad and confirm it charges, then plug it into USB-C and confirm that as well. Check that Find My can play a sound from the case. Five minutes of that will find a swapped unit, a dead case speaker or a counterfeit long before you leave the shop.',
+      ],
+    },
+    sourcesChecked:
+      'Specs checked on 12 December 2026 against Apple’s AirPods Pro 2 specifications page, Apple’s AirPods identification page (A3047, A3048, A3049, introduced 2023), Apple’s feature-availability page for Hearing Test, Hearing Aid and Hearing Protection, Apple’s support note on Live Translation, the September 2023 Apple Newsroom release for the USB-C revision and independent reviews from SoundGuys and CNET. Prices checked the same day on the Bangladesh official-reseller listing (৳26,499 with a one-year Apple Bangladesh warranty) and on listings without that warranty between ৳20,499 and ৳22,999. No review unit was tested for this page.',
+    faqs: [
+      {
+        question: 'What is the AirPods Pro 2 price in Bangladesh?',
+        answer:
+          'The official-reseller listing with the one-year Apple Bangladesh warranty is ৳26,499. Listings without that warranty run from ৳20,499 to ৳22,999, one of them with a seven-day term, so the warranty is what the difference buys.',
+      },
+      {
+        question: 'How do I know I am buying the USB-C version and not the Lightning one?',
+        answer:
+          'Check the port on the case itself and the part number, not just the title. The USB-C model introduced in 2023 is A3047, A3048 and A3049; the 2022 Lightning model is A2931, A2699 and A2698. Some Bangladesh specification tables are copied from the older model, so confirm the port in person.',
+      },
+      {
+        question: 'Does the AirPods Pro 2 support lossless audio?',
+        answer:
+          'Only with Apple Vision Pro, where Apple uses a low-latency 20-bit/48kHz link. From an iPhone, iPad or Mac it streams over AAC or SBC, so there is no lossless path from those devices.',
+      },
+      {
+        question: 'How long does the AirPods Pro 2 battery last?',
+        answer:
+          'Apple rates up to 6 hours of listening on one charge, 5.5 hours with Spatial Audio and head tracking, and up to 30 hours in total with the case. Talk time is 4.5 hours per charge and 24 hours with the case.',
+      },
+      {
+        question: 'Is the AirPods Pro 2 case water resistant?',
+        answer:
+          'Yes. Apple states IP54 for the earbuds and the case in the USB-C revision, which covers dust and splashes of water, sweat and rain. The older Lightning case was rated IPX4 for the earbuds only.',
+      },
+      {
+        question: 'Can I use the hearing aid features in Bangladesh?',
+        answer:
+          'Apple’s feature-availability page does not list Bangladesh for the Hearing Test or the Hearing Aid, and its Hearing Protection list for the Pro 2 does not reach South Asia. The features are real, but they are geo-gated.',
+      },
+      {
+        question: 'Does the AirPods Pro 2 work with Android phones?',
+        answer:
+          'It pairs and plays, and press controls work, but Adaptive Audio, Conversation Awareness, Personalised Volume, Siri, Find My and the hearing features need Apple devices. Android also gets no codec benefit — the model offers only SBC and AAC.',
+      },
+      {
+        question: 'What is in the AirPods Pro 2 box?',
+        answer:
+          'The two earbuds, the USB-C charging case, silicone tips in XS, S, M and L, a USB-C charging cable and the documentation. There is no mains adapter and no cable for wired listening.',
+      },
+    ],
+    links: [
+      {
+        label: 'AirPods Pro 2 — Shop page',
+        description: 'The full Shop listing with the current price',
+        href: '/shop/apple-airpods-pro-2-usb-c',
+      },
+      {
+        label: 'Apple AirPods Pro 3 — Quick Look',
+        description: 'The later generation, with its own price and specs',
+        href: '/quick-look/apple-airpods-pro-3',
+      },
+      {
+        label: 'Sony WH-1000XM5 — Quick Look',
+        description: 'Over-ear noise cancelling instead of in-ear',
+        href: '/quick-look/sony-wh-1000xm5-wireless-headphones',
+      },
+      {
+        label: 'Anker Soundcore R50i — Quick Look',
+        description: 'True-wireless earbuds at a fraction of the price',
+        href: '/quick-look/anker-soundcore-r50i-earbuds',
+      },
+    ],
+  },
+
   'dji-osmo-action-5-pro': {
     productName: 'DJI Osmo Action 5 Pro',
     heading: 'DJI Osmo Action 5 Pro Price in Bangladesh: Full Guide',
