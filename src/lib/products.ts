@@ -5195,6 +5195,160 @@ export const products: Product[] = [
     },
   },
 
+  {
+    id: 50,
+    title: 'Anker Soundcore R50i NC',
+    seoName: 'Soundcore R50i NC',
+    h1: 'Anker Soundcore R50i NC Price in Bangladesh',
+    h1Subtitle: 'Official price, specs, colors and buying notes in BDT',
+    /** Earbuds > Bluetooth Earbuds, the branch the plain R50i page uses. */
+    category: 'Audio',
+    topCategory: 'Earbuds',
+    subCategory: 'Bluetooth Earbuds',
+    imageAlt: 'Anker Soundcore R50i NC noise-cancelling earbuds and case',
+    /** Owner folder “quick look image/headphone/Anker Soundcore R50i NC” holds
+     *  ONE file per colour and no numbered set, so the flat gallery below is
+     *  those same five files in colour order (black, blue, green, pink,
+     *  white). Owner decision: the page opens on the first colour, Black,
+     *  exactly like the plain R50i page — no Default chip. */
+    heroImage: '/images/products/anker-soundcore-r50i-nc/1.webp',
+    gallery: [
+      '/images/products/anker-soundcore-r50i-nc/1.webp',
+      '/images/products/anker-soundcore-r50i-nc/2.webp',
+      '/images/products/anker-soundcore-r50i-nc/3.webp',
+      '/images/products/anker-soundcore-r50i-nc/4.webp',
+      '/images/products/anker-soundcore-r50i-nc/5.webp',
+    ],
+    colorImages: [
+      {
+        color: 'Black',
+        images: ['/images/products/anker-soundcore-r50i-nc/black/1.webp'],
+      },
+      {
+        color: 'Blue',
+        images: ['/images/products/anker-soundcore-r50i-nc/blue/1.webp'],
+      },
+      {
+        color: 'Green',
+        images: ['/images/products/anker-soundcore-r50i-nc/green/1.webp'],
+      },
+      {
+        color: 'Pink',
+        images: ['/images/products/anker-soundcore-r50i-nc/pink/1.webp'],
+      },
+      {
+        color: 'White',
+        images: ['/images/products/anker-soundcore-r50i-nc/white/1.webp'],
+      },
+    ],
+    galleryAlts: [
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/1.webp',
+        alt: 'Black Anker Soundcore R50i NC earbuds with the case below them',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/2.webp',
+        alt: 'Blue Anker Soundcore R50i NC earbuds with the case below them',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/3.webp',
+        alt: 'Green Anker Soundcore R50i NC earbuds with the case below them',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/4.webp',
+        alt: 'Pink Anker Soundcore R50i NC earbuds with the case below them',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/5.webp',
+        alt: 'White Anker Soundcore R50i NC earbuds with the case below them',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/black/1.webp',
+        alt: 'Black Anker Soundcore R50i NC earbuds above their closed charging case',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/blue/1.webp',
+        alt: 'Blue Anker Soundcore R50i NC earbuds above their closed charging case',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/green/1.webp',
+        alt: 'Green Anker Soundcore R50i NC earbuds above their closed charging case',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/pink/1.webp',
+        alt: 'Pink Anker Soundcore R50i NC earbuds above their closed charging case',
+      },
+      {
+        src: '/images/products/anker-soundcore-r50i-nc/white/1.webp',
+        alt: 'White Anker Soundcore R50i NC earbuds above their closed charging case',
+      },
+    ],
+    views: 1400,
+    dateAdded: '2026-12-12',
+    price: 2550,
+    priceStatus: 'official',
+    priceChannel: 'official',
+    priceWarranty: '18-month warranty',
+    oldPrice: null,
+    priceEstimated: false,
+    status: 'available',
+    priceCheckedAt: '2026-12-12',
+    /** This site holds no stock: the offer carries no availability value. */
+    omitSchemaAvailability: true,
+    priceNote:
+      'Checked on 12 December 2026. Three large retailers with the 18-month warranty list ৳2,530, ৳2,549 and ৳2,550, a fourth lists ৳2,599, and the official Anker Bangladesh store asks ৳2,890 to ৳2,990. None of the listings marks the figure as +VAT.',
+    specSheet: {
+      basicInfo: {
+        model: 'A3959',
+        brand: 'Anker (Soundcore)',
+        releaseDate: '2024',
+      },
+      display: {
+        type: 'None',
+        size: 'N/A',
+        resolution: 'N/A',
+        refreshRate: 'N/A',
+        protection: 'IP54 on the earbuds only; the case is not rated',
+      },
+      performance: {
+        processor: 'None published by Soundcore',
+        ram: 'N/A',
+        storage: 'N/A',
+        os: 'Soundcore app (iOS and Android)',
+      },
+      cameraSystem: {
+        rear: 'None',
+        front: 'None',
+        features: [],
+      },
+      batteryCharging: {
+        capacity:
+          '700mAh case; up to 10 hours per charge and 45 hours in total (ANC off), 7 and 30 hours with ANC on',
+        charging: 'USB-C only, no wireless charging; about 1 hour for the buds, 10 minutes gives 2 hours',
+      },
+      buildDesign: {
+        dimensions: 'In-ear with a stem; the charging case doubles as a phone stand',
+        weight: 'About 4.3g per earbud on Soundcore’s own comparison table',
+        materials: 'Plastic, IP54 on the earbuds',
+        colors: ['Black', 'White', 'Blue', 'Pink', 'Green'],
+      },
+      connectivity: {
+        network: 'N/A (Bluetooth only)',
+        bluetooth: '5.4 — SBC and AAC; two devices connected at once',
+        ports: ['USB-C (charging only)'],
+      },
+      sensors: ['Four microphones, two per earbud', 'Touch controls'],
+      aiFeatures: ['Adaptive ANC', 'AI call noise reduction'],
+      notableLimitations: [
+        'No volume control on the earbuds themselves',
+        'No wireless charging',
+        'The charging case has no IP rating',
+        'No LDAC and no aptX',
+        'Anker Bangladesh lists IPX5 and 40 hours, against Soundcore’s own IP54 and 45 hours',
+      ],
+    },
+  },
+
   // Every other car page lives in its own module so this catalog stays
   // readable; the objects are ordinary Product entries and behave exactly
   // like the Audi Q7 above everywhere (shop, cards, sitemap, schema).

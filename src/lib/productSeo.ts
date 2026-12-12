@@ -308,6 +308,12 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     titleOverride: 'Samsung Galaxy Buds3 Pro Price in Bangladesh | Jupiter BD',
     descriptionTail: '7 hours with ANC, 30 hours with the case, imports only.',
   },
+  'anker-soundcore-r50i-nc': {
+    shopSpecs: '42 dB ANC, 10mm drivers, 18-month warranty',
+    quickLookSpecs: '42 dB ANC, 10mm drivers, up to 45 hours',
+    titleOverride: 'Anker Soundcore R50i NC Price in Bangladesh | Jupiter BD',
+    descriptionTail: '18-month warranty, IP54 earbuds, no volume buttons.',
+  },
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
     quickLookSpecs: 'RDNA 2 GPU at 10.28 TFLOPs, 1TB SSD',

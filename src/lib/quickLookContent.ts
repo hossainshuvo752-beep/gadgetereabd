@@ -4018,6 +4018,174 @@ const guides: Record<string, QuickLookGuide> = {
     ],
   },
 
+  'anker-soundcore-r50i-nc': {
+    productName: 'Anker Soundcore R50i NC',
+    heading: 'Anker Soundcore R50i NC Price in Bangladesh: Full Guide',
+    lead:
+      'The Anker Soundcore R50i NC is the noise-cancelling version of the R50i: a 10mm driver per earbud, adaptive ANC rated at up to 42dB, Bluetooth 5.4, IP54 on the buds and up to 45 hours of playback with the case. Three large Bangladesh retailers list it at about ৳2,550 with an 18-month warranty.',
+    overview: [
+      'The R50i NC is the same family as the plain R50i that this site already covers, and the suffix is the whole difference: this one adds active noise cancelling, a transparency mode and a slightly larger case that doubles as a phone stand. The driver stays at 10mm, the codecs stay at SBC and AAC, and the app is the same Soundcore app. If you already know the R50i, you know the shape of this product.',
+      'What the NC adds is worth the extra money in this bracket. Soundcore rates the cancelling at up to 42dB, with an adaptive mode that adjusts itself plus manual low, medium and maximum levels and three scene presets for transport, indoor and outdoor. Four microphones — two per earbud — handle calls with AI noise reduction, and the earbuds hold two devices at once, which is unusual near ৳2,500.',
+      'The compromises are the ones you would predict at this price. There is no volume control on the earbuds, so volume lives on the phone. There is no wireless charging. Only the buds are IP rated; the case is not. And the local Anker page states IPX5 and 40 hours for this model, while Soundcore’s own global specification says IP54 and 45 hours — this page follows Soundcore and flags the difference rather than quietly picking one. We have not used a review unit: everything here comes from Soundcore’s published specification or from a dated Bangladesh listing.',
+    ],
+    priceSection: {
+      heading: 'Soundcore R50i NC price in Bangladesh',
+      paragraphs: [
+        'The ৳2,550 on this page is what one of the largest Bangladesh retailers charges, with an 18-month warranty and a ৳2,770 regular price beside it. Two other big retailers are within ৳20 — ৳2,530 at one and ৳2,549 at the other — so the market at this level is genuinely settled. A fourth lists ৳2,599 with the same term.',
+        'Above that sits the official Anker Bangladesh store, at ৳2,890 to ৳2,990 depending on colour. That is roughly ৳350 to ৳450 more for the same 18-month warranty, so the premium buys the distributor’s own channel rather than a longer term. At the bottom, a handful of smaller shops list ৳2,350 to ৳2,490 with the same warranty; those are worth checking but not worth a trip across the city for ৳100.',
+        'No listing marks its figure as +VAT or VAT-excluded, so no VAT line appears here. Colour does not change the price at the big retailers — Black, White, Blue, Pink and Green are all quoted at the same number, although the official store varies by colour. The box contains the earbuds, the case, ear tips in S, M and L, a USB-C cable and the paperwork, which makes it one of the few products in this bracket that still ships with a cable.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Price', detail: '৳2,550 with the 18-month warranty' },
+      { term: 'Noise cancelling', detail: 'Adaptive ANC rated at up to 42dB, plus transparency' },
+      { term: 'Battery', detail: '10 hours a charge, 45 hours with the case, ANC off' },
+      { term: 'Codecs', detail: 'SBC and AAC only' },
+      { term: 'Protection', detail: 'IP54 on the earbuds; the case is not rated' },
+      { term: 'Connection', detail: 'Bluetooth 5.4 with two devices at once' },
+    ],
+    features: [
+      {
+        heading: 'Key features explained',
+        title: '42 dB of cancelling, adaptive or manual',
+        body:
+          'Soundcore rates the R50i NC at up to 42dB of noise cancelling with an adaptive mode that continuously adjusts to the surroundings. The app also exposes manual low, medium and maximum levels plus three scene presets — transport, indoor and outdoor — which is more control than most earbuds at twice this price offer. Transparency is included and lets outside sound in without removing the buds. The number to keep in mind is that 42dB is a manufacturer figure for the hardware, not a measurement on a Dhaka bus; treat it as the ceiling. Four microphones, two per earbud, carry the call side with Soundcore’s AI noise reduction.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Ten hours a charge, forty-five with the case',
+        body:
+          'The case holds 700mAh and Soundcore rates the earbuds at up to 10 hours per charge and 45 hours in total with cancelling off, falling to 7 and 30 hours with it on. Those are strong numbers for the price and they are the main reason to pick this over a cheaper pair: 30 hours with cancelling running means about four full charges from the case. Charging is USB-C only, with about an hour for the earbuds and two and a half hours for the case, and ten minutes is quoted as two hours of playback. There is no wireless charging, and unlike some rivals in this bracket the box still includes a USB-C cable.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'The case as a phone stand, and the missing volume control',
+        body:
+          'The case is the part of this product people notice second: it opens to form a stand that holds a phone upright, which is genuinely useful for video on a desk or a train tray. The earbuds themselves have a stem and take touch gestures for play, pause, track skipping, calls and the noise modes. What they do not have is volume control — there is no gesture for it and no button, so volume lives on the phone. That is the single most common complaint about this model and it is worth deciding whether it bothers you before you buy, because there is no app setting that adds it.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'IP54, and the local spec sheet that disagrees',
+        body:
+          'Soundcore’s global specification for the R50i NC gives IP54 on the earbuds and does not rate the case. Anker’s Bangladesh distributor page states IPX5 and a total of 40 hours instead, and several local retailers have copied that text. Both cannot be right. This page follows Soundcore’s own global figure — IP54 and 45 hours — because that is the manufacturer’s primary specification, and notes the local discrepancy rather than pretending it does not exist. Either way the practical advice is the same: the buds tolerate sweat and splashes, the case does not, and neither is designed for swimming or a downpour.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'What the Soundcore app adds',
+        body:
+          'The Soundcore app is where most of the product lives once it is out of the box: 22 equaliser presets plus a custom curve, the ANC levels and scene presets, a 3D surround effect, touch-gesture remapping, a toggle for the two-device connection, a fit test, Find Device and firmware updates. It also carries white noise and a gaming mode with reduced latency. None of it is required to use the earbuds — they work as a plain Bluetooth headset without the app — but the fit test and the equaliser are the two screens worth opening on day one, and the firmware update is worth running before you decide you do not like the sound.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Soundcore R50i NC — and who should skip it',
+      should: [
+        'Commuters who want real noise cancelling for about ৳2,500.',
+        'Buyers who want an 18-month warranty rather than a seven-day window.',
+        'Anyone who wants to hold a phone and a laptop connected at the same time.',
+        'People who watch video on a phone: the case works as a stand.',
+      ],
+      skip: [
+        'Anyone who changes volume often from the earbuds — there is no gesture for it.',
+        'Buyers who want LDAC or aptX: this model offers SBC and AAC only.',
+        'People who need a case that survives rain: it is not IP rated.',
+        'Shoppers expecting wireless charging at this price: there is none.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Soundcore R50i NC',
+      pros: [
+        'Adaptive ANC up to 42dB with manual levels and scene presets',
+        '10 hours a charge and 45 hours with the case, ANC off',
+        'Two devices connected at once over Bluetooth 5.4',
+        'IP54 on the earbuds',
+        '18-month warranty at ৳2,550, which is unusual in this bracket',
+        'The case doubles as a phone stand, and a USB-C cable is included',
+      ],
+      cons: [
+        'No volume control on the earbuds at all',
+        'No wireless charging',
+        'The charging case has no IP rating',
+        'SBC and AAC only',
+        'Anker Bangladesh’s own page quotes IPX5 and 40 hours, which contradicts Soundcore',
+        'The earbud weight is not published consistently',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying the Soundcore R50i NC in Bangladesh: what to know',
+      paragraphs: [
+        'First, make sure it is the NC. The plain R50i sells for about ৳1,570 to ৳1,690 at the same retailers and looks almost identical in a photograph; the difference is the noise cancelling and roughly ৳900. One large retailer’s own listing for the NC still shows plain R50i specification bullets — 30 hours, two microphones, IPX5 — so check the model number, A3959, on the box rather than the pictures or the bullet points.',
+        'Second, compare like with like on the warranty. The ৳2,530 to ৳2,599 listings all advertise 18 months and one of them requires the box and accessories for a claim. The official Anker store asks ৳2,890 to ৳2,990 for the same term. Neither is wrong; one is simply a distributor price. What is worth avoiding is a much cheaper listing with a seven-day window and no 18-month term.',
+        'Third, test it properly. Pair the buds, open the Soundcore app and confirm the model appears, run the fit test with the medium tips and try the small and large pair, then switch through adaptive ANC, the manual maximum level and transparency in a doorway. Hold two fingers over each bud in turn to check both are working, and try the case as a phone stand with your own phone so you know whether it holds. Finally, leave them on charge for the firmware update before judging the sound.',
+      ],
+    },
+    sourcesChecked:
+      'Specs checked on 12 December 2026 against Soundcore’s own global R50i NC specification and comparison pages, Anker Bangladesh’s distributor page for the model, and independent reviews covering the ANC levels, scene presets and app controls. Prices checked the same day on three Bangladesh retailers at ৳2,530, ৳2,549 and ৳2,550 with the 18-month warranty, a fourth at ৳2,599, and the official Anker Bangladesh store at ৳2,890 to ৳2,990. No review unit was tested for this page.',
+    faqs: [
+      {
+        question: 'What is the Anker Soundcore R50i NC price in Bangladesh?',
+        answer:
+          'Three large retailers list it at ৳2,530, ৳2,549 and ৳2,550 with an 18-month warranty, and a fourth at ৳2,599. The official Anker Bangladesh store asks ৳2,890 to ৳2,990.',
+      },
+      {
+        question: 'How is the R50i NC different from the plain Soundcore R50i?',
+        answer:
+          'The NC adds active noise cancelling rated at up to 42dB, a transparency mode and a larger case that doubles as a phone stand. The plain R50i has no ANC and sells for about ৳900 less.',
+      },
+      {
+        question: 'Does the R50i NC have volume controls on the earbuds?',
+        answer:
+          'No. There is no volume gesture and no button on either earbud, so volume has to be changed on the phone. The touch controls cover play, pause, tracks, calls and the noise modes only.',
+      },
+      {
+        question: 'How long does the Soundcore R50i NC battery last?',
+        answer:
+          'Soundcore rates 10 hours per charge and 45 hours with the case with cancelling off, or 7 and 30 hours with it on. Ten minutes of charging is quoted as two hours of playback.',
+      },
+      {
+        question: 'Is it IP54 or IPX5?',
+        answer:
+          'Soundcore’s global specification says IP54 on the earbuds. Anker Bangladesh’s distributor page says IPX5 and 40 hours instead, and local retailers copied that. This page follows Soundcore, and neither rating covers the charging case.',
+      },
+      {
+        question: 'Can I connect two devices at once?',
+        answer:
+          'Yes. The R50i NC keeps two devices connected over Bluetooth 5.4, and the Soundcore app has a toggle for the dual connection if you want to turn it off.',
+      },
+      {
+        question: 'Does the case charge wirelessly?',
+        answer:
+          'No. The case charges over USB-C only, and a USB-C cable is included in the box along with ear tips in three sizes.',
+      },
+      {
+        question: 'What warranty do I get in Bangladesh?',
+        answer:
+          'The mainstream retailers advertise 18 months, and one requires the box and accessories for a claim. The official Anker store quotes the same 18 months at a higher price.',
+      },
+    ],
+    links: [
+      {
+        label: 'Anker Soundcore R50i NC — Shop page',
+        description: 'The full Shop listing with the current price',
+        href: '/shop/anker-soundcore-r50i-nc',
+      },
+      {
+        label: 'Anker Soundcore R50i — Quick Look',
+        description: 'The same family without noise cancelling',
+        href: '/quick-look/anker-soundcore-r50i-earbuds',
+      },
+      {
+        label: 'Redmi Buds 6 Play — Quick Look',
+        description: 'Cheaper earbuds with a 36-hour battery and no ANC',
+        href: '/quick-look/redmi-buds-6-play',
+      },
+      {
+        label: 'CMF Buds Pro 2 — Quick Look',
+        description: 'Step up to LDAC and 50 dB of cancelling',
+        href: '/quick-look/cmf-buds-pro-2',
+      },
+    ],
+  },
+
   'dji-osmo-action-5-pro': {
     productName: 'DJI Osmo Action 5 Pro',
     heading: 'DJI Osmo Action 5 Pro Price in Bangladesh: Full Guide',
