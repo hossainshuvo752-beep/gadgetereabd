@@ -306,7 +306,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     shopSpecs: 'adaptive ANC, 24-bit audio, IP57',
     quickLookSpecs: 'adaptive ANC, IP57, 24-bit audio',
     titleOverride: 'Samsung Galaxy Buds3 Pro Price in Bangladesh | Jupiter BD',
-    descriptionTail: '7 hours with ANC and 30 hours with the case.',
+    descriptionTail: '7 hours with ANC, 30 hours with the case, imports only.',
   },
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
