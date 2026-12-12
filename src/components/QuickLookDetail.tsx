@@ -268,7 +268,12 @@ const QuickLookDetail: React.FC<{
   // meaningful to select) and the flat gallery shows instead.
   const colorImages = (version ? version.colorImages : product.colorImages) ?? [];
   const showColorSwatches = colorImages.length > 0;
-  const [activeColor, setActiveColor] = useState(0);
+  // `null` = the DEFAULT (numbered) gallery is showing. Only a product that
+  // opts in with `defaultGalleryFirst` starts here; every other product starts
+  // on its first colour, exactly as before.
+  const [activeColor, setActiveColor] = useState<number | null>(
+    product.defaultGalleryFirst && colorImages.length > 0 ? null : 0
+  );
   const [activeStorage, setActiveStorage] = useState(0);
   // Deep link: /quick-look/<slug>?version=china opens on that version. Read on
   // the client (window.location) so the route stays statically rendered and
@@ -278,15 +283,22 @@ const QuickLookDetail: React.FC<{
     const requested = versionOf(product, new URLSearchParams(window.location.search).get('version'));
     if (requested && requested.id !== activeVersionId) {
       setActiveVersionId(requested.id);
-      setActiveColor(0);
+      setActiveColor(product.defaultGalleryFirst ? null : 0);
       setActiveStorage(0);
       setActiveImage(0);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   // While a color is selected, that color's images REPLACE the flat gallery.
+  // Products with `defaultGalleryFirst` keep the numbered gallery as a state of
+  // its own: clicking the active colour again (or the Default chip) returns to
+  // it. Without the flag `activeColor` is always numeric and this is false, so
+  // every existing page behaves byte for byte as before.
+  const showingDefaultGallery = showColorSwatches && activeColor === null;
   const activeGallery: string[] =
-    showColorSwatches ? colorImages[activeColor]?.images ?? galleryImages : galleryImages;
+    showColorSwatches && !showingDefaultGallery
+      ? colorImages[activeColor as number]?.images ?? galleryImages
+      : galleryImages;
   // Keeps prev/next + display consistent even if state ever overshoots.
   const activeIdx = activeGallery.length > 0 ? activeImage % activeGallery.length : 0;
 
@@ -363,15 +375,15 @@ const QuickLookDetail: React.FC<{
   // priced storage options and, through `spec` above, its differing specs.
   const switchVersion = (id: string) => {
     setActiveVersionId(id);
-    setActiveColor(0);
+    setActiveColor(product.defaultGalleryFirst ? null : 0);
     setActiveStorage(0);
     setActivePurchase(0);
     setActiveImage(0);
   };
 
   // Keep the color selection inside bounds (defensive; no render-phase setState).
-  const safeActiveColor = showColorSwatches
-    ? Math.min(activeColor, colorImages.length - 1)
+  const safeActiveColor = showColorSwatches && !showingDefaultGallery
+    ? Math.min(activeColor as number, colorImages.length - 1)
     : 0;
   // Alt label for a gallery image: the colour, plus the VERSION when this
   // product has versions, so every gallery/thumbnail/lightbox alt names both
@@ -379,7 +391,8 @@ const QuickLookDetail: React.FC<{
   // colour alone — byte-identical alt text to before this change.
   const galleryVariantLabel = (color?: string) =>
     color ? `${color}${version ? ` (${version.shortLabel} version)` : ''}` : undefined;
-  const activeColorName = showColorSwatches ? colorImages[safeActiveColor]?.color : undefined;
+  const activeColorName =
+    showColorSwatches && !showingDefaultGallery ? colorImages[safeActiveColor]?.color : undefined;
   // Amazon-style "see all" lightbox for galleries with more than MAX_THUMBS images.
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const MAX_THUMBS = 3;
@@ -426,9 +439,10 @@ const QuickLookDetail: React.FC<{
     carVariants.length > 1;
 
   const selectedVariant = (() => {
-    const chosenColor = showColorSwatches
-      ? colorImages[safeActiveColor]?.color ?? 'Standard'
-      : 'Standard';
+    const chosenColor =
+      showColorSwatches && !showingDefaultGallery
+        ? colorImages[safeActiveColor]?.color ?? 'Standard'
+        : 'Standard';
     const chosenStorage = storageOptions[activeStorage] ?? '';
     const chosenPackage = purchaseOptions[activePurchase] ?? '';
     return (
@@ -548,7 +562,7 @@ const QuickLookDetail: React.FC<{
                       >
                         <Image
                           src={img}
-                          alt={productGalleryAlt(product, i, activeGallery.length, galleryVariantLabel(colorImages[safeActiveColor]?.color), img)}
+                          alt={productGalleryAlt(product, i, activeGallery.length, galleryVariantLabel(activeColorName), img)}
                           fill
                           /* w-16 on phones, w-20 from md — declared 80px
                              made DPR-2 phones fetch the 256px variant for a
@@ -794,20 +808,41 @@ const QuickLookDetail: React.FC<{
                   {showColorSwatches && (
                     <div>
                       <div className="text-sm font-medium text-text-body mb-2">
-                        Color: <span className="text-text-heading">{colorImages[safeActiveColor]?.color}</span>
+                        Color: <span className="text-text-heading">{activeColorName ?? 'Default'}</span>
                       </div>
                       <div className="flex items-center gap-2.5">
+                        {/* "Default" = the numbered gallery. Rendered only for a
+                            product that opted into it (defaultGalleryFirst). */}
+                        {product.defaultGalleryFirst && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setActiveColor(null);
+                              setActiveImage(0);
+                            }}
+                            aria-pressed={showingDefaultGallery}
+                            aria-label="Default images"
+                            title="Default images"
+                            className={`px-2.5 h-8 rounded-full border text-xs font-medium transition-colors ${
+                              showingDefaultGallery
+                                ? 'border-accent text-accent-hover bg-accent/10 font-semibold'
+                                : 'border-text-heading/20 text-text-body hover:border-accent/50'
+                            }`}
+                          >
+                            Default
+                          </button>
+                        )}
                         {colorImages.map((ci, i) => (
                           <button
                             key={ci.color}
                             aria-label={ci.color}
                             title={ci.color}
                             onClick={() => {
-                              setActiveColor(i);
+                              setActiveColor(activeColor === i ? null : i);
                               setActiveImage(0); // restart on the new color's hero
                             }}
                             className={`w-8 h-8 rounded-full border-2 transition-all hover:scale-110 ${
-                              safeActiveColor === i
+                              !showingDefaultGallery && safeActiveColor === i
                                 ? 'border-accent scale-110'
                                 : 'border-text-heading/10 hover:border-text-heading/40'
                             }`}
@@ -1088,7 +1123,7 @@ const QuickLookDetail: React.FC<{
       {lightboxOpen && activeGallery.length > 0 && (
         <LightboxGallery
           images={activeGallery}
-          alts={activeGallery.map((img, i) => productGalleryAlt(product, i, activeGallery.length, galleryVariantLabel(colorImages[safeActiveColor]?.color), img))}
+          alts={activeGallery.map((img, i) => productGalleryAlt(product, i, activeGallery.length, galleryVariantLabel(activeColorName), img))}
           ariaLabelBase={product.title}
           initialIndex={activeIdx}
           onClose={() => setLightboxOpen(false)}

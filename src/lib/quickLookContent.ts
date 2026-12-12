@@ -3015,6 +3015,174 @@ const guides: Record<string, QuickLookGuide> = {
     ],
   },
 
+  'jbl-tune-520bt-wireless-on-ear-headphones': {
+    productName: 'JBL Tune 520BT',
+    heading: 'JBL Tune 520BT Price in Bangladesh: Full Guide',
+    lead:
+      'The JBL Tune 520BT is a wireless on-ear headphone with 33mm dynamic drivers, Bluetooth 5.3, multipoint for two devices and up to 57 hours of playback per charge. Listings that carry the six-month warranty put it at \u09f34,500 in Bangladesh, with marketplace sellers asking from about \u09f33,640 and one shop listing \u09f34,890.',
+    overview: [
+      'The Tune 520BT sits at the entry of JBL\u2019s TUNE line: an on-ear headphone made of plastic, weighing 157g, with a padded headband and soft ear cushions, and a hinge that lets the cups fold flat into the headband. It replaced the Tune 510BT, which JBL rated at up to 40 hours and did not put on its app; the 520BT doubles down on battery and adds the JBL Headphones app. Everything else about the formula is unchanged, including what it deliberately leaves out: there is no active noise cancelling, no wired listening, no carry case and no water or dust rating.',
+      'That combination is what the price buys. In this bracket the Tune 520BT competes on runtime and on the fact that it is a real JBL product with a local warranty rather than an unbranded lookalike. Buyers who need silence on a bus, or who want to plug into a laptop headphone jack, are looking at a different product — the omissions are the reason the number stays at four figures.',
+      'This guide covers what JBL actually publishes for the model, how the 57-hour figure should be read, what the app adds, where the Bangladesh price sits across official-warranty and marketplace listings, and what to check in a shop before paying. We have not used a review unit: every figure here comes from JBL\u2019s own documentation or from a dated Bangladesh listing.',
+    ],
+    priceSection: {
+      heading: 'JBL Tune 520BT price in Bangladesh',
+      paragraphs: [
+        'The figure this page shows, \u09f34,500, is the current price at a large Bangladesh retailer whose listing carries the six-month warranty; the same page shows a regular price of \u09f34,880, so the \u09f34,500 is a discount from it rather than a permanent list price. Three other shops with the same six-month term were at \u09f34,199, \u09f34,299 and \u09f34,300 on 12 December 2026, and a fifth listed \u09f34,500. Treat the difference as shopping margin, not as a different product: the model, the box contents and the warranty length are the same.',
+        'Below that cluster sits a second tier of marketplace listings from \u09f33,640 to \u09f33,990. Those pages advertise replacement windows measured in days — seven or fourteen — rather than a six-month warranty, which is the practical difference a buyer is paying for in the upper tier. At the other end, one shop lists \u09f34,890, close to the regular price the first retailer started from.',
+        'None of the listings we opened marks the figure as \u201c+VAT\u201d or as VAT-excluded, so no VAT line is added to this page. Colour does not change the price either: black, blue, purple and white are the four colours JBL lists for the model, and every listing that names a colour quotes the same number. What the price does not include is a case, a mains adapter or a 3.5mm cable — the box is the headphone, a USB-C charging cable, the warranty sheet and a quick-start guide.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Price', detail: '\u09f34,500 at official-warranty listings (regular \u09f34,880)' },
+      { term: 'Battery', detail: '450mAh; up to 57 hours of playback, about 2 hours to charge' },
+      { term: 'Connection', detail: 'Bluetooth 5.3, SBC and AAC, multipoint for two devices' },
+      { term: 'Weight', detail: '157g, on-ear, foldable' },
+      { term: 'Warranty', detail: 'Six months on the listings this page prices from' },
+      { term: 'Colours', detail: 'Black, Blue, Purple, White' },
+    ],
+    features: [
+      {
+        heading: 'Key features explained',
+        title: '57 hours on a charge, and five minutes for three more',
+        body:
+          'JBL rates the Tune 520BT at up to 57 hours of music playback from its 450mAh lithium-ion cell, with a full charge taking about two hours over USB-C. The useful number for daily life is the quick-charge claim: five minutes plugged in is quoted as three more hours of listening, which is the figure that decides whether a forgotten charge ruins a commute. Two points keep the 57 hours honest. It is a maximum measured at a moderate volume, and it is the only runtime JBL publishes — there is no separate figure for calls or for a louder setting, so plan around something below 57 if you listen at high volume. The charging port is USB-C, but the cable is the only thing in the box: no adapter is included, and any phone charger you already own will do the job.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Bluetooth 5.3, multipoint and Google Fast Pair',
+        body:
+          'The radio is Bluetooth 5.3 with the standard HFP, AVRCP and A2DP profiles, and the codec list is SBC and AAC — no aptX, no LDAC and no hi-res certification of any kind on this model. AAC is the codec an iPhone uses, so Apple phones get their normal path; Android phones fall back to SBC unless the manufacturer supports AAC. Multipoint is the feature that matters most day to day: the headphone holds two devices at once and switches between them, so a call on the phone interrupts audio from a laptop without re-pairing. Google Fast Pair is supported as well, which shortens the first pairing on Android. What is missing is the wired fallback: there is no 3.5mm socket, so the headphone cannot be used with a cable, with an in-flight entertainment system, or with a flat battery.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'The JBL Headphones app does the tuning',
+        body:
+          'The 520BT is the generation where JBL moved the TUNE line onto its app, and that is the difference from the 510BT it replaced. The JBL Headphones app (iOS and Android) carries the equaliser, spoken voice prompts in a chosen language, Voice Aware, the smart audio modes and an auto power-off setting. Without the app the headphone still works as a plain Bluetooth headset; with it, the sound can be shaped and the settings persist on the device. Nothing about the app requires an account for the equaliser to function, and it is the simplest way to confirm a unit is genuine, because a counterfeit will not appear in it. Install it before you pay if you are buying in person.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Calls, Voice Aware and the 85dB limiter',
+        body:
+          'JBL fits one microphone and markets the call side as hands-free with Voice Aware: your own voice is mixed back into the earcups so you do not shout while talking. The buttons on the right cup handle play, volume and the multi-function key, which also wakes Siri or Google Assistant on the connected phone. In the app there is a volume limiter that caps output at 85dB — a setting aimed at long listening sessions, and one that has to be switched on deliberately rather than being a default. The microphone is a single unit rather than an array, so calls are the weakest part of the package: fine in a quiet room, less so on a roadside.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'No ANC and no wired mode: the two omissions that define it',
+        body:
+          'There is no active noise cancelling, and no passive isolation claim beyond what the cushions do. On a Dhaka bus or beside a road, that means turning the volume up — which is exactly what the 85dB limiter exists to discourage. The second omission is the 3.5mm jack: the 520BT is Bluetooth-only, so there is no way to listen when the battery is empty and no way to use it with a device that has no Bluetooth. For buyers who mostly sit at a desk with a laptop, that is a real limitation; for buyers who want a light headphone for music and calls from a phone, it is irrelevant. JBL also publishes no IP rating for the model, so sweat and rain are not covered in any formal way.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the JBL Tune 520BT — and who should skip it',
+      should: [
+        'Buyers who want the longest runtime they can get near \u09f34,500: 57 hours is the headline number here.',
+        'People who move between a phone and a laptop all day: multipoint holds both at once.',
+        'Anyone who wants a genuine JBL with a six-month local warranty rather than an unbranded lookalike.',
+        'Listeners who prefer on-ear cups and a 157g headphone that folds flat for a bag.',
+      ],
+      skip: [
+        'Commuters who need noise cancelling: there is none, and passive isolation is all the cushions give.',
+        'Buyers who want wired listening, or a fallback when the battery runs out: there is no 3.5mm jack.',
+        'Android users who want aptX or LDAC: the codec list stops at SBC and AAC.',
+        'Anyone who needs water or dust protection: JBL publishes no IP rating for this model.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the JBL Tune 520BT',
+      pros: [
+        'Up to 57 hours of playback from one charge',
+        'Five minutes of charging quoted as three more hours of listening',
+        'Bluetooth 5.3 with multipoint for two devices and Google Fast Pair',
+        'JBL Headphones app with equaliser, voice prompts and an 85dB limiter',
+        '157g, on-ear, and folds flat into the headband',
+        'Six-month warranty on the listings this page prices from',
+      ],
+      cons: [
+        'No active noise cancelling at all',
+        'No 3.5mm jack, so no wired use and no listening on an empty battery',
+        'SBC and AAC codecs only, with no aptX or LDAC',
+        'Single microphone — calls are the weak point',
+        'No carry case, no adapter and no audio cable in the box',
+        'No IP rating for water or dust',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying the Tune 520BT in Bangladesh: what to know',
+      paragraphs: [
+        'The first thing to settle is the warranty, because it explains most of the price spread. The listings at \u09f34,199 to \u09f34,500 advertise a six-month term, and the marketplace pages from \u09f33,640 to \u09f33,990 advertise a replacement window of seven or fourteen days instead. Those are different products in practice even though the box looks the same, so compare the warranty line before comparing the number. Ask where a claim is handled — at the shop or at a service point — and keep the box and the receipt, because the six-month term is normally claimed with both.',
+        'The second thing is authenticity, which matters more at this price than at any other. The Tune 520BT shape is widely copied, and a clone will look convincing in a photo. The test that settles it is the JBL Headphones app: a genuine unit appears in it, reports its firmware and battery, and accepts equaliser changes. Do that before paying rather than after. Check the box for the JBL hologram and the model number, confirm all four colours are sold at the same price so a \u201cpremium colour\u201d surcharge is a red flag, and make sure the USB-C port sits flush and charges.',
+        'Finally, test the parts you will actually use. Pair it with your own phone, connect a second device to confirm multipoint switches, run through two equaliser presets so you can hear the app working, press the multi-function key to wake the voice assistant, and fold and unfold the hinge once to feel that it returns cleanly. Check that the earcups swivel evenly and that the padding is not creased. None of that needs a quiet room or any special tool, and it takes about five minutes in a shop.',
+      ],
+    },
+    sourcesChecked:
+      'Specs checked on 12 December 2026 against JBL\u2019s own Tune 520BT support page and specification sheet, JBL\u2019s product page for the model, Harman\u2019s Japanese launch release of 2 March 2023 (driver size, colour list, 57-hour claim and the 510BT comparison) and an independent launch report for the SBC/AAC codec list. Prices checked the same day on Bangladesh retailer listings with the six-month warranty (\u09f34,199 to \u09f34,500), marketplace listings from \u09f33,640 to \u09f33,990, and one listing at \u09f34,890. No review unit was tested for this page.',
+    faqs: [
+      {
+        question: 'What is the JBL Tune 520BT price in Bangladesh?',
+        answer:
+          'Official-warranty listings put it at \u09f34,500, with three other shops between \u09f34,199 and \u09f34,300 on 12 December 2026. Marketplace sellers list from about \u09f33,640, usually with a seven- or fourteen-day replacement window instead of the six-month warranty.',
+      },
+      {
+        question: 'Does the JBL Tune 520BT have noise cancelling?',
+        answer:
+          'No. The Tune 520BT has no active noise cancelling, so isolation comes only from the ear cushions. If you need ANC, this is not the model — the over-ear Sony WH-1000XM5 on this site is the noise-cancelling option.',
+      },
+      {
+        question: 'How long does the Tune 520BT battery last, and how long does it take to charge?',
+        answer:
+          'JBL rates it at up to 57 hours of music playback, with about two hours for a full charge over USB-C. Five minutes of charging is quoted as three additional hours of listening.',
+      },
+      {
+        question: 'Can the Tune 520BT be used with a cable?',
+        answer:
+          'No. There is no 3.5mm jack and no wired mode, so it works only over Bluetooth. It also cannot be used while charging as a wired headphone; you would have to wait for enough charge to listen again.',
+      },
+      {
+        question: 'Does the Tune 520BT support multipoint and which codecs does it use?',
+        answer:
+          'Yes to multipoint: it holds two devices at once and switches between them. The codecs are SBC and AAC — there is no aptX and no LDAC on this model.',
+      },
+      {
+        question: 'How much does the JBL Tune 520BT weigh, and does it fold?',
+        answer:
+          'It weighs 157g and is an on-ear design with a padded headband and soft ear cushions. The cups fold flat into the headband, which is how it is meant to travel — no case is included.',
+      },
+      {
+        question: 'What warranty do I get on the Tune 520BT in Bangladesh?',
+        answer:
+          'The listings this page prices from advertise a six-month warranty, normally claimed with the box and the receipt. Marketplace listings at lower prices usually offer a seven- or fourteen-day replacement window instead, so check the term before comparing prices.',
+      },
+      {
+        question: 'Is the JBL Tune 520BT waterproof?',
+        answer:
+          'No. JBL publishes no IP rating for the model, so it is not rated for sweat, rain or splashes. Treat it as an indoor and commute headphone and keep it out of the rain.',
+      },
+    ],
+    links: [
+      {
+        label: 'JBL Tune 520BT — Shop page',
+        description: 'The full Shop listing with the current price',
+        href: '/shop/jbl-tune-520bt-wireless-on-ear-headphones',
+      },
+      {
+        label: 'Sony WH-1000XM5 — Quick Look',
+        description: 'Over-ear noise cancelling if ANC is the priority',
+        href: '/quick-look/sony-wh-1000xm5-wireless-headphones',
+      },
+      {
+        label: 'Anker Soundcore R50i — Quick Look',
+        description: 'True-wireless earbuds at a lower price',
+        href: '/quick-look/anker-soundcore-r50i-earbuds',
+      },
+      {
+        label: 'Apple AirPods Pro 3 — Quick Look',
+        description: 'In-ear ANC earbuds for Apple devices',
+        href: '/quick-look/apple-airpods-pro-3',
+      },
+    ],
+  },
+
   'dji-osmo-action-5-pro': {
     productName: 'DJI Osmo Action 5 Pro',
     heading: 'DJI Osmo Action 5 Pro Price in Bangladesh: Full Guide',

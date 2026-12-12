@@ -182,6 +182,14 @@ export interface Product {
   /** Social-share (OG/Twitter) image URL for this product's pages when the
    *  square hero is the wrong card shape. Absent = heroImage, as today. */
   ogImage?: string;
+  /** Opt-in: start the gallery on the product's FLAT numbered gallery instead
+   *  of the first colour, and render a "Default" chip next to the colour
+   *  swatches (clicking the active colour again also returns to it). Requires
+   *  `colorImages`; products without this field keep the old behaviour — the
+   *  first colour is preselected and no Default chip exists. Used by the JBL
+   *  Tune 520BT page, whose folder supplies both a numbered set and one file
+   *  per colour. */
+  defaultGalleryFirst?: boolean;
   /** Color→image mapping for products whose photos are organized by color.
    *  Each `color` must match a buildDesign.colors entry exactly; while that
    *  color is selected on the detail page, `images` REPLACES the flat
@@ -4409,6 +4417,148 @@ export const products: Product[] = [
       sensors: [],
       aiFeatures: [],
       notableLimitations: [],
+    },
+  },
+
+  {
+    id: 44,
+    title: 'JBL Tune 520BT Wireless On-Ear Headphones',
+    seoName: 'JBL Tune 520BT',
+    h1: 'JBL Tune 520BT Price in Bangladesh',
+    h1Subtitle: 'Official price, specs, colors and buying notes in BDT',
+    /** Placed exactly like the existing Sony headphone page: the Sound
+     *  sub-category of Gadget Accessories. No new category was added. */
+    category: 'Accessories',
+    topCategory: 'Gadget Accessories',
+    subCategory: 'Sound',
+    imageAlt: 'JBL Tune 520BT wireless on-ear headphones',
+    /** Owner-supplied folder: five numbered files (default gallery) plus one
+     *  file per colour (black / purple / white). Converted unedited with the
+     *  shared sharp pipeline into public/images/products/jbl-tune-520bt/. */
+    heroImage: '/images/products/jbl-tune-520bt/1.webp',
+    gallery: [
+      '/images/products/jbl-tune-520bt/1.webp',
+      '/images/products/jbl-tune-520bt/2.webp',
+      '/images/products/jbl-tune-520bt/3.webp',
+      '/images/products/jbl-tune-520bt/4.webp',
+      '/images/products/jbl-tune-520bt/5.webp',
+    ],
+    /** The page opens on the numbered gallery; the colours are swatches that
+     *  swap in their own single image, and clicking the active colour (or
+     *  Default) returns to the numbered set. Opt-in field — no other product
+     *  is affected. */
+    defaultGalleryFirst: true,
+    colorImages: [
+      {
+        color: 'Black',
+        images: ['/images/products/jbl-tune-520bt/black/1.webp'],
+      },
+      {
+        color: 'Purple',
+        images: ['/images/products/jbl-tune-520bt/purple/1.webp'],
+      },
+      {
+        color: 'White',
+        images: ['/images/products/jbl-tune-520bt/white/1.webp'],
+      },
+    ],
+    galleryAlts: [
+      {
+        src: '/images/products/jbl-tune-520bt/1.webp',
+        alt: 'Blue JBL Tune 520BT headphones with blue water splashes',
+      },
+      {
+        src: '/images/products/jbl-tune-520bt/2.webp',
+        alt: 'Person wearing white JBL Tune 520BT headphones at a cafe table',
+      },
+      {
+        src: '/images/products/jbl-tune-520bt/3.webp',
+        alt: 'Person wearing purple JBL Tune 520BT headphones by a sports pitch',
+      },
+      {
+        src: '/images/products/jbl-tune-520bt/4.webp',
+        alt: 'Person wearing blue JBL Tune 520BT headphones at a station',
+      },
+      {
+        src: '/images/products/jbl-tune-520bt/5.webp',
+        alt: 'Person wearing black JBL Tune 520BT headphones holding an iced coffee',
+      },
+      {
+        src: '/images/products/jbl-tune-520bt/black/1.webp',
+        alt: 'Black JBL Tune 520BT headphones, side view',
+      },
+      {
+        src: '/images/products/jbl-tune-520bt/purple/1.webp',
+        alt: 'Purple JBL Tune 520BT headphones, side view',
+      },
+      {
+        src: '/images/products/jbl-tune-520bt/white/1.webp',
+        alt: 'White JBL Tune 520BT headphones, side view',
+      },
+    ],
+    views: 900,
+    dateAdded: '2026-12-12',
+    price: 4500,
+    priceStatus: 'official',
+    priceChannel: 'official',
+    priceWarranty: 'six-month warranty',
+    oldPrice: null,
+    priceEstimated: false,
+    status: 'available',
+    priceCheckedAt: '2026-12-12',
+    /** No retailer we opened confirms current stock, and this site holds none:
+     *  the offer carries no availability value. */
+    omitSchemaAvailability: true,
+    priceNote:
+      'Official-warranty listings checked on 12 December 2026: ৳4,500 (regular ৳4,880) with a six-month warranty, ৳4,299, ৳4,300 and ৳4,199 (regular ৳4,700). Marketplace sellers list from ৳3,640 to ৳3,990 with shorter replacement terms, and one shop lists ৳4,890. None of the listings marks the price as +VAT.',
+    specSheet: {
+      basicInfo: {
+        model: 'Tune 520BT',
+        brand: 'JBL',
+        releaseDate: 'Mar 2023',
+      },
+      display: {
+        type: 'None',
+        size: 'N/A',
+        resolution: 'N/A',
+        refreshRate: 'N/A',
+        protection: 'N/A',
+      },
+      performance: {
+        processor: 'None published by JBL',
+        ram: 'N/A',
+        storage: 'N/A',
+        os: 'JBL Headphones app (iOS/Android)',
+      },
+      cameraSystem: {
+        rear: 'None',
+        front: 'None',
+        features: [],
+      },
+      batteryCharging: {
+        capacity: '450mAh lithium-ion; up to 57 hours of music playback',
+        charging: 'USB-C; about 2 hours to full, and 5 minutes gives about 3 hours',
+      },
+      buildDesign: {
+        dimensions: 'On-ear and foldable; JBL publishes no overall dimensions',
+        weight: '157g',
+        materials: 'Plastic frame, padded headband, soft ear cushions',
+        colors: ['Black', 'Blue', 'Purple', 'White'],
+      },
+      connectivity: {
+        network: 'N/A (Bluetooth only, no Wi-Fi)',
+        bluetooth: '5.3 — SBC and AAC codecs, multipoint for 2 devices, Google Fast Pair',
+        ports: ['USB-C (charging only)', 'No 3.5mm jack, so no wired listening'],
+      },
+      sensors: [],
+      aiFeatures: [],
+      notableLimitations: [
+        'No active noise cancelling',
+        'No 3.5mm jack, so it cannot be used wired or with a flat battery',
+        'SBC and AAC codecs only — no aptX and no LDAC',
+        'No carry case in the box',
+        'No IP rating for water or dust',
+      ],
     },
   },
 

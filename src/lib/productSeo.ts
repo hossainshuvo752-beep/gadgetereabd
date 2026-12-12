@@ -261,6 +261,16 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     shopSpecs: 'industry-leading noise cancellation',
     quickLookSpecs: 'V1 and QN1 noise cancelling, 30-hour battery',
   },
+  /** JBL Tune 520BT — the owner specified the exact title including the
+   *  " | Jupiter BD" suffix (documented in TITLE_SUFFIX_EXCEPTIONS in
+   *  scripts/check-seo-metadata.js). The price in the description is read
+   *  from the product record, never typed here. */
+  'jbl-tune-520bt-wireless-on-ear-headphones': {
+    shopSpecs: '57-hour battery, Bluetooth 5.3 multipoint',
+    quickLookSpecs: '33mm drivers, up to 57 hours of playback',
+    titleOverride: 'JBL Tune 520BT Price in Bangladesh | Jupiter BD',
+    descriptionTail: 'Bluetooth 5.3 multipoint, on-ear and foldable, no ANC.',
+  },
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
     quickLookSpecs: 'RDNA 2 GPU at 10.28 TFLOPs, 1TB SSD',
