@@ -5061,6 +5061,140 @@ export const products: Product[] = [
     },
   },
 
+  {
+    id: 49,
+    title: 'Samsung Galaxy Buds3 Pro',
+    seoName: 'Galaxy Buds3 Pro',
+    h1: 'Samsung Galaxy Buds3 Pro Price in Bangladesh',
+    h1Subtitle: 'Unofficial price, specs, colors and buying notes in BDT',
+    /** Earbuds > Bluetooth Earbuds, the branch the Anker R50i page uses. */
+    category: 'Audio',
+    topCategory: 'Earbuds',
+    subCategory: 'Bluetooth Earbuds',
+    imageAlt: 'Samsung Galaxy Buds3 Pro earbuds in their charging case',
+    /** Owner folder “quick look image/headphone/Samsung Galaxy Buds3 Pro”.
+     *  Output 1 and 2 come from the folder’s 1.jpeg and 2.jpeg; output 3 comes
+     *  from 4.jpeg, because the folder’s 3.jpeg is held back at the owner’s
+     *  request (another company’s logo is legible in it). */
+    heroImage: '/images/products/samsung-galaxy-buds3-pro/1.webp',
+    gallery: [
+      '/images/products/samsung-galaxy-buds3-pro/1.webp',
+      '/images/products/samsung-galaxy-buds3-pro/2.webp',
+      '/images/products/samsung-galaxy-buds3-pro/3.webp',
+    ],
+    /** Opens on the numbered gallery; Silver and White swap in their own
+     *  case image, and Default (or the active colour again) returns. */
+    defaultGalleryFirst: true,
+    colorImages: [
+      {
+        color: 'Silver',
+        images: ['/images/products/samsung-galaxy-buds3-pro/silver/1.webp'],
+      },
+      {
+        color: 'White',
+        images: ['/images/products/samsung-galaxy-buds3-pro/white/1.webp'],
+      },
+    ],
+    galleryAlts: [
+      {
+        src: '/images/products/samsung-galaxy-buds3-pro/1.webp',
+        alt: 'Silver Samsung Galaxy Buds3 Pro case open with two earbuds inside',
+      },
+      {
+        src: '/images/products/samsung-galaxy-buds3-pro/2.webp',
+        alt: 'Silver Samsung Galaxy Buds3 Pro case and earbuds on a wet phone',
+      },
+      {
+        src: '/images/products/samsung-galaxy-buds3-pro/3.webp',
+        alt: 'Samsung Galaxy Buds3 Pro advertisement showing a silver earbud in an ear',
+      },
+      {
+        src: '/images/products/samsung-galaxy-buds3-pro/silver/1.webp',
+        alt: 'Silver Samsung Galaxy Buds3 Pro case closed under a clear lid',
+      },
+      {
+        src: '/images/products/samsung-galaxy-buds3-pro/white/1.webp',
+        alt: 'White Samsung Galaxy Buds3 Pro case closed under a clear lid',
+      },
+    ],
+    views: 2700,
+    dateAdded: '2026-12-12',
+    price: 15344,
+    priceStatus: 'unofficial',
+    priceChannel: 'unofficial',
+    oldPrice: null,
+    priceEstimated: false,
+    status: 'available',
+    priceCheckedAt: '2026-12-12',
+    /** No retailer we opened confirms a unit on the shelf, and this site
+     *  holds none: the offer carries no availability value. */
+    omitSchemaAvailability: true,
+    priceNote:
+      'Checked on 12 December 2026. In-stock listings run ৳15,190 to ৳15,999 and the largest retailer states no warranty at all; Samsung Bangladesh publishes no product page or price for this model, so every figure here is an imported unit without a Samsung Bangladesh warranty. None of the listings marks the figure as +VAT.',
+    specSheet: {
+      basicInfo: {
+        model: 'SM-R630',
+        brand: 'Samsung',
+        releaseDate: 'Jul 2024',
+      },
+      display: {
+        type: 'None',
+        size: 'N/A',
+        resolution: 'N/A',
+        refreshRate: 'N/A',
+        protection: 'IP57 on the earbuds only; the case is not rated',
+      },
+      performance: {
+        processor: 'None published by Samsung',
+        ram: 'N/A',
+        storage: 'N/A',
+        os: 'Galaxy Wearable app on Android 10 or later; 24-bit audio needs One UI 6.1.1 and up',
+      },
+      cameraSystem: {
+        rear: 'None',
+        front: 'None',
+        features: [],
+      },
+      batteryCharging: {
+        capacity:
+          '53mAh per earbud, 515mAh case; 7 hours per charge and 30 hours with the case (ANC off), 6 and 26 hours with ANC on',
+        charging: 'USB-C and wireless charging; Samsung publishes no fast-charge figure',
+      },
+      buildDesign: {
+        dimensions: 'Blade design with a stem and Blade Lights; ear tips in three sizes',
+        weight: '5.4g per earbud, 46.5g case',
+        materials: 'Plastic and metal, IP57 on the earbuds',
+        colors: ['Silver', 'White'],
+      },
+      connectivity: {
+        network: 'N/A (Bluetooth only)',
+        bluetooth:
+          '5.4 — SBC and AAC, plus Samsung’s own codec for 24-bit audio on Galaxy phones with One UI 6.1.1 and up',
+        ports: ['USB-C (charging case)'],
+      },
+      sensors: [
+        'Three high-SNR microphones per earbud',
+        'Voice Pickup Unit',
+        'Pinch and swipe controls on the blade',
+        'Blade Lights',
+      ],
+      aiFeatures: [
+        'Adaptive Noise Control',
+        'Voice Detect',
+        'Siren Detect',
+        'Interpreter and Live Translate with a Galaxy phone',
+        '360 Audio with head tracking',
+      ],
+      notableLimitations: [
+        'Interpreter, Live Translate, 360 Audio and 24-bit audio need a Galaxy phone',
+        'Samsung publishes no noise-cancelling figure in decibels',
+        'The charging case has no IP rating',
+        'No LDAC and no aptX',
+        'Samsung Bangladesh does not list it, so there is no local warranty',
+      ],
+    },
+  },
+
   // Every other car page lives in its own module so this catalog stays
   // readable; the objects are ordinary Product entries and behave exactly
   // like the Audi Q7 above everywhere (shop, cards, sitemap, schema).

@@ -3850,6 +3850,174 @@ const guides: Record<string, QuickLookGuide> = {
     ],
   },
 
+  'samsung-galaxy-buds3-pro': {
+    productName: 'Samsung Galaxy Buds3 Pro',
+    heading: 'Samsung Galaxy Buds3 Pro Price in Bangladesh: Full Guide',
+    lead:
+      'The Samsung Galaxy Buds3 Pro is Samsung’s flagship in-ear earbud, built around a two-way setup with a 10.5mm dynamic woofer and a 6.1mm planar tweeter in each bud, adaptive noise cancelling, IP57 protection and 24-bit audio on Galaxy phones. Bangladesh has no Samsung listing for it, so it sells as an imported unit from about ৳15,190 to ৳15,999.',
+    overview: [
+      'The Buds3 Pro was Samsung’s first earbud with a stem, and the shape is the first thing anyone notices: a blade that sticks down from the ear, with a light strip Samsung calls Blade Lights running along it. The bigger change is inside. Each bud carries two drivers — a 10.5mm dynamic woofer and a 6.1mm planar tweeter, each on its own amplifier — which is a different approach from the single driver in the standard Buds3 and the reason the two models are not interchangeable.',
+      'The feature list is built around Galaxy phones. Adaptive Noise Control, Voice Detect, Siren Detect, 360 Audio with head tracking, Interpreter and Live Translate all work best, or only, when the buds are paired to a Samsung handset on a recent version of One UI — and 24-bit audio specifically needs One UI 6.1.1 or later on a supported Galaxy device. On an iPhone or a non-Samsung Android phone the buds still play and still cancel noise, but a meaningful part of the product simply does not exist.',
+      'Bangladesh is the awkward part. Samsung’s local site has no product page or price for the Buds3 Pro, so every unit sold here is an import, and the largest retailer states plainly that it carries no warranty. That does not make the earbuds worse, but it changes what you are buying: a good product with no local recourse. We have not used a review unit, and everything below comes from Samsung’s published specification or from a dated Bangladesh listing.',
+    ],
+    priceSection: {
+      heading: 'Galaxy Buds3 Pro price in Bangladesh',
+      paragraphs: [
+        'The ৳15,344 this page shows is the largest Bangladesh retailer’s figure, and it is a cash price against a list price of ৳16,499. Four other in-stock listings sit close to it: ৳15,190, ৳15,499, ৳15,999 and ৳15,990, with one shop asking ৳16,900. That is a tight cluster of roughly ৳15,200 to ৳16,000 for a genuine unit, which is what you would expect for a product with no official local channel.',
+        'What that cluster does not include is a Samsung Bangladesh warranty, because there is no official listing to attach one to. The largest retailer says no warranty; the others either link to a general policy page or describe their own terms. That is the central trade-off here, and it is why this page marks the price as unofficial rather than official: the figure is real, the warranty is not. If a warranty matters more than the price, the honest answer is that this model is not the right purchase in Bangladesh.',
+        'No listing marks its figure as +VAT or VAT-excluded, so there is no VAT line on this page. Colour does not change the price: Samsung sells the Buds3 Pro in Silver and White, and both are listed at the same number. The retail box holds the two earbuds, the charging case, ear tips in three sizes, a USB-C cable and a quick-start guide. One further trap: mobile-market listings sometimes quote ৳13,999 or less and then show no stock, so check that the shop will actually ship before treating a price as the market price.',
+      ],
+    },
+    keyFacts: [
+      { term: 'Price', detail: '৳15,344, imported — Samsung Bangladesh lists no price' },
+      { term: 'Drivers', detail: '10.5mm dynamic woofer plus a 6.1mm planar tweeter per bud' },
+      { term: 'Battery', detail: '7 hours per charge and 30 hours with the case, ANC off' },
+      { term: 'Protection', detail: 'IP57 on the earbuds; the case is not rated' },
+      { term: 'Audio', detail: '24-bit/96kHz only on Galaxy phones with One UI 6.1.1' },
+      { term: 'Warranty', detail: 'None from Samsung Bangladesh; imports only' },
+    ],
+    features: [
+      {
+        heading: 'Key features explained',
+        title: 'Two drivers and a dedicated amplifier per earbud',
+        body:
+          'Samsung splits the work: a 10.5mm dynamic driver handles bass and lower mids, a 6.1mm planar tweeter handles the top, and each has its own amplifier rather than sharing one. The point of the arrangement is that the woofer moves a lot of air without having to reproduce the high frequencies at the same time, which is what a single full-range driver has to do. Samsung pairs it with Adaptive EQ, which adjusts the output to the seal your ear tips make. Whether it sounds better than a well-tuned single driver is a listening judgement, and this page does not make one because we have not heard a unit.',
+      },
+      {
+        heading: 'Key features explained',
+        title: '24-bit audio, and the device list that unlocks it',
+        body:
+          'The Buds3 Pro can stream 24-bit/96kHz audio using Samsung’s Seamless Codec, and Samsung’s own footnotes limit that to the Galaxy S24 and S23 series, the Z Fold6, Flip6, Fold5 and Flip5, the Tab S9 series and a few later devices, all running One UI 6.1.1 or above. Outside that list the buds fall back to the standard Bluetooth path: SBC and AAC. Samsung does not publish a full codec table, so the codec list on this page comes from independent testing rather than from the specification sheet. There is no LDAC and no aptX — Samsung’s high-resolution path is its own proprietary one, and it only exists inside the Galaxy ecosystem.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Adaptive noise cancelling without a published decibel figure',
+        body:
+          'Samsung does not publish a noise-cancelling depth in decibels for this model, so any dB figure you see attributed to it comes from a reviewer’s measurement rather than from the manufacturer. What Samsung does list is Adaptive Noise Control, which adjusts to the surroundings; Ambient Sound for transparency; Voice Detect, which switches to transparency when you start speaking; and Siren Detect, which lets an alert through. Each bud carries three high-SNR microphones and a Voice Pickup Unit, and calls use a 16kHz super-wideband link on supported phones. The pinch-and-hold gesture cycles the noise modes by default and can be reassigned to launch Interpreter instead.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Seven hours a charge, thirty with the case',
+        body:
+          'Each bud holds 53mAh and the case 515mAh. Samsung rates 7 hours per charge and 30 hours with the case with cancelling off, dropping to 6 and 26 hours with it on. The case accepts USB-C and wireless charging on a Qi pad, and the box includes a cable. Samsung publishes no fast-charge figure for this model, which is unusual for the company and means there is no honest “ten minutes gives you X hours” line to quote here. The case itself is not IP rated: the IP57 claim covers the earbuds only, tested to survive a metre of fresh water for thirty minutes, so a wet case should still be dried before the buds go back in.',
+      },
+      {
+        heading: 'Key features explained',
+        title: 'Blade controls, Blade Lights and what needs a Galaxy phone',
+        body:
+          'Controls live on the stem: swipe up or down for volume, pinch once to play or pause, pinch twice or three times to skip, and pinch and hold for the noise modes or Interpreter. The light strip on each blade is configurable through the Galaxy Wearable app on a Galaxy phone. That qualifier matters more than it looks. Interpreter and Live Translate route audio from a paired Galaxy handset rather than being generated on the buds; 360 Audio with head tracking needs a Galaxy device on One UI 6.1.1 or later; Auto Switch and the super-wideband call link are Samsung-only as well. SmartThings Find is how you locate a lost bud, and it is also Samsung-only.',
+      },
+    ],
+    buyers: {
+      heading: 'Who should buy the Galaxy Buds3 Pro — and who should skip it',
+      should: [
+        'Galaxy owners on One UI 6.1.1 or later who want the 24-bit path and the AI features.',
+        'Buyers who value IP57 — it is a real step up from the IPX2 of the Buds2 Pro.',
+        'People who prefer a stem design with pinch and swipe controls.',
+        'Anyone who accepts an import to get flagship earbuds below ৳16,000.',
+      ],
+      skip: [
+        'iPhone and non-Samsung Android owners: most of the feature list does not exist for them.',
+        'Buyers who need a local warranty — there is no Samsung Bangladesh listing for this model.',
+        'Anyone who wants LDAC: Samsung does not support it here.',
+        'People who need a rated charging case: the IP57 claim covers the earbuds only.',
+      ],
+    },
+    pros: {
+      heading: 'Pros and cons of the Samsung Galaxy Buds3 Pro',
+      pros: [
+        'Two drivers and a separate amplifier per earbud',
+        '24-bit/96kHz audio on supported Galaxy phones',
+        'IP57 on the earbuds, tested to a metre of fresh water for 30 minutes',
+        'Up to 30 hours with the case and wireless charging on a Qi pad',
+        'Three microphones and a Voice Pickup Unit per bud',
+        'Adaptive Noise Control, Voice Detect and Siren Detect',
+      ],
+      cons: [
+        'No Samsung Bangladesh listing, so no local warranty',
+        '24-bit audio, Interpreter, 360 Audio and Auto Switch need a Galaxy phone',
+        'Samsung publishes no noise-cancelling figure in decibels',
+        'The charging case is not IP rated',
+        'No LDAC and no aptX',
+        'Samsung publishes no fast-charge figure at all',
+      ],
+    },
+    buyingTips: {
+      heading: 'Buying the Galaxy Buds3 Pro in Bangladesh: what to know',
+      paragraphs: [
+        'Start with the warranty, because it is the one thing you cannot fix later. There is no Samsung Bangladesh listing for this model, the largest retailer states no warranty, and the others describe their own terms. Ask what happens if a bud stops charging in month four, and get the answer in writing. If the shop cannot describe a process, treat the price as the price of a used-grade product and decide whether that is acceptable.',
+        'Then confirm the model. The standard Galaxy Buds3 looks similar from a distance but has one 11mm driver, an open design without a proper seal, no Blade Lights and no Adaptive Noise Control, and it sells for roughly ৳9,500 to ৳10,900 here. The Buds2 Pro is a different shape again, with IPX2 and 24-bit at 48kHz. Check the model number on the box — SM-R630 for the Buds3 Pro — rather than the picture on the listing.',
+        'Finally, test the parts that depend on your phone. Pair the buds to your own handset, open the Galaxy Wearable app and run the ear-tip fit test, then switch between noise cancelling and Ambient Sound in a doorway. If you own a Galaxy phone on One UI 6.1.1 or later, check that the 24-bit option actually appears — that is the feature the extra money buys. Try the pinch and swipe gestures with the buds in your ears, since the stem controls are the part that takes longest to learn, and put the case on a wireless pad to confirm it charges both ways.',
+      ],
+    },
+    sourcesChecked:
+      'Specs checked on 12 December 2026 against Samsung’s own product specification pages and footnotes for the Galaxy Buds3 Pro (SM-R630), Samsung’s support pages, and independent coverage from GSMArena, SoundGuys and Notebookcheck. Prices checked the same day on Bangladesh in-stock listings between ৳15,190 and ৳15,999; Samsung Bangladesh publishes no product page or price for this model. No review unit was tested for this page.',
+    faqs: [
+      {
+        question: 'What is the Samsung Galaxy Buds3 Pro price in Bangladesh?',
+        answer:
+          'In-stock listings run from ৳15,190 to ৳15,999, with the largest retailer at ৳15,344. Samsung Bangladesh has no product page for the model, so every unit sold here is an import.',
+      },
+      {
+        question: 'Do I get a warranty on the Buds3 Pro in Bangladesh?',
+        answer:
+          'Not from Samsung Bangladesh — the model is not listed locally. The largest retailer states no warranty at all, and other shops describe their own terms. Ask what a claim actually involves before paying.',
+      },
+      {
+        question: 'Does the Galaxy Buds3 Pro support 24-bit audio?',
+        answer:
+          'Yes, at 24-bit/96kHz using Samsung’s own codec, but only on supported Galaxy phones and tablets running One UI 6.1.1 or later. On other devices it falls back to SBC or AAC.',
+      },
+      {
+        question: 'How long does the Galaxy Buds3 Pro battery last?',
+        answer:
+          'Samsung rates 7 hours per charge and 30 hours with the case with noise cancelling off, or 6 and 26 hours with it on. Samsung publishes no fast-charge figure for this model.',
+      },
+      {
+        question: 'Is the Galaxy Buds3 Pro waterproof?',
+        answer:
+          'The earbuds are IP57, which Samsung tests at a metre of fresh water for 30 minutes. The charging case is not IP rated at all, so dry it before putting the buds back.',
+      },
+      {
+        question: 'How is the Buds3 Pro different from the standard Galaxy Buds3?',
+        answer:
+          'The Pro has two drivers per bud, a proper in-ear seal, Blade Lights, Adaptive Noise Control and 24-bit audio. The standard Buds3 has one 11mm driver, an open fit and no Blade Lights, and costs roughly ৳9,500 to ৳10,900 here.',
+      },
+      {
+        question: 'Does the Buds3 Pro work with an iPhone?',
+        answer:
+          'It pairs and plays, and pinch controls work, but Interpreter, Live Translate, 360 Audio, Auto Switch, Blade Light customisation and 24-bit audio all need a Galaxy phone. There is also no LDAC or aptX for other Android phones.',
+      },
+      {
+        question: 'Does the Buds3 Pro case support wireless charging?',
+        answer:
+          'Yes. The case charges over USB-C or on a Qi wireless pad, and a USB-C cable is included in the box with ear tips in three sizes and a quick-start guide.',
+      },
+    ],
+    links: [
+      {
+        label: 'Samsung Galaxy Buds3 Pro — Shop page',
+        description: 'The full Shop listing with the current price',
+        href: '/shop/samsung-galaxy-buds3-pro',
+      },
+      {
+        label: 'Apple AirPods Pro 2 — Quick Look',
+        description: 'The Apple equivalent, with a local warranty',
+        href: '/quick-look/apple-airpods-pro-2-usb-c',
+      },
+      {
+        label: 'CMF Buds Pro 2 — Quick Look',
+        description: 'Far cheaper earbuds with LDAC',
+        href: '/quick-look/cmf-buds-pro-2',
+      },
+      {
+        label: 'Anker Soundcore R50i — Quick Look',
+        description: 'Budget true-wireless earbuds for everyday use',
+        href: '/quick-look/anker-soundcore-r50i-earbuds',
+      },
+    ],
+  },
+
   'dji-osmo-action-5-pro': {
     productName: 'DJI Osmo Action 5 Pro',
     heading: 'DJI Osmo Action 5 Pro Price in Bangladesh: Full Guide',

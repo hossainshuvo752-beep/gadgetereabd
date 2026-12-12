@@ -302,6 +302,12 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     titleOverride: 'Redmi Buds 6 Play Price in Bangladesh | Jupiter BD',
     descriptionTail: 'SBC only, IPX4 earbuds, no ANC, no cable.',
   },
+  'samsung-galaxy-buds3-pro': {
+    shopSpecs: 'adaptive ANC, 24-bit audio, IP57',
+    quickLookSpecs: 'adaptive ANC, IP57, 24-bit audio',
+    titleOverride: 'Samsung Galaxy Buds3 Pro Price in Bangladesh | Jupiter BD',
+    descriptionTail: '7 hours with ANC and 30 hours with the case.',
+  },
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
     quickLookSpecs: 'RDNA 2 GPU at 10.28 TFLOPs, 1TB SSD',
