@@ -361,6 +361,9 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   'apple-airpods-pro-3': {
     shopSpecs: 'Active noise cancellation, premium sound',
     quickLookSpecs: 'H2 chip, up to 8 hours ANC battery',
+    titleOverride: 'Apple AirPods Pro 3 Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'Apple AirPods Pro 3 price in Bangladesh: ৳33,500 official. H2 chip, active noise cancellation, up to 8 hours battery (24 hours with case) and IP57 rating.',
   },
   'anker-soundcore-r50i-earbuds': {
     shopSpecs: 'Clear sound, long battery life',
