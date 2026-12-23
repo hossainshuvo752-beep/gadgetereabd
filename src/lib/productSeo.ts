@@ -359,6 +359,8 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   'xiaomi-redmi-watch-5': {
     shopSpecs: 'Long battery life, health tracking',
     quickLookSpecs: '2.07-inch AMOLED, up to 24 days battery',
+    quickLookDescriptionOverride:
+      'Xiaomi Redmi Watch 5 smartwatch price in Bangladesh: ৳13,999 official. 2.07-inch AMOLED, up to 24 days battery, Bluetooth calling, 5ATM water resistance.',
   },
   'apple-airpods-pro-3': {
     shopSpecs: 'Active noise cancellation, premium sound',
