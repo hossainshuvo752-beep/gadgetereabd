@@ -140,8 +140,10 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     quickLookSpecs: '120Hz AMOLED, 50MP OIS',
     quickLookPriceQualifier: '8GB/256GB',
     quickLookModelLabel: '4G',
-    titleOverride: 'Tecno Camon 40 Pro Price in Bangladesh 2026: 4G & 5G',
+    titleOverride: 'Tecno Camon 40 Pro Price in Bangladesh | Jupiter BD',
     descriptionTail: 'The 5G model costs ৳34,999 official.',
+    quickLookDescriptionOverride:
+      'Tecno Camon 40 Pro (4G) price in Bangladesh: ৳27,999 official for 8GB/256GB. 6.78-inch 120Hz AMOLED, 50MP OIS camera. The 5G model costs ৳34,999 official.',
   },
   /** Redmi Note 14 Pro+ 5G — ONE page, TWO versions (Global / China), and
    *  Xiaomi Bangladesh does not sell it, so every price is UNOFFICIAL. The
