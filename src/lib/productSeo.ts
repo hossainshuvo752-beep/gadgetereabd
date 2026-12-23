@@ -343,6 +343,9 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   'samsung-galaxy-tab-s10-ultra': {
     shopSpecs: 'Large display, S Pen support, flagship performance',
     quickLookSpecs: '14.6-inch Dynamic AMOLED 2X, Dimensity 9300+',
+    titleOverride: 'Galaxy Tab S10 Ultra Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'Galaxy Tab S10 Ultra price in Bangladesh: ৳119,999 official for 256GB Wi-Fi. 14.6-inch 120Hz Dynamic AMOLED 2X, Dimensity 9300+, 12GB RAM, S Pen included.',
   },
   'apple-ipad-air-11-m3': {
     shopSpecs: 'M3 chip performance, stunning display',
