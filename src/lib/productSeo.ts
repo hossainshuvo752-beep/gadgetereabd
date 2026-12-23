@@ -229,6 +229,8 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     shopSpecs: 'China import, no official Bangladesh launch',
     quickLookSpecs: '6.78-inch 165Hz AMOLED, Snapdragon 8 Gen 5',
     titleOverride: 'Realme Neo 8 Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'Realme Neo 8 price in Bangladesh: about ৳55,000 for the 12GB+256GB China version, unofficial. 6.78-inch 165Hz AMOLED, Snapdragon 8 Gen 5, 8,000mAh battery.',
     descriptionFromChinaImport: true,
     descriptionTail: 'Colors, specs, variants and warranty notes.',
     shopDescriptionOverride:
