@@ -127,6 +127,9 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   'vivo-x300-pro': {
     shopSpecs: 'Advanced camera system, flagship performance',
     quickLookSpecs: '6.78-inch LTPO AMOLED, Dimensity 9500',
+    titleOverride: 'Vivo X300 Pro Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'Vivo X300 Pro price in Bangladesh: ৳149,999 official for 16GB/512GB; unofficial 12GB/256GB about ৳110,000. 6.78-inch 120Hz LTPO AMOLED, Dimensity 9500.',
   },
   /** Titles four models at once otherwise: TECNO sells a Camon 40 Pro (4G,
    *  Helio G100 Ultimate, 120Hz) and a Camon 40 Pro 5G (Dimensity 7300,
