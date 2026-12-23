@@ -267,6 +267,9 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   'samsung-galaxy-z-fold7-256gb': {
     shopSpecs: 'Foldable display, flagship performance',
     quickLookSpecs: '8.0-inch foldable AMOLED, Snapdragon 8 Elite',
+    titleOverride: 'Samsung Galaxy Z Fold7 Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'Samsung Galaxy Z Fold7 price in Bangladesh: ৳154,999 unofficial for the 12GB/256GB unit. 8.0-inch 120Hz foldable AMOLED, Snapdragon 8 Elite for Galaxy.',
   },
   'sony-wh-1000xm5-wireless-headphones': {
     shopSpecs: 'industry-leading noise cancellation',
