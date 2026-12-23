@@ -350,6 +350,9 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   'apple-ipad-air-11-m3': {
     shopSpecs: 'M3 chip performance, stunning display',
     quickLookSpecs: '11-inch Liquid Retina, Apple M3',
+    titleOverride: 'iPad Air 11 (M3) Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'iPad Air 11 (M3) price in Bangladesh: ৳89,999 official for 128GB, ৳100,999 for 256GB. 11-inch Liquid Retina display, Apple M3 chip, 8GB RAM and iPadOS 18.',
   },
   'asus-vivobook-15-x1504va': {
     shopSpecs: 'Reliable performance, everyday computing',
