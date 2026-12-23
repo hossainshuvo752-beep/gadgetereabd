@@ -60,6 +60,10 @@ interface ProductSeoCopy {
    *  disagree with the selector. Pair it with `descriptionTail` for the
    *  closing sentence. Absent = the usual single-price sentence. */
   descriptionFromVariantPrices?: boolean;
+  /** Keep the "GB/" unit in variant labels inside the Quick Look description
+   *  ("6GB/128GB" instead of "6/128GB") when the copy reads better at full
+   *  labels and still fits the character budget. */
+  keepVariantGbUnits?: boolean;
   /** Builds the Quick Look description's price phrase from EACH VERSION's
    *  cheapest priced variant — the default version first, then the others as
    *  "{shortLabel} version from about ৳X". Used by a page whose whole point is
@@ -203,7 +207,8 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     quickLookSpecs: '6.8-inch 120Hz AMOLED, 7000mAh battery',
     titleOverride: 'Realme C85 Pro Price in Bangladesh | Jupiter BD',
     descriptionFromVariantPrices: true,
-    descriptionTail: 'Colors, full specs and warranty.',
+    keepVariantGbUnits: true,
+    descriptionTail: '4G: 6.8-inch 120Hz AMOLED, 7,000mAh battery, 45W max wired charging.',
     shopDescriptionOverride:
       'Realme C85 Pro price in Bangladesh: ৳29,999 for 6GB/128GB, ৳32,999 for 8GB/128GB and ৳29,999 for 8GB/256GB. 6.8-inch 120Hz AMOLED, 7000mAh.',
   },
@@ -438,7 +443,7 @@ export function quickLookSeoDescription(product: Product): string {
   // configured price is printed, read from the data itself.
   if (copy?.descriptionFromVariantPrices) {
     return withTail(
-      `${name} price in Bangladesh: ${variantPriceList(product)}.`,
+      `${name} price in Bangladesh: ${variantPriceList(product, copy.keepVariantGbUnits === true)}.`,
       copy.descriptionTail ?? availabilityTail(product)
     );
   }
@@ -513,7 +518,7 @@ function versionPricePhrase(product: Product): string {
   return parts.join('. ');
 }
 
-function variantPriceList(product: Product): string {
+function variantPriceList(product: Product, keepGbUnits = false): string {
   const version =
     product.versions?.find((v) => v.id === product.defaultVersion) ?? product.versions?.[0];
   // An option with no confirmed price carries `price: null` and contributes
@@ -521,7 +526,9 @@ function variantPriceList(product: Product): string {
   const priced = (version?.variants ?? product.variants ?? []).filter(
     (v): v is { label: string; price: number } => typeof v.price === 'number'
   );
-  const parts = priced.map((v) => `${taka(v.price)} for ${v.label.replace(/GB\//g, '/')}`);
+  const parts = priced.map(
+    (v) => `${taka(v.price)} for ${keepGbUnits ? v.label : v.label.replace(/GB\//g, '/')}`
+  );
   if (parts.length === 0) return priceWithStatus(product);
   if (parts.length === 1) return parts[0];
   return `${parts.slice(0, -1).join(', ')} and ${parts[parts.length - 1]}`;
