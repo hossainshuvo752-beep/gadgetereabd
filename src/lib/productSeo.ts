@@ -202,6 +202,8 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     shopSpecs: '6.83-inch 1.5K 120Hz AMOLED, 8,340mAh battery, 50MP OIS camera',
     quickLookSpecs: '6.83-inch 1.5K 120Hz AMOLED, 8,340mAh',
     titleOverride: 'Xiaomi Redmi Note 17 Pro Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'Redmi Note 17 Pro price in Bangladesh: ৳54,999 official (8GB+256GB); China version from about ৳32,000. 6.83-inch 1.5K 120Hz AMOLED, 8,340mAh battery, 5G.',
     descriptionFromVersionPrices: true,
     descriptionTail: 'Colors, specs and warranty.',
     shopDescriptionOverride:
