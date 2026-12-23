@@ -37,6 +37,10 @@ interface ProductSeoCopy {
    *  something the data cannot support (e.g. a Bangladesh price that does
    *  not exist). Used by BOTH product routes. */
   descriptionOverride?: string;
+  /** Exact Quick Look-only <meta/og/twitter description>. Used where the
+   *  Quick Look snippet needs a different shape from the Shop copy, so the
+   *  Shop route's metadata is left untouched. */
+  quickLookDescriptionOverride?: string;
   /** Appended to the price in the Quick Look description, e.g. "8GB/256GB".
    *  Derived from that product's own spec sheet — for a phone, the storage
    *  and RAM that the headline price buys. */
@@ -317,6 +321,9 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   'playstation-5-slim-disc-console': {
     shopSpecs: 'limited-time offer',
     quickLookSpecs: 'RDNA 2 GPU at 10.28 TFLOPs, 1TB SSD',
+    titleOverride: 'PS5 Slim Disc Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'PS5 Slim Disc console price in Bangladesh: ৳100,000 on sale (regular ৳105,000). 1TB SSD, RDNA 2 GPU at 10.28 TFLOPs and a detachable UHD Blu-ray drive.',
   },
   'ugreen-usb-c-hub-5-in-1': {
     shopSpecs: 'Multi-port connectivity, compact design',
@@ -424,6 +431,7 @@ export function quickLookSeoTitle(product: Product): string {
  */
 export function quickLookSeoDescription(product: Product): string {
   const copy = seoCopy[slugOf(product)];
+  if (copy?.quickLookDescriptionOverride) return copy.quickLookDescriptionOverride;
   if (copy?.descriptionOverride) return copy.descriptionOverride;
   const name = quickLookSeoName(product);
   // Products whose launch price list is the point of the page: every
