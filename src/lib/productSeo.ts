@@ -391,6 +391,9 @@ const seoCopy: Record<string, ProductSeoCopy> = {
   'anker-soundcore-r50i-earbuds': {
     shopSpecs: 'Clear sound, long battery life',
     quickLookSpecs: '42-hour total battery, IPX5',
+    titleOverride: 'Soundcore R50i Price in Bangladesh | Jupiter BD',
+    quickLookDescriptionOverride:
+      'Soundcore R50i price in Bangladesh: ৳2,590 official. Up to 10 hours per charge, 42 hours with the case, Bluetooth 5.3, IPX5 and 22 EQ presets in the app.',
   },
   'dji-osmo-action-5-pro': {
     shopSpecs: 'High-resolution video, strong stabilization',
