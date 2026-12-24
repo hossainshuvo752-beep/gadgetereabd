@@ -102,6 +102,13 @@ export default async function QuickLookProductPage({
   // noindex thin car page (Product.quickLookNoindex) never loads it; every
   // indexable Quick Look page loads it exactly once, in <head>.
   const thin = product.quickLookNoindex === true;
+  // VAT wording on the guide price section comes from the same product data
+  // as the price-box line: product-level or any priced variant marked
+  // "excluded" ("+ VAT").
+  const vatExcluded =
+    product.priceVatNote === 'excluded' ||
+    product.variants?.some((v) => v.priceVatNote === 'excluded') === true ||
+    product.versions?.some((v) => v.variants.some((x) => x.priceVatNote === 'excluded')) === true;
 
   return (
     <>
@@ -123,7 +130,7 @@ export default async function QuickLookProductPage({
       {!thin && <AdSenseScript />}
       <QuickLookDetail product={product} />
       {guide && (
-        <QuickLookGuideSection guide={guide} productTitle={product.title} />
+        <QuickLookGuideSection guide={guide} productTitle={product.title} vatExcluded={vatExcluded} />
       )}
       <NewsletterPopup />
     </>

@@ -9,7 +9,10 @@ import type { Product, ResolvedPrice } from '@/lib/products';
  *
  *   official    → "(Official price in Bangladesh — 8GB/256GB, <warranty>)"
  *                 with the em-dash part dropped when there is neither a
- *                 variant nor a warranty: "(Official price in Bangladesh)"
+ *                 variant nor a warranty: "(Official price in Bangladesh)".
+ *                 When the data carries priceVatNote 'excluded' the line
+ *                 appends "+ VAT as listed by <brand>" after the variant
+ *                 (never a VAT percentage or a VAT-inclusive total).
  *   unofficial  → "(Unofficial price in Bangladesh — imported unit, not a
  *                 Xiaomi Bangladesh price)"
  *   estimated   → "(Estimated price — not yet sold in Bangladesh)", or
@@ -36,6 +39,8 @@ export function priceChannelLine(
      *  approximate import figures prints the estimated wording while every
      *  other page keeps the product-level behaviour byte for byte. */
     priceEstimated?: boolean;
+    /** Selected variant's own VAT wording; overrides product.priceVatNote. */
+    priceVatNote?: 'excluded' | 'included';
   }
 ): string | null {
   // No Bangladesh price at all (the Apple HomeView): keep the product's own
@@ -83,7 +88,17 @@ export function priceChannelLine(
 
   const label = selection?.variantLabel ?? '';
   const variant = /\d\s?(?:GB|TB)\b/i.test(label) ? label.trim() : '';
-  const detail = [variant, product.priceWarranty?.trim()].filter(Boolean).join(', ');
+  const brand = product.specSheet.basicInfo.brand;
+  const vatNote = selection?.priceVatNote ?? product.priceVatNote;
+  const vatPhrase =
+    vatNote === 'excluded'
+      ? `+ VAT as listed by ${brand}`
+      : vatNote === 'included'
+        ? `VAT included as listed by ${brand}`
+        : '';
+  const detail = [variant, vatPhrase, product.priceWarranty?.trim()]
+    .filter(Boolean)
+    .join(', ');
   return detail
     ? `(Official price in Bangladesh — ${detail})`
     : '(Official price in Bangladesh)';

@@ -338,6 +338,11 @@ const QuickLookDetail: React.FC<{
     purchaseOptions.length > 0
       ? purchaseOptions[Math.min(activePurchase, purchaseOptions.length - 1)]
       : storageOptions[activeStorage] ?? null;
+  // A variant-level VAT note (when the source marks only one configuration
+  // "+ VAT") wins over the product-level priceVatNote for that selection.
+  const selectedVariantVatNote =
+    version?.variants.find((v) => v.label === selectedOptionLabel)?.priceVatNote ??
+    product.variants?.find((v) => v.label === selectedOptionLabel)?.priceVatNote;
   // A SELECTED car variant owns the price box; cars without variants and
   // every other product keep the existing variantPrice path byte for byte.
   const resolvedPrice: ResolvedPrice =
@@ -368,6 +373,7 @@ const QuickLookDetail: React.FC<{
           // price is labelled as such while every other page keeps its
           // product-level wording.
           priceEstimated: version ? resolvedPrice.priceEstimated : undefined,
+          priceVatNote: selectedVariantVatNote,
         });
 
   // One click on a version button swaps EVERYTHING that belongs to it: its

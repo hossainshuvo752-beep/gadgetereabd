@@ -26,12 +26,16 @@ import { getPostsForProduct, postHref, type Post } from '@/lib/posts';
 export default function QuickLookGuideSection({
   guide,
   productTitle,
+  vatExcluded = false,
 }: {
   guide: QuickLookGuide;
   /** Bare product title — resolves the Quick Look slug shared by the
    *  cross-linking rule (rule 6) so related posts come from shared data,
    *  never a hardcoded list. */
   productTitle: string;
+  /** True when product data carries priceVatNote 'excluded' (on the product
+   *  or a priced variant): the price section then states the VAT wording. */
+  vatExcluded?: boolean;
 }) {
   // Reverse lookup (rule 6): posts whose relatedProducts contain THIS
   // product's slug, newest first, max 2 — then any of those the guide's
@@ -90,6 +94,11 @@ export default function QuickLookGuideSection({
               {p}
             </p>
           ))}
+          {vatExcluded && (
+            <p className="text-text-article leading-relaxed">
+              The official Bangladesh price is listed with VAT applicable on top; confirm the final price with the seller.
+            </p>
+          )}
         </div>
         {guide.keyFacts && guide.keyFacts.length > 0 && (
           <dl className="mt-6 bg-bg-light border border-text-heading/10 rounded-lg p-5 grid gap-x-8 gap-y-2 sm:grid-cols-2">

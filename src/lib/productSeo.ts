@@ -64,6 +64,10 @@ interface ProductSeoCopy {
    *  ("6GB/128GB" instead of "6/128GB") when the copy reads better at full
    *  labels and still fits the character budget. */
   keepVariantGbUnits?: boolean;
+  /** Append " (+VAT)" to the variant-price phrase when the product data
+   *  carries priceVatNote 'excluded' — only where the price-box line says so
+   *  and the finished description still fits the 150-155 target. */
+  descriptionVatNote?: boolean;
   /** Builds the Quick Look description's price phrase from EACH VERSION's
    *  cheapest priced variant — the default version first, then the others as
    *  "{shortLabel} version from about ৳X". Used by a page whose whole point is
@@ -129,7 +133,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     quickLookSpecs: '6.78-inch LTPO AMOLED, Dimensity 9500',
     titleOverride: 'Vivo X300 Pro Price in Bangladesh | Jupiter BD',
     quickLookDescriptionOverride:
-      'Vivo X300 Pro price in Bangladesh: ৳149,999 official for 16GB/512GB; unofficial 12GB/256GB about ৳110,000. 6.78-inch 120Hz LTPO AMOLED, Dimensity 9500.',
+      'Vivo X300 Pro price in Bangladesh: ৳149,999 official 16GB/512GB (+VAT); unofficial 12GB/256GB about ৳110,000. 6.78-inch 120Hz LTPO AMOLED, Dimensity 9500.',
   },
   /** Titles four models at once otherwise: TECNO sells a Camon 40 Pro (4G,
    *  Helio G100 Ultimate, 120Hz) and a Camon 40 Pro 5G (Dimensity 7300,
@@ -203,7 +207,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     quickLookSpecs: '6.83-inch 1.5K 120Hz AMOLED, 8,340mAh',
     titleOverride: 'Xiaomi Redmi Note 17 Pro Price in Bangladesh | Jupiter BD',
     quickLookDescriptionOverride:
-      'Redmi Note 17 Pro price in Bangladesh: ৳54,999 official (8GB+256GB); China version from about ৳32,000. 6.83-inch 1.5K 120Hz AMOLED, 8,340mAh battery, 5G.',
+      'Redmi Note 17 Pro price in Bangladesh: ৳54,999 official (8GB+256GB, +VAT); China version from about ৳32,000. 6.83-inch 1.5K 120Hz AMOLED, 8,340mAh, 5G.',
     descriptionFromVersionPrices: true,
     descriptionTail: 'Colors, specs and warranty.',
     shopDescriptionOverride:
@@ -215,7 +219,8 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     titleOverride: 'Realme C85 Pro Price in Bangladesh | Jupiter BD',
     descriptionFromVariantPrices: true,
     keepVariantGbUnits: true,
-    descriptionTail: '4G: 6.8-inch 120Hz AMOLED, 7,000mAh battery, 45W max wired charging.',
+    descriptionVatNote: true,
+    descriptionTail: '4G: 6.8-inch 120Hz AMOLED, 7,000mAh battery, 45W charging.',
     shopDescriptionOverride:
       'Realme C85 Pro price in Bangladesh: ৳29,999 for 6GB/128GB, ৳32,999 for 8GB/128GB and ৳29,999 for 8GB/256GB. 6.8-inch 120Hz AMOLED, 7000mAh.',
   },
@@ -471,8 +476,12 @@ export function quickLookSeoDescription(product: Product): string {
   // Products whose launch price list is the point of the page: every
   // configured price is printed, read from the data itself.
   if (copy?.descriptionFromVariantPrices) {
+    const vat =
+      copy.descriptionVatNote === true && product.priceVatNote === 'excluded'
+        ? ' (+VAT)'
+        : '';
     return withTail(
-      `${name} price in Bangladesh: ${variantPriceList(product, copy.keepVariantGbUnits === true)}.`,
+      `${name} price in Bangladesh: ${variantPriceList(product, copy.keepVariantGbUnits === true)}${vat}.`,
       copy.descriptionTail ?? availabilityTail(product)
     );
   }

@@ -118,6 +118,9 @@ export interface Product {
     price: number | null;
     oldPrice?: number;
     priceEstimated?: boolean;
+    /** Per-variant VAT wording when the source marks only one configuration
+     *  "+ VAT" (falls back to the product-level priceVatNote). */
+    priceVatNote?: 'excluded' | 'included';
   }[];
   /** Non-color purchasable option dimension (e.g. DJI "Standard" vs
    *  "Adventure Combo" bundles) rendered as variant buttons on the detail
@@ -154,6 +157,12 @@ export interface Product {
    *  'one-year warranty at Xiaomi Care'. Only text confirmed from a named
    *  source belongs here. Absent = the line carries the variant alone. */
   priceWarranty?: string;
+  /** Optional VAT wording for the price box's official channel line.
+   *  'excluded' = the source marks the listed price "+ VAT" (VAT applicable
+   *  on top); 'included' = the source states VAT is included. Absent = no
+   *  VAT wording verified, so the line is unchanged. Never store a VAT
+   *  percentage or a VAT-inclusive total here. */
+  priceVatNote?: 'excluded' | 'included';
   /** How the price number may be DESCRIBED in metadata (Quick Look
    *  description). Declared per product because "official" must never be
    *  assumed: the price note decides. 'official' = the brand's own Bangladesh
@@ -225,6 +234,9 @@ export interface Product {
       price: number | null;
       oldPrice?: number;
       priceEstimated?: boolean;
+      /** Per-variant VAT wording when the source marks only one configuration
+       *  "+ VAT" (falls back to the product-level priceVatNote). */
+      priceVatNote?: 'excluded' | 'included';
     }[];
     /** This version's sales channel when it differs from the product's (an
      *  official Bangladesh unit next to a grey import). Absent = the
@@ -732,6 +744,8 @@ export const products: Product[] = [
     status: 'available',
     priceNote:
       'Official vivo Bangladesh price for 16GB/512GB (+VAT). Unofficial 12GB/256GB units run around ৳110,000.',
+    /** vivo Bangladesh's own page prints "BDT. 1,49,999+VAT". */
+    priceVatNote: 'excluded',
     specSheet: {
       basicInfo: {
         model: 'X300 Pro',
@@ -2873,6 +2887,9 @@ export const products: Product[] = [
     status: 'available',
     priceNote:
       'Official Bangladesh price: ৳36,999 for 8GB/256GB (Star Tech product listing and MobileDokan official price, both checked 24 October 2026; the MobileDokan page was updated 21 September 2026). Unofficial imports: 6GB/128GB ৳24,000 and 8GB/256GB ৳31,000 (MobileDokan.co, page updated 24 October 2026; Apple Gadgets BD lists 6GB/128GB at ৳30,499 and 8GB/256GB at ৳29,499, Rio International lists both within ৳25,499–৳34,499, all checked 24 October 2026), while MobileDokan.com lists the 8GB/256GB import at ৳34,000 (page updated 21 September 2026). Only import sizes with a MobileDokan price and a second Bangladesh retailer are offered. Imports carry no Xiaomi Bangladesh warranty.',
+    /** Xiaomi Bangladesh's own phone listing prints "BDT 36,999 (+VAT)";
+     *  the official version is the priced one, imports stay unofficial. */
+    priceVatNote: 'excluded',
     priceCheckedAt: '2026-10-24',
     /**
      * Verified on Xiaomi Global's own Redmi Note 15 5G spec page (opened
@@ -3222,7 +3239,9 @@ export const products: Product[] = [
      * nowhere, so it is not offered.
      */
     variants: [
-      { label: '256GB', price: 46999 },
+      /** Xiaomi Bangladesh's phone listing prints "Starting from BDT 46,999
+       *  (+VAT)" — the 8GB/256GB starting configuration only. */
+      { label: '256GB', price: 46999, priceVatNote: 'excluded' },
       { label: '512GB', price: 59999 },
     ],
   },
@@ -3301,6 +3320,9 @@ export const products: Product[] = [
      *  one-year official warranty claimed at a realme service centre, which
      *  matches realme's 12-month handset term. */
     priceWarranty: 'one-year official warranty at a realme service centre',
+    /** realme Bangladesh's own BDT 29,999 / 32,999 listing is marked
+     *  "+ VAT Applicable". */
+    priceVatNote: 'excluded',
     priceNote:
       'Official realme Bangladesh prices, checked on 7 December 2026: ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB (+ VAT applicable) on realme’s own Bangladesh listing. realme Bangladesh publishes no price for 8GB/256GB and no official-channel retailer prices it either, so no figure is shown for that configuration. The launch prices of ৳20,999/৳22,999/৳24,999 (November 2025) are history and no longer the current prices. Retail prices may vary slightly by seller.',
     priceCheckedAt: '2026-12-07',
@@ -3541,6 +3563,9 @@ export const products: Product[] = [
     priceChannel: 'official',
     priceNote:
       'The Official/Global version price is the official Bangladesh launch price for the 8GB + 256GB variant. China-version prices are approximate unofficial market prices as of early October 2026 and vary by seller.',
+    /** Xiaomi Bangladesh's own phone listing prints "BDT 54,999 (+VAT)"
+     *  (the official/global version; the China import stays unofficial). */
+    priceVatNote: 'excluded',
     priceCheckedAt: '2026-11-06',
     specSheet: {
       basicInfo: {
@@ -4051,6 +4076,9 @@ export const products: Product[] = [
     /** Data only — never rendered (see the price-box rule in memory.md). */
     priceNote:
       'Official launch prices in Bangladesh. Retail prices may vary slightly by seller.',
+    /** vivo Bangladesh's own V80 page prints "BDT. 79,999+ VAT" and
+     *  "BDT. 89,999+ VAT" for the two configurations. */
+    priceVatNote: 'excluded',
     priceCheckedAt: '2026-11-14',
     /** No stock claim is made on the page, so the Offer carries a price but no
      *  availability value. */
