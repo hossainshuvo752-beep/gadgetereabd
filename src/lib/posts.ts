@@ -618,20 +618,21 @@ export const posts: Post[] = [
     // Retitled 2026-10-20 for the query people actually type ("Apple
     // HomeView Bangladesh"). The slug never changes. Still absolute at 58
     // chars, and the post keeps its own Bangladesh section.
-    // Retitled 2026-11-14 for the launch (was "US Price, Release Date &
-    // Bangladesh Status"): "release date" is now history, and the post is the
-    // launch explainer while the Quick Look page owns the price/spec lookup.
-    // The slug NEVER changes. 56 chars, rendered absolute (no brand suffix).
-    title: 'Apple HomeView Launch: Price, Apps and Bangladesh Status',
+    // Retitled 2026-11-14 for the launch, then 2026-12-24 to split intent
+    // from the Quick Look page: the post is the launch, apps and
+    // Bangladesh-status piece; the Quick Look page owns price, specs and
+    // availability. No price as the main hook, no Bangladesh price claim.
+    // The slug NEVER changes. 58 chars, rendered absolute (no brand suffix).
+    title: 'Apple HomeView Launch: Apps, Siri AI and Bangladesh Status',
     slug: 'apple-homeview-price-release-date-features',
-    metaTitle: 'Apple HomeView Launch: Price, Apps and Bangladesh Status',
+    metaTitle: 'Apple HomeView Launch: Apps, Siri AI and Bangladesh Status',
     metaTitleAbsolute: true,
     metaDescription:
-      'Apple HomeView is on sale from 13 November at $299. What the launch reviews say, what the missing App Store blocks, and why Bangladesh still waits.',
+      'Apple HomeView is out: what launched on 13 November, how the app situation works without an App Store, and why Bangladesh still has no official sale here.',
     metaKeywords:
-      'apple homeview, apple homeview launch, apple homeview price, apple homeview app store, apple homeview bangladesh, apple smart display, siri ai, apple home',
+      'apple homeview, apple homeview launch, apple homeview apps, apple homeview app store, apple homeview bangladesh, apple smart display, siri ai, apple home',
     excerpt:
-      "Apple HomeView is on sale from 13 November at $299 — but not in Bangladesh and not in the EU. Here is the launch price, what the reviews say and who should wait.",
+      "Apple HomeView is out from 13 November, but not in Bangladesh or the EU. What launched, how apps work without an App Store, and who should wait.",
     category: 'Explainer',
     author: 'Jupiter BD Team',
     date: 'Oct 19, 2026',
@@ -669,27 +670,15 @@ export const posts: Post[] = [
       },
     ],
     content: `
-      <p><strong>Updated 14 November 2026:</strong> Apple HomeView went on sale on 13 November 2026, a month after pre-orders opened. The first reviews landed the day before launch, and the device is now shipping in eight markets — but not in Bangladesh, and not in the EU.</p>
+      <p><strong>Updated 24 December 2026:</strong> Apple HomeView went on sale on 13 November 2026, a month after pre-orders opened — in eight markets, but not in Bangladesh and not in the EU. This post covers what actually launched, how the app situation works without an App Store, and what buyers in Bangladesh can and cannot get; the US and UK price tables live on our <a href="/quick-look/apple-homeview-smart-display">Apple HomeView Quick Look page</a>.</p>
 
-      <p>Apple HomeView is Apple's first dedicated smart home display. It has a 7-inch square screen, costs $299 in the US and £299 in the UK, and is built around Siri AI as a control screen for your home, a video-call screen and a music speaker. Apple announced it on October 13 at its &ldquo;Welcome Home&rdquo; event, and pre-orders opened the same day.</p>
+      <p>HomeView is Apple's first dedicated smart home display: a 7-inch square Liquid Retina screen built around Siri AI as a control screen for your home, a video-call screen and a music speaker. It was announced on October 13 at Apple's &ldquo;Welcome Home&rdquo; event alongside a new Apple TV 4K and HomePod mini 2, and it is the app situation — not the hardware — that shaped most of the early coverage.</p>
 
       <h2>What Is Apple HomeView?</h2>
       <p>HomeView is a smart display with a 7-inch Liquid Retina screen. It comes in two versions: a tabletop version with a built-in speaker base, and a wall-mounted version. Apple presents it as a hub for controlling the home, making FaceTime calls and playing media. It was announced together with a new Apple TV 4K and HomePod mini 2, so it is one part of a wider smart home push. Pricing and dates for those two products are not covered here, so check Apple's site for them.</p>
 
       <h2>Apple HomeView Price and Release Date</h2>
-      <p>Both versions cost $299 in the US and £299 in the UK, and both went on sale on 13 November 2026. Prices are before tax. Apple's stores in the other launch markets list their own local prices — India at ₹39,900 and Singapore at S$399, for example — so a dollar figure from this article will not match a receipt in those countries.</p>
-      <h3>Wall Mount Cost</h3>
-      <p>The wall-mounted version needs a separate mount from Schneider Home:</p>
-      <ul>
-        <li>Power Mount USB-C Wall Connector: from $59.95</li>
-        <li>Power Mount AC Wired: from $79.95</li>
-        <li>Power Mount PoE Wired: $129.95, arriving in early 2027</li>
-      </ul>
-      <p>So the cheapest wall-mounted setup costs $358.95 ($299 plus $59.95), and with the AC Wired mount it is $378.95. The tabletop version does not need a mount. Prices are before tax and shipping. Check Apple's page for what is included in the box.</p>
-      <figure>
-        <img src="/images/posts/apple-homeview-price-release-date-features/wall-mount.webp" alt="Render of the silver Apple HomeView mounted on a wall above a wooden counter" width="1376" height="768" loading="lazy" decoding="async">
-        <figcaption>Render based on Apple’s announced design, not a photograph.</figcaption>
-      </figure>
+      <p>Apple's US and UK prices, the separate wall-mount costs and the full setup table are in our <a href="/quick-look/apple-homeview-smart-display">Apple HomeView Quick Look page</a>.</p>
 
       <h2>Is Apple HomeView Available in Bangladesh?</h2>
       <p>No. HomeView went on sale on 13 November 2026 in eight markets, and Bangladesh is not one of them. Apple has never announced a local price, release date or warranty for it. Any unit sold here is an unofficial import, which can mean no Apple warranty or local support, and a unit sourced from the US, Australia or the UK may arrive with a plug this country does not use. We will update this post if Apple announces a Bangladesh launch. We do not convert the US price into taka, because import costs and shop margins would change the real price.</p>
