@@ -1667,6 +1667,16 @@ const guides: Record<string, QuickLookGuide> = {
         answer:
           'The 1TB disc edition is ৳100,000 in Bangladesh at Star Tech, down from a ৳105,000 regular price.',
       },
+      {
+        question: 'What does “PS5 Slim Disc Edition 1TB” mean?',
+        answer:
+          'It describes the single console configuration in our product data: Sony’s revised PS5 Slim in the Disc Edition, with a detachable UHD Blu-ray drive and 1TB of built-in custom NVMe storage that can be expanded through the internal M.2 slot.',
+      },
+      {
+        question: 'Is there a separate PS5 Slim variant for 2026?',
+        answer:
+          'Our product data lists one PS5 Slim model — the Disc Edition with 1TB storage, released in November 2023 — and does not list a separate 2026 hardware variant. Searches that add “2026” point to this same console.',
+      },
     ],
     links: [
       {
