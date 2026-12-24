@@ -5871,9 +5871,14 @@ const guides: Record<string, QuickLookGuide> = {
           'The 6GB/128GB unit is ৳29,999 and the 8GB/128GB is ৳32,999; the 8GB/256GB size is listed by realme without a published Bangladesh price. Only memory and storage change: the Snapdragon 685 chip, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera, the 8MP front camera and the 7000mAh battery are the same in all configurations.',
       },
       {
-        question: 'Is the Realme C85 Pro a 5G phone?',
+        question: 'Does the Realme C85 Pro have 5G?',
         answer:
           'No. It is 4G LTE only, with dual nano-SIM support and no 5G bands, because the Snapdragon 685 is a 4G chip. realme’s 5G handset in this family is the Realme C85 5G, a separate model with a MediaTek Dimensity 6300 and an LCD screen.',
+      },
+      {
+        question: 'Does the Realme C85 Pro also go by IP69 Pro or RMX5555?',
+        answer:
+          'They are not separate models. “IP69 Pro” is realme’s name for the phone’s combined IP66, IP68, IP69 and IP69K water-resistance ratings, and RMX5555 is the model number realme lists for the C85 Pro.',
       },
       {
         question: 'What is the difference between the Realme C85 Pro and the Realme C85 5G?',
@@ -5901,7 +5906,7 @@ const guides: Record<string, QuickLookGuide> = {
           'Parrot Purple and Peacock Green. Both colours are listed across all three memory sizes, and the gallery on this page shows three photos of each.',
       },
       {
-        question: 'রিয়েলমি সি৮৫ প্রো-এর দাম কত?',
+        question: 'realme c85 pro দাম কত?',
         answer:
           'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳29,999 (৬জিবি/১২৮জিবি) এবং ৳32,999 (৮জিবি/১২৮জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ৮জিবি/২৫৬জিবি সংস্করণটি রিয়েলমির তালিকায় আছে, কিন্তু রিয়েলমি বাংলাদেশ এর কোনো দাম প্রকাশ করেনি। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন, ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
       },
