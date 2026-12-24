@@ -952,17 +952,19 @@ export const products: Product[] = [
     ],
     views: 1900,
     dateAdded: '2026-02-10',
-    isDeal: true,
-    price: 45499,
-    priceStatus: 'on-sale',
-    /** Pickaboo's promo on the official Infinix Bangladesh price — the same
-     *  official channel, at a discount. */
+    price: 49999,
+    priceStatus: 'official',
     priceChannel: 'official',
-    oldPrice: 49999,
+    oldPrice: null,
     priceEstimated: false,
     status: 'available',
+    /** Rechecked 24 December 2026: Infinix Bangladesh's own listing shows
+     *  BDT 49,999.00 for the 8GB(+8 extended)/256GB unit, and The Business
+     *  Standard's 11 March 2026 launch report gives the same figure. The old
+     *  ৳45,499 was Pickaboo's BDT 4,500 checkout discount on an Out of Stock
+     *  listing, not a live purchasable price, so it is no longer shown. */
     priceNote:
-      'Current Pickaboo promo price of ৳45,499 (official Infinix Bangladesh price ৳49,999) for 8GB(+8 extended)/256GB — on deal.',
+      'Official Infinix Bangladesh price ৳49,999 for 8GB(+8 extended)/256GB (Infinix Bangladesh official listing and The Business Standard 11 March 2026 launch report, both checked 24 December 2026). Pickaboo\'s official-seller listing was out of stock and showed a separate BDT 4,500 checkout discount (~৳45,499) when checked on 24 December 2026, so no promo price is quoted here. Infinix\'s own listing states no VAT wording.',
     specSheet: {
       basicInfo: {
         model: 'Note 60 Pro',

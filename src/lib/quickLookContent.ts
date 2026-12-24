@@ -1115,21 +1115,21 @@ const guides: Record<string, QuickLookGuide> = {
     productName: 'Infinix Note 60 Pro',
     heading: 'Infinix Note 60 Pro Price in Bangladesh: Full Guide',
     lead:
-      'The Infinix Note 60 Pro is Infinix\'s early-2026 performance midranger — a 6500mAh battery with 90W charging, a 144Hz 4500-nit AMOLED and a Snapdragon 7s Gen 4 — currently on a Pickaboo promo at ৳45,499, down from the official ৳49,999.',
+      'The Infinix Note 60 Pro is Infinix\'s early-2026 performance midranger — a 6500mAh battery with 90W charging, a 144Hz 4500-nit AMOLED and a Snapdragon 7s Gen 4 — officially priced at ৳49,999 in Bangladesh for the 8GB(+8 extended)/256GB configuration.',
     overview: [
-      'The Note 60 Pro is what Infinix pitches when buyers want flagship-adjacent features without flagship money: a 6.78-inch 144Hz AMOLED that peaks at 4500 nits, a Snapdragon 7s Gen 4 chip, a 6500mAh battery with both 90W wired and 30W wireless charging, and an IP64-rated aluminum-framed body. It launched in February 2026 and is currently on deal in Bangladesh.',
-      'This guide covers the promo-versus-official pricing situation (which matters here more than usual), what the wireless charging at this price bracket means, and what to verify — the IP64 rating and software experience are the two areas where this phone makes trade-offs other comparably priced phones don\'t.',
+      'The Note 60 Pro is what Infinix pitches when buyers want flagship-adjacent features without flagship money: a 6.78-inch 144Hz AMOLED that peaks at 4500 nits, a Snapdragon 7s Gen 4 chip, a 6500mAh battery with both 90W wired and 30W wireless charging, and an IP64-rated aluminum-framed body. It launched in February 2026 and is officially priced at ৳49,999 in Bangladesh.',
+      'This guide covers what the official price buys, what the wireless charging at this price bracket means, and what to verify — the IP64 rating and software experience are the two areas where this phone makes trade-offs other comparably priced phones don\'t.',
     ],
     priceSection: {
       heading: 'Infinix Note 60 Pro price in Bangladesh',
       paragraphs: [
-        'The official Infinix Bangladesh price is ৳49,999 for 8GB(+8 extended)/256GB, but the current Pickaboo promo price is ৳45,499 — around a ৳4,500 saving for buyers who order while the deal runs. The listed configuration uses extended RAM (8GB physical + 8GB extended from storage); the spec sheet also shows a 12GB tier for other markets, but local official stock is the 8GB+8 configuration.',
+        'The official Infinix Bangladesh price is ৳49,999 for 8GB(+8 extended)/256GB (Infinix Bangladesh\'s official listing, checked 24 December 2026; The Business Standard\'s 11 March 2026 launch report gives the same figure). The listed configuration uses extended RAM (8GB physical + 8GB extended from storage); the spec sheet also shows a 12GB tier for other markets, but local official stock is the 8GB+8 configuration.',
         'A few notes on the price context: Infinix availability is officially limited to select markets (a listed limitation), so authorized channel stock is the warranty-backed route and grey alternatives come and go. Storage is a single 256GB tier — there\'s no expandable slot, so the tier list is really the variant list. Colors: Mist Titanium, Frost Silver, Torino Black and Solar Orange.',
       ],
     },
     keyFacts: [
       { term: 'Official price (8GB+8/256GB)', detail: '৳49,999' },
-      { term: 'Current promo price', detail: '৳45,499 at Pickaboo (on deal)' },
+      { term: 'Configuration', detail: '8GB (+8GB extended RAM) / 256GB' },
       { term: 'Battery', detail: '6500mAh, 90W wired / 30W wireless' },
       { term: 'Chip', detail: 'Snapdragon 7s Gen 4 (4nm)' },
     ],
@@ -1165,7 +1165,7 @@ const guides: Record<string, QuickLookGuide> = {
         'Battery-first buyers: 6500mAh with 90W wired AND 30W wireless is the standout spec combination at this price.',
         'Outdoor users: the 4500-nit AMOLED stays readable in direct sun where mid-range panels usually wash out.',
         'Infinix/XOS ecosystem buyers: Folax AI assistant and the writing tools give real utility to the AI budget.',
-        'Deal-timing shoppers: at the current ৳45,499 Pickaboo promo, the value equation beats last-generation rivals.',
+        'Buyers who want wireless charging under ৳50,000: 90W wired plus 30W wireless is unusual at the ৳49,999 official price.',
       ],
       skip: [
         'Swimmers and shower-listeners: IP64 is splash/dust only — no submersion protection.',
@@ -1182,7 +1182,7 @@ const guides: Record<string, QuickLookGuide> = {
         '4nm Snapdragon 7s Gen 4 with useful AI features',
         '50MP main camera with OIS + 4K video',
         'Gorilla Glass 7i and an aluminum frame',
-        'On-deal pricing: ৳45,499 vs the ৳49,999 official price',
+        'Official Bangladesh pricing: ৳49,999 for 8GB(+8 extended)/256GB',
       ],
       cons: [
         'IP64 only — no full water submersion protection (listed limitation)',
@@ -1195,7 +1195,7 @@ const guides: Record<string, QuickLookGuide> = {
     buyingTips: {
       heading: 'Buying the Note 60 Pro in Bangladesh: what to know',
       paragraphs: [
-        'The pricing situation here requires attention: the promo ৳45,499 at Pickaboo is a real saving against the official ৳49,999, but promo windows end — verify the deal is still live before ordering, and confirm the unit ships as the 8GB+8 extended RAM/256GB configuration. Since Infinix officially sells only in select markets, warranty claims in Bangladesh depend on buying through authorized local stock — grey imports of the 12GB variant exist but carry no local claim route.',
+        'The official Infinix Bangladesh price is ৳49,999 for the 8GB(+8 extended)/256GB configuration; no current discount is quoted here. Since Infinix officially sells only in select markets, warranty claims in Bangladesh depend on buying through authorized local stock — grey imports of the 12GB variant exist but carry no local claim route.',
         'Before paying, run the standard checks: *#06# IMEI against the box and invoice, PTA/network approval for local SIMs, and a hands-on test of the 4500-nit brightness outdoors (step outside the shop — few demo units do it justice under indoor lighting), the 90W charging speed with the bundled adapter, and the wireless-charging pad. If your priorities are battery, display and charging tech, this is one of the best-equipped sub-৳50,000 phones in Bangladesh right now.',
       ],
     },
@@ -1203,7 +1203,7 @@ const guides: Record<string, QuickLookGuide> = {
       {
         question: 'What is the Infinix Note 60 Pro price in Bangladesh?',
         answer:
-          'The official Infinix Bangladesh price is ৳49,999 for 8GB(+8 extended)/256GB. A current Pickaboo promo brings it to ৳45,499 while the deal runs.',
+          'The official Infinix Bangladesh price is ৳49,999 for 8GB(+8 extended)/256GB, checked on 24 December 2026 against Infinix Bangladesh\'s own listing and The Business Standard\'s launch report.',
       },
       {
         question: 'Does the Note 60 Pro support wireless charging?',
@@ -1229,7 +1229,7 @@ const guides: Record<string, QuickLookGuide> = {
     links: [
       {
         label: 'Infinix Note 60 Pro — Shop page',
-        description: 'The full Shop listing with the current deal price',
+        description: 'The full Shop listing with the official price',
         href: '/shop/infinix-note-60-pro',
       },
       {
