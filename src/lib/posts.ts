@@ -483,10 +483,10 @@ export const posts: Post[] = [
     readTime: '7 min read',
     views: 600,
     imageAlt:
-      'AI-generated illustration, not a photograph: Realme C85 Pro in Peacock Green and Parrot Purple, rear view',
+      'realme marketing render, not a photograph: Realme C85 Pro in Parrot Purple and Peacock Green, rear view',
     heroImage: '/images/posts/realme-c85-pro-review-worth-it-bangladesh/hero.webp',
     heroCaption:
-      'AI-generated illustration, not a photograph: Realme C85 Pro in Peacock Green and Parrot Purple.',
+      'realme marketing render, not a photograph: Realme C85 Pro in Parrot Purple and Peacock Green, rear view.',
     // The Quick Look page exists, so this field gives BOTH directions: the
     // post's "Products mentioned" cards and the Quick Look page's
     // "From our blog" link back to this review.
@@ -509,7 +509,7 @@ export const posts: Post[] = [
       <h2>Realme C85 Pro Price and Variants in Bangladesh</h2>
       <p>realme Bangladesh currently lists the C85 Pro at <strong>৳29,999 for 6GB RAM + 128GB storage</strong> and <strong>৳32,999 for 8GB RAM + 128GB storage</strong>, each marked “+ VAT Applicable”. realme's listing also shows an 8GB RAM + 256GB storage size, but realme Bangladesh publishes no price for it, and no official-channel retailer we opened prices that configuration — so there is no taka figure for 8GB/256GB on this page or our Quick Look page.</p>
       <p>These are not the November 2025 launch prices. When the C85 Pro launched in Bangladesh in the first week of November 2025, the three configurations opened at <strong>৳20,999 (6GB/128GB)</strong>, <strong>৳22,999 (8GB/128GB)</strong> and <strong>৳24,999 (8GB/256GB)</strong>. Those are dated launch figures kept here as history; they are no longer what realme lists today.</p>
-      <p>The phone comes in two colours, Parrot Purple and Peacock Green, and both are offered across the priced configurations. For the full spec sheet, colours and variants in one place, see our <a href="/quick-look/realme-c85-pro">Realme C85 Pro price in Bangladesh</a> page.</p>
+      <p>Colours: Parrot Purple and Peacock Green; confirm the colour you want for your configuration with the seller. For the full spec sheet, colours and variants in one place, see our <a href="/quick-look/realme-c85-pro">Realme C85 Pro price in Bangladesh</a> page.</p>
 
       <h2>Display: 6.8-inch 120Hz AMOLED</h2>
       <p>The C85 Pro has a 6.8-inch AMOLED display with a 1080 x 2344 resolution, 60Hz and 120Hz refresh modes, 180Hz touch sampling and a 4000-nit peak brightness rating, with 1200 nits in high-brightness mode and full DCI-P3 coverage. realme does not publish the glass brand or the frame and back materials, so those rows are left out rather than guessed.</p>
@@ -517,30 +517,30 @@ export const posts: Post[] = [
 
       <h2>Design, Colors and Ports</h2>
       <figure class="my-6">
-        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/side-and-bottom-edges.webp" alt="AI-generated illustration, not a photograph: the C85 Pro's side and bottom edges, SIM tray and USB-C port" class="rounded-lg w-full" loading="lazy" />
-        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph.</figcaption>
+        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/side-and-bottom-edges.webp" alt="realme marketing render, not a photograph: side and bottom edges of the C85 Pro, showing the buttons, USB-C port, SIM tray and speaker grille" class="rounded-lg w-full" loading="lazy" />
+        <figcaption class="mt-2 text-xs text-text-body">realme marketing render, not a photograph: side and bottom edges of the C85 Pro, showing the buttons, USB-C port, SIM tray and speaker grille.</figcaption>
       </figure>
-      <p>The phone measures 164.40 x 77.99 x 8.09mm and weighs 205g. It comes in Parrot Purple and Peacock Green. The bottom edge has a USB-C 2.0 port with OTG, a single loudspeaker and the SIM tray; the side-mounted fingerprint sensor sits in the power button, with the volume buttons on the side. realme lists no 3.5mm headphone jack, and the Bangladesh unit has no NFC.</p>
+      <p>The phone measures 164.40 x 77.99 x 8.09mm and weighs 205g. The bottom edge has a USB-C 2.0 port with OTG, a single loudspeaker and the SIM tray; the side-mounted fingerprint sensor sits in the power button, with the volume buttons on the side. realme lists no 3.5mm headphone jack, and the Bangladesh unit has no NFC.</p>
 
       <h2>Battery, Charging and Durability</h2>
       <figure class="my-6">
-        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/battery-water-splash.webp" alt="AI-generated illustration, not a photograph: Realme C85 Pro phones with a 7000mAh graphic and water splash" class="rounded-lg w-full" loading="lazy" />
-        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph.</figcaption>
+        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/battery-water-splash.webp" alt="realme marketing render, not a photograph: Realme C85 Pro phones in Parrot Purple and Peacock Green around a 7000mAh graphic and water splash" class="rounded-lg w-full" loading="lazy" />
+        <figcaption class="mt-2 text-xs text-text-body">realme marketing render, not a photograph: Realme C85 Pro phones in Parrot Purple and Peacock Green around a 7000mAh graphic and water splash.</figcaption>
       </figure>
       <h3>7,000mAh battery and 45W wired charging</h3>
-      <p>The battery is rated at 7,000mAh typical using silicon-carbon chemistry. Wired charging is listed at 45W maximum, with 10W reverse wired charging and bypass charging. We have not timed a full charge, so there is no charge-time figure here; the 205g weight is the trade-off realme's own dimensions show for the large cell.</p>
+      <p>The battery is rated at 7,000mAh typical using silicon-carbon chemistry. Wired charging is listed at 45W maximum, with 10W reverse wired charging and bypass charging. We have not timed a full charge, so there is no charge-time figure here.</p>
       <h3>IP66, IP68, IP69 and IP69K: realme's “IP69 Pro”</h3>
       <p>realme certifies the C85 Pro to IP66, IP68, IP69 and IP69K for dust and water protection, plus MIL-STD-810H for shock, and markets the combined water rating as “IP69 Pro”. Those are laboratory ratings: the warranty does not cover liquid damage, and the seals can weaken with drops, age and use, so do not treat the phone as invincible in water. realme's Bangladesh specification page names no specific AI feature for this model, so none is claimed here.</p>
 
       <h2>Camera: single 50MP rear, 8MP front</h2>
       <figure class="my-6">
-        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/rear-camera-module.webp" alt="AI-generated illustration, not a photograph: the Realme C85 Pro rear camera module" class="rounded-lg w-full" loading="lazy" />
-        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph.</figcaption>
+        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/rear-camera-module.webp" alt="realme marketing render, not a photograph: close-up of the Realme C85 Pro rear camera module" class="rounded-lg w-full" loading="lazy" />
+        <figcaption class="mt-2 text-xs text-text-body">realme marketing render, not a photograph: close-up of the Realme C85 Pro rear camera module.</figcaption>
       </figure>
       <p>The rear camera is a single 50MP sensor with an f/1.8 lens, a 75-degree field of view and autofocus; there is no ultra-wide, macro or telephoto lens. The front camera is 8MP f/2.0. Video is listed up to 1080p at 30fps from the rear, with 720p slow motion at 120fps, and 1080p at 30fps from the front. We have not tested the camera, so this article makes no claim about its photo or video quality.</p>
       <figure class="my-6">
         <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/camera-in-use.webp" alt="AI-generated illustration, not a photograph: hands holding a phone to photograph paragliders above a rocky coast" class="rounded-lg w-full" loading="lazy" />
-        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph.</figcaption>
+        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph: hands holding a phone to photograph paragliders above a rocky coast.</figcaption>
       </figure>
       <p>Where a camera in this price class often shows its limits is low light: brighter daylight scenes are usually easier for a 50MP main sensor, while indoor evening shots tend to lose detail. That is a general expectation, not a result from this phone, since we did not test it. Check the camera app's photo and video modes on a demo unit if you plan to shoot a lot at night.</p>
 
@@ -603,7 +603,8 @@ export const posts: Post[] = [
       },
       {
         question: 'What colors does the Realme C85 Pro come in?',
-        answer: 'It comes in Parrot Purple and Peacock Green.',
+        answer:
+          'Colours: Parrot Purple and Peacock Green; confirm the colour you want for your configuration with the seller.',
       },
       {
         question: 'How big is the Realme C85 Pro battery and how fast does it charge?',
