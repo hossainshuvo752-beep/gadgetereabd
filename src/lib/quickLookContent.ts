@@ -5682,7 +5682,7 @@ const guides: Record<string, QuickLookGuide> = {
     summaryBn:
       'বাংলাদেশে রিয়েলমি সি৮৫ প্রো-এর অফিসিয়াল দাম ৳29,999 (৬জিবি/১২৮জিবি) এবং ৳32,999 (৮জিবি/১২৮জিবি), সঙ্গে এক বছরের অফিসিয়াল ওয়ারেন্টি। ৮জিবি/২৫৬জিবি সংস্করণটি রিয়েলমির তালিকায় আছে, কিন্তু রিয়েলমি বাংলাদেশ এর কোনো দাম প্রকাশ করেনি — তাই এই পেজে ওই সংস্করণের দাম দেওয়া নেই। ফোনটিতে ৬.৮ ইঞ্চি ১২০Hz AMOLED ডিসপ্লে, ৫০ মেগাপিক্সেল ক্যামেরা, ৭০০০mAh ব্যাটারি ও ৪৫W চার্জিং আছে। এটি ৪জি ফোন — ৫জি নেই, এবং বাংলাদেশের ইউনিটে NFC নেই।',
     overview: [
-      'This page covers one phone: the Realme C85 Pro, model number RMX5555. It is not the Realme C85 5G — a different handset with an LCD screen, a MediaTek chip and a 5G modem — and it is not the later Realme C85 4G, which shares the Snapdragon 685 but keeps an LCD panel. The AMOLED display is what separates the Pro from both of them. realme launched it in Bangladesh in the first week of November 2025 in two colours, Parrot Purple and Peacock Green.',
+      'This page covers one phone: the Realme C85 Pro. It is not the Realme C85 5G — a different handset with an LCD screen, a MediaTek chip and a 5G modem — and it is not the later Realme C85 4G, which shares the Snapdragon 685 but keeps an LCD panel. The AMOLED display is what separates the Pro from both of them. realme launched it in Bangladesh in the first week of November 2025 in two colours, Parrot Purple and Peacock Green.',
       'The body measures 164.40mm tall, 77.99mm wide and 8.09mm thick, and it weighs about 205g — heavy for a 6.8-inch phone, and most of that weight is the 7000mAh cell. The screen is rated at 4000 nits peak brightness with 1200 nits in high-brightness mode, covers 100% of DCI-P3 and samples touch at 180Hz. realme certifies the phone to IP66, IP68, IP69 and IP69K and to MIL-STD-810H for shock, and markets the combination as “IP69 Pro”. Those are laboratory ratings: the warranty does not cover liquid damage, and water resistance weakens as the phone ages.',
       'Three omissions matter more than any single feature. There is no 5G, because the Snapdragon 685 is a 4G-only chip; there is no ultra-wide, macro or telephoto camera, only the one 50MP rear lens; and the Bangladesh unit carries no NFC, which realme’s own Bangladesh specification page lists as unsupported even though its marketing page mentions NFC. realme also publishes no memory-card slot for this model, while GSMArena and some Bangladesh retailers describe a hybrid tray shared with the second SIM — so treat expandable storage as something to confirm on the unit. Bluetooth is 5.0 and Wi-Fi is 802.11ac.',
     ],
@@ -5863,7 +5863,7 @@ const guides: Record<string, QuickLookGuide> = {
       heading: 'Buying notes for Bangladesh',
       paragraphs: [
         'Choose the configuration by memory, because that is the only thing that changes. The 6GB/128GB unit is listed at ৳29,999 and the 8GB/128GB at ৳32,999, and both share the Snapdragon 685, the 6.8-inch 120Hz AMOLED screen, the 50MP rear camera and the 7000mAh battery. If the phone is for calls, messaging and streaming, the memory in the entry model does the same job; the 8GB units matter if you keep many apps open at once. The 8GB/256GB size is listed too, but with no published Bangladesh price, so do not assume it costs the same as the entry model — get its figure in writing from the shop.',
-        'Check that you are buying the official Bangladesh unit. The model number for the C85 Pro is RMX5555, and the one-year warranty is claimed at a realme service centre rather than through the shop, so ask for the warranty card and an invoice that names the exact configuration and colour. Both colours, Parrot Purple and Peacock Green, are sold in the priced memory sizes.',
+        'Check that you are buying the official Bangladesh unit. The one-year warranty is claimed at a realme service centre rather than through the shop, so ask for the warranty card and an invoice that names the exact configuration and colour. Both colours, Parrot Purple and Peacock Green, are sold in the priced memory sizes.',
         'Confirm the things this phone does not have before you pay: no 5G, no NFC, no 3.5mm headphone jack and no second rear camera. Try the side-mounted fingerprint sensor on the unit itself, since realme’s specification page does not list a fingerprint type, and check the SIM tray if you were planning to add a memory card — realme publishes no card slot for this model while GSMArena describes a hybrid tray. As with any handset, dial *#06# and match the IMEI against the box and the invoice.',
       ],
     },
@@ -5884,11 +5884,6 @@ const guides: Record<string, QuickLookGuide> = {
         question: 'Does the Realme C85 Pro have 5G?',
         answer:
           'No. It is 4G LTE only, with dual nano-SIM support and no 5G bands, because the Snapdragon 685 is a 4G chip. realme’s 5G handset in this family is the Realme C85 5G, a separate model with a MediaTek Dimensity 6300 and an LCD screen.',
-      },
-      {
-        question: 'Does the Realme C85 Pro also go by IP69 Pro or RMX5555?',
-        answer:
-          'They are not separate models. “IP69 Pro” is realme’s name for the phone’s combined IP66, IP68, IP69 and IP69K water-resistance ratings, and RMX5555 is the model number realme lists for the C85 Pro.',
       },
       {
         question: 'What is the difference between the Realme C85 Pro and the Realme C85 5G?',
