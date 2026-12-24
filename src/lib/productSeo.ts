@@ -351,7 +351,7 @@ const seoCopy: Record<string, ProductSeoCopy> = {
     quickLookSpecs: '75% hot-swap layout, tri-mode wireless',
     titleOverride: 'AULA F75 Pro Price in Bangladesh | Jupiter BD',
     quickLookDescriptionOverride:
-      'AULA F75 Pro price in Bangladesh: ৳5,200 retail (F75 line about ৳5,199–৳6,200 by switch). 75% hot-swap layout with PBT keycaps, tri-mode wireless, USB-C.',
+      'AULA F75 Pro price in Bangladesh: ৳5,200 retail. 75% hot-swap layout with PBT keycaps, gasket mount, tri-mode wireless (USB-C, 2.4GHz, Bluetooth 5.0).',
   },
   'samsung-galaxy-tab-s10-ultra': {
     shopSpecs: 'Large display, S Pen support, flagship performance',
