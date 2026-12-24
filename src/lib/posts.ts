@@ -463,34 +463,30 @@ export const posts: Post[] = [
 
   {
     id: 12,
-    title: 'Realme C85 Pro Review: Is It Worth ৳20,999 in Bangladesh?',
+    title: 'Realme C85 Pro Review: Price, Specs & Verdict in Bangladesh',
     slug: 'realme-c85-pro-review-worth-it-bangladesh',
-    /** NOINDEX until rewritten (owner decision, 7 December 2026): the title,
-     *  description and body still quote the ৳20,999 November 2025 launch
-     *  price, while the phone now lists at ৳29,999 for 6GB/128GB and ৳32,999
-     *  for 8GB/128GB. The post stays live with a followed noindex tag and is
-     *  left out of sitemap.xml; nothing else about it changes. */
+    /** NOINDEX per owner decision (7 December 2026, reconfirmed 24 December
+     *  2026): the rewritten text carries current prices, but the post stays
+     *  live with a followed noindex tag and out of sitemap.xml until the
+     *  owner says otherwise. */
     noindex: true,
-    // Owner-specified exact meta title, including the brand suffix — the
-    // only post allowed to end in " | Jupiter BD" (see the documented
-    // TITLE_SUFFIX_EXCEPTIONS entry in scripts/check-seo-metadata.js).
-    metaTitle: 'Realme C85 Pro Review: Worth It in Bangladesh? | Jupiter BD',
+    metaTitle: 'Realme C85 Pro Review: Price, Specs & Verdict in Bangladesh',
     metaDescription:
-      'Realme C85 Pro review for Bangladesh: AMOLED 120Hz display, 7,000mAh battery and IP rating from the official ৳20,999. Pros, cons and verdict.',
+      'Realme C85 Pro in Bangladesh: ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB (+VAT). 4G only, 6.8-inch 120Hz AMOLED, 7,000mAh silicon-carbon battery.',
     metaKeywords:
-      'realme c85 pro review, realme c85 pro price in bangladesh, realme c85 pro specs, realme c85 pro battery, realme c85 pro vs c85, realme c85 pro worth it',
+      'realme c85 pro review, realme c85 pro price in bangladesh, realme c85 pro specs, realme c85 pro battery, realme c85 pro vs c85, realme c85 pro 5g',
     excerpt:
-      'AMOLED display, a 7,000mAh battery and an IP rating from ৳20,999. Here are the pros, cons and who should buy it.',
+      'Current official prices, specs, the 4G-only limit and who the Realme C85 Pro suits in Bangladesh. Based on realme’s data — we did not test the phone.',
     category: 'Review',
     author: 'Jupiter BD Team',
     date: 'Oct 30, 2026',
     readTime: '7 min read',
     views: 600,
     imageAlt:
-      'Render of the Realme C85 Pro in Peacock Green and Parrot Purple, rear view',
+      'AI-generated illustration, not a photograph: Realme C85 Pro in Peacock Green and Parrot Purple, rear view',
     heroImage: '/images/posts/realme-c85-pro-review-worth-it-bangladesh/hero.webp',
     heroCaption:
-      'Render of the Realme C85 Pro in Peacock Green and Parrot Purple — a realme marketing image, not a photograph.',
+      'AI-generated illustration, not a photograph: Realme C85 Pro in Peacock Green and Parrot Purple.',
     // The Quick Look page exists, so this field gives BOTH directions: the
     // post's "Products mentioned" cards and the Quick Look page's
     // "From our blog" link back to this review.
@@ -506,98 +502,104 @@ export const posts: Post[] = [
       },
     ],
     content: `
-      <p>The <strong>Realme C85 Pro</strong> is one of the more interesting phones in Bangladesh's sub-৳25,000 segment. For an official starting price of ৳20,999, it offers a 6.8-inch AMOLED screen with a 120Hz refresh rate, a 7,000mAh battery and water and dust resistance ratings that many phones at this price skip. The catches are an entry-level Snapdragon 685 chip and no 5G.</p>
+      <p>The <strong>Realme C85 Pro</strong> is a 4G phone from realme Bangladesh, listed at ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB, with an 8GB/256GB size that realme lists but does not price for Bangladesh. Its main hardware is a 6.8-inch AMOLED screen with a 120Hz refresh rate, a 7,000mAh silicon-carbon battery with 45W wired charging, a single 50MP rear camera and IP66, IP68, IP69 and IP69K dust and water resistance. It runs on the Snapdragon 685, a 4G-only chip, so there is no 5G.</p>
 
-      <p>We haven't run benchmarks or long-term tests on this phone. This review is based on Realme's official specifications and the Bangladesh launch details, so our comments on performance describe what the hardware suggests on paper.</p>
+      <p><strong>We did not test this phone.</strong> We have not used a review unit, run benchmarks, timed a charge or shot photos with it. Everything below comes from realme's official specification page and the current Bangladesh prices published by realme Bangladesh, checked on 7 December 2026. Where a point is an expectation from the hardware rather than a tested result, the text says so.</p>
 
       <h2>Realme C85 Pro Price and Variants in Bangladesh</h2>
-      <p>Realme launched the C85 Pro in Bangladesh in three variants. These are the official launch prices:</p>
-      <ul>
-        <li>6GB RAM + 128GB storage: <strong>৳20,999</strong></li>
-        <li>8GB RAM + 128GB storage: <strong>৳22,999</strong></li>
-        <li>8GB RAM + 256GB storage: <strong>৳24,999</strong></li>
-      </ul>
-      <p>Shop prices can differ slightly from the launch prices, so confirm the current price with the seller. The phone comes in two colors, Parrot Purple and Peacock Green. For the full spec sheet, colors and variants in one place, see our <a href="/quick-look/realme-c85-pro">Realme C85 Pro price in Bangladesh</a> page.</p>
+      <p>realme Bangladesh currently lists the C85 Pro at <strong>৳29,999 for 6GB RAM + 128GB storage</strong> and <strong>৳32,999 for 8GB RAM + 128GB storage</strong>, each marked “+ VAT Applicable”. realme's listing also shows an 8GB RAM + 256GB storage size, but realme Bangladesh publishes no price for it, and no official-channel retailer we opened prices that configuration — so there is no taka figure for 8GB/256GB on this page or our Quick Look page.</p>
+      <p>These are not the November 2025 launch prices. When the C85 Pro launched in Bangladesh in the first week of November 2025, the three configurations opened at <strong>৳20,999 (6GB/128GB)</strong>, <strong>৳22,999 (8GB/128GB)</strong> and <strong>৳24,999 (8GB/256GB)</strong>. Those are dated launch figures kept here as history; they are no longer what realme lists today.</p>
+      <p>The phone comes in two colours, Parrot Purple and Peacock Green, and both are offered across the priced configurations. For the full spec sheet, colours and variants in one place, see our <a href="/quick-look/realme-c85-pro">Realme C85 Pro price in Bangladesh</a> page.</p>
 
-      <h2>Display: AMOLED at This Price Is the Highlight</h2>
-      <p>The C85 Pro has a 6.8-inch AMOLED display with a 1080 x 2344 resolution and a 120Hz refresh rate. AMOLED panels offer deeper blacks and stronger contrast than the LCD screens often found on budget phones, and 120Hz makes scrolling and animations look smoother than the usual 60Hz. At ৳20,999, this screen is the main reason to consider the phone.</p>
-      <p>For comparison, Realme's 5G model in this family uses a lower-resolution HD+ LCD with a 144Hz refresh rate, so the Pro has the sharper panel of the two.</p>
+      <h2>Display: 6.8-inch 120Hz AMOLED</h2>
+      <p>The C85 Pro has a 6.8-inch AMOLED display with a 1080 x 2344 resolution, 60Hz and 120Hz refresh modes, 180Hz touch sampling and a 4000-nit peak brightness rating, with 1200 nits in high-brightness mode and full DCI-P3 coverage. realme does not publish the glass brand or the frame and back materials, so those rows are left out rather than guessed.</p>
+      <p>For comparison, realme's separate 5G model in this family, the Realme C85 5G, uses a 6.8-inch HD+ LCD at 720 x 1570 with a 144Hz refresh rate. The C85 Pro is the only model in this C85 family with an AMOLED panel.</p>
 
       <h2>Design, Colors and Ports</h2>
       <figure class="my-6">
-        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/side-and-bottom-edges.webp" alt="Render of the C85 Pro's side and bottom edges, SIM tray and USB-C port" class="rounded-lg w-full" loading="lazy" />
-        <figcaption class="mt-2 text-xs text-text-body">Render of the C85 Pro's side and bottom edges — a realme marketing image, not a photograph.</figcaption>
+        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/side-and-bottom-edges.webp" alt="AI-generated illustration, not a photograph: the C85 Pro's side and bottom edges, SIM tray and USB-C port" class="rounded-lg w-full" loading="lazy" />
+        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph.</figcaption>
       </figure>
-      <p>The phone measures 164.4 x 78 x 8.1 mm and weighs 205g, which is reasonable for a phone with a 7,000mAh battery. It comes in Parrot Purple and Peacock Green. The bottom edge has a USB-C port, a speaker grille and the SIM tray, and the power and volume buttons sit on the side.</p>
+      <p>The phone measures 164.40 x 77.99 x 8.09mm and weighs 205g. It comes in Parrot Purple and Peacock Green. The bottom edge has a USB-C 2.0 port with OTG, a single loudspeaker and the SIM tray; the side-mounted fingerprint sensor sits in the power button, with the volume buttons on the side. realme lists no 3.5mm headphone jack, and the Bangladesh unit has no NFC.</p>
 
       <h2>Battery, Charging and Durability</h2>
       <figure class="my-6">
-        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/battery-water-splash.webp" alt="Render of Realme C85 Pro phones with a 7000mAh graphic and water splash" class="rounded-lg w-full" loading="lazy" />
-        <figcaption class="mt-2 text-xs text-text-body">Render illustrating the 7,000mAh battery and water resistance — a realme marketing image, not a photograph.</figcaption>
+        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/battery-water-splash.webp" alt="AI-generated illustration, not a photograph: Realme C85 Pro phones with a 7000mAh graphic and water splash" class="rounded-lg w-full" loading="lazy" />
+        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph.</figcaption>
       </figure>
-      <h3>7,000mAh Battery and 45W Charging</h3>
-      <p>The 7,000mAh battery is well above the 5,000mAh that is common in this price range, so on paper it should last a full day or more of normal use. Charging is 45W wired. We haven't timed a full charge, so we can't give you a number. Larger batteries take longer to fill, so expect it to take noticeably longer than a phone with a smaller battery at the same wattage.</p>
-      <h3>IP66, IP68, IP69 and IP69K Water Resistance</h3>
-      <p>Realme rates the phone IP66, IP68, IP69 and IP69K for dust and water protection, and markets the combination as "IP69 Pro". These ratings are less common at this price and are handy during the monsoon and for accidental splashes. They don't make the phone invincible: ratings apply to specific lab conditions, and liquid damage is often excluded from warranties, so read the warranty terms before testing it in water.</p>
+      <h3>7,000mAh battery and 45W wired charging</h3>
+      <p>The battery is rated at 7,000mAh typical using silicon-carbon chemistry. Wired charging is listed at 45W maximum, with 10W reverse wired charging and bypass charging. We have not timed a full charge, so there is no charge-time figure here; the 205g weight is the trade-off realme's own dimensions show for the large cell.</p>
+      <h3>IP66, IP68, IP69 and IP69K: realme's “IP69 Pro”</h3>
+      <p>realme certifies the C85 Pro to IP66, IP68, IP69 and IP69K for dust and water protection, plus MIL-STD-810H for shock, and markets the combined water rating as “IP69 Pro”. Those are laboratory ratings: the warranty does not cover liquid damage, and the seals can weaken with drops, age and use, so do not treat the phone as invincible in water. realme's Bangladesh specification page names no specific AI feature for this model, so none is claimed here.</p>
 
-      <h2>Camera: 50MP Main Sensor, Modest Expectations</h2>
+      <h2>Camera: single 50MP rear, 8MP front</h2>
       <figure class="my-6">
-        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/rear-camera-module.webp" alt="Render of the Realme C85 Pro rear camera module" class="rounded-lg w-full" loading="lazy" />
+        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/rear-camera-module.webp" alt="AI-generated illustration, not a photograph: the Realme C85 Pro rear camera module" class="rounded-lg w-full" loading="lazy" />
+        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph.</figcaption>
       </figure>
-      <p>The rear camera is a single 50MP sensor, and the front camera is 8MP. In this price range, expect good results in daylight and weaker results in dim light, where budget sensors and processors struggle with noise and detail. We haven't tested the camera, so treat this as a general expectation rather than a verdict on its image quality.</p>
+      <p>The rear camera is a single 50MP sensor with an f/1.8 lens, a 75-degree field of view and autofocus; there is no ultra-wide, macro or telephoto lens. The front camera is 8MP f/2.0. Video is listed up to 1080p at 30fps from the rear, with 720p slow motion at 120fps, and 1080p at 30fps from the front. We have not tested the camera, so this article makes no claim about its photo or video quality.</p>
       <figure class="my-6">
-        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/camera-in-use.webp" alt="Hands holding a phone to photograph paragliders above a rocky coast" class="rounded-lg w-full" loading="lazy" />
-        <figcaption class="mt-2 text-xs text-text-body">Illustration of a phone camera in use — not a photo taken with the C85 Pro.</figcaption>
+        <img src="/images/posts/realme-c85-pro-review-worth-it-bangladesh/camera-in-use.webp" alt="AI-generated illustration, not a photograph: hands holding a phone to photograph paragliders above a rocky coast" class="rounded-lg w-full" loading="lazy" />
+        <figcaption class="mt-2 text-xs text-text-body">AI-generated illustration, not a photograph.</figcaption>
       </figure>
-      <p>Where a phone in this price range tends to show its limits is tricky lighting. Outdoors in daylight, a 50MP main sensor usually captures enough detail for social media and family photos. Indoors in the evening, pictures get softer and noisier. If you shoot a lot at night or record a lot of video, try the camera in the shop before you buy and check which photo and video resolutions the camera app offers, so you know what you are getting.</p>
+      <p>Where a camera in this price class often shows its limits is low light: brighter daylight scenes are usually easier for a 50MP main sensor, while indoor evening shots tend to lose detail. That is a general expectation, not a result from this phone, since we did not test it. Check the camera app's photo and video modes on a demo unit if you plan to shoot a lot at night.</p>
 
-      <h2>Performance: Snapdragon 685 Is the Weak Spot</h2>
-      <h3>Everyday Use</h3>
-      <p>The phone runs on a Snapdragon 685 (6nm) with 6GB or 8GB of RAM, and Android 15 with Realme UI 6.0. On paper that is enough for social media, messaging, video streaming, calls and web browsing. Realme also offers Dynamic RAM, which borrows part of the storage as extra memory and advertises up to 24GB in total. That can help keep more apps open in the background, but it is not real RAM and it is slower, so don't treat it as a performance upgrade.</p>
-      <h3>Gaming and Heavy Apps</h3>
-      <p>The Snapdragon 685 is a budget-class chip. Expect to run demanding games at low to medium settings, and don't count on smooth heavy multitasking with large games. If gaming is your priority, look at phones with a stronger chip, even if they have a plainer screen.</p>
+      <h2>Performance: Snapdragon 685 is 4G-only</h2>
+      <h3>Everyday use</h3>
+      <p>The phone uses a Qualcomm Snapdragon 685 on a 6nm process — four Cortex-A73 cores up to 2.8GHz, four Cortex-A53 cores at 1.9GHz and Adreno 610 graphics — with 6GB or 8GB of physical RAM and Android 15 with realme UI 6.0. realme advertises “up to 24GB dynamic RAM”, which combines physical memory with a virtual allocation borrowed from storage; it is not 24GB of RAM chips.</p>
+      <h3>Gaming and heavy apps</h3>
+      <p>Because the Snapdragon 685 is a 4G-era mid-range chip, demanding games should be expected to need lower graphic settings; that is an inference from the hardware, not a measured benchmark result, since we did not test this phone. If gaming is your main use, compare phones with a stronger chip even if they have a plainer screen.</p>
 
-      <h2>No 5G: Realme C85 Pro vs Realme C85</h2>
-      <p>The C85 Pro is a 4G phone. The 5G model in the same family is the Realme C85 5G, and it has a lower-resolution HD+ LCD screen with a 144Hz refresh rate. A separate Realme C85 4G also exists, with the same kind of LCD. So you are choosing between the Pro's sharper AMOLED display and the other models' 5G support. If 5G matters to you, check the Realme C85 5G instead.</p>
+      <h2>No 5G: Realme C85 Pro vs Realme C85 5G</h2>
+      <p>The C85 Pro is 4G LTE only, with dual nano-SIM support and no 5G bands, because the Snapdragon 685 is a 4G chip. The 5G handset in this family is the <strong>Realme C85 5G</strong>, a separate model with a MediaTek Dimensity 6300, a 6.8-inch HD+ LCD at 720 x 1570 with a 144Hz refresh rate, a 50MP main camera plus an 8MP second rear camera, Bluetooth 5.3 and a 7,000mAh battery with 45W charging. A separate Realme C85 4G also exists with an LCD panel. If 5G matters where you use the phone, look at the C85 5G instead.</p>
 
       <h2>Pros and Cons</h2>
-      <h3>What We Like</h3>
+      <h3>What we like</h3>
       <ul>
-        <li>6.8-inch AMOLED screen with a 120Hz refresh rate</li>
-        <li>7,000mAh battery with 45W wired charging</li>
-        <li>IP66, IP68, IP69 and IP69K dust and water ratings</li>
-        <li>Three variants from ৳20,999, including a 256GB option</li>
-        <li>12-month official warranty</li>
+        <li>6.8-inch AMOLED screen with a 1080 x 2344 resolution and a 120Hz refresh rate</li>
+        <li>7,000mAh silicon-carbon battery with 45W wired charging and 10W reverse wired charging</li>
+        <li>IP66, IP68, IP69 and IP69K dust and water ratings plus MIL-STD-810H shock compliance</li>
+        <li>One-year official warranty at a realme service centre on the official Bangladesh unit</li>
+        <li>Two priced official configurations: 6GB/128GB and 8GB/128GB</li>
       </ul>
-      <h3>What Could Be Better</h3>
+      <h3>What could be better</h3>
       <ul>
-        <li>The entry-level Snapdragon 685 limits heavy gaming</li>
-        <li>4G only, no 5G</li>
-        <li>Dynamic RAM is not a substitute for real RAM</li>
-        <li>Low-light camera performance is likely to be a weak point at this price</li>
+        <li>4G only — no 5G, because the Snapdragon 685 is a 4G chip</li>
+        <li>One rear camera only — no ultra-wide, macro or telephoto lens</li>
+        <li>No NFC on the Bangladesh unit, and no 3.5mm headphone jack</li>
+        <li>Bluetooth 5.0 and Wi-Fi 5 only, older than the C85 5G's Bluetooth 5.3</li>
+        <li>205g and 8.09mm thick</li>
+        <li>realme publishes no memory-card slot, so expandable storage is unconfirmed</li>
+        <li>realme Bangladesh publishes no price for the 8GB/256GB size</li>
       </ul>
 
       <h2>Warranty and Where to Buy</h2>
-      <p>The phone carries a 12-month official warranty in Bangladesh. Buy from an authorized Realme seller, keep the invoice and warranty card, and check that the box, IMEI and warranty details match before you leave the shop. Prices at stores can change, so compare the seller's price with the official launch prices above.</p>
+      <p>realme lists the C85 Pro with a one-year official warranty claimed at a realme service centre, and its Bangladesh prices carry VAT applicable on top. Buy from an authorised realme seller, ask for an invoice that names the exact memory configuration and colour, and keep the warranty card. Check that the box, the IMEI (dial *#06#) and the invoice match before you leave the shop. If you are buying the 8GB/256GB size, ask the seller for its price in writing, because realme Bangladesh does not publish one.</p>
 
-      <h2>Is the Realme C85 Pro Worth It in Bangladesh?</h2>
-      <p>Yes, if you want a bright, smooth screen, a very large battery and water resistance for under ৳25,000, and you don't need 5G or heavy gaming. The ৳20,999 6GB + 128GB variant is the value entry point. If you keep many apps installed, the extra ৳2,000 for 8GB RAM is a sensible step up, and the 256GB variant makes sense mainly if you record a lot of video or store many photos and files. If you play demanding games or want 5G, skip it and look at other options in the same budget. Check the full <a href="/quick-look/realme-c85-pro">specs, colors and variants</a> before you buy.</p>
+      <h2>Verdict: who the Realme C85 Pro suits</h2>
+      <p>The C85 Pro is for buyers who want a 6.8-inch AMOLED screen and a 7,000mAh battery and do not need 5G. The 8GB/128GB model costs ৳3,000 more than the 6GB/128GB model for 2GB of extra RAM; the chip, screen, cameras and battery are the same in both. The 8GB/256GB size adds storage only and has no published Bangladesh price.</p>
+      <p>If you need 5G, look at the Realme C85 5G; if you want a second rear camera, NFC, newer Bluetooth or Wi-Fi, or a lighter phone, this model does not provide them. We did not test this phone — this verdict is based on the official specifications and the current listed prices. Check the full <a href="/quick-look/realme-c85-pro">specs, colors and variants</a> before you buy.</p>
     `,
     faqs: [
       {
         question: 'What is the price of the Realme C85 Pro in Bangladesh?',
         answer:
-          'The official launch prices are ৳20,999 for 6GB + 128GB, ৳22,999 for 8GB + 128GB and ৳24,999 for 8GB + 256GB. Shop prices can vary slightly.',
+          'realme Bangladesh lists ৳29,999 for 6GB/128GB and ৳32,999 for 8GB/128GB, with VAT applicable on top. The 8GB/256GB size is listed but has no published Bangladesh price. The November 2025 launch prices — ৳20,999, ৳22,999 and ৳24,999 — are dated history, not current prices.',
       },
       {
         question: 'Does the Realme C85 Pro support 5G?',
         answer:
-          'No. The Realme C85 Pro is a 4G phone. The 5G model in the same family is the Realme C85 5G, a separate handset with an LCD screen.',
+          'No. The Realme C85 Pro is a 4G phone with dual nano-SIM support and no 5G bands, because the Snapdragon 685 is a 4G chip. The 5G model in the same family is the Realme C85 5G, a separate handset with an LCD screen.',
+      },
+      {
+        question: 'Did Jupiter BD test the Realme C85 Pro?',
+        answer:
+          'No. We did not use a review unit or run tests on this phone. This article is based on realme’s official specification page and the current Bangladesh prices published by realme Bangladesh.',
       },
       {
         question: 'Is the Realme C85 Pro waterproof?',
         answer:
-          'It has IP66, IP68, IP69 and IP69K ratings for dust and water resistance, which realme markets as "IP69 Pro". The ratings apply to specific lab conditions, and liquid damage may not be covered by the warranty, so check the warranty terms.',
+          'realme rates it IP66, IP68, IP69 and IP69K for dust and water resistance, markets the combination as “IP69 Pro”, and lists MIL-STD-810H shock compliance. Those are laboratory ratings, liquid damage is not covered by the warranty, and the seals can weaken with use, so check the warranty terms.',
       },
       {
         question: 'What colors does the Realme C85 Pro come in?',
@@ -606,7 +608,7 @@ export const posts: Post[] = [
       {
         question: 'How big is the Realme C85 Pro battery and how fast does it charge?',
         answer:
-          'It has a 7,000mAh battery with 45W wired charging, plus 10W reverse wired charging.',
+          'It has a 7,000mAh silicon-carbon battery with 45W wired charging (maximum), plus 10W reverse wired charging and bypass charging.',
       },
     ],
   },
